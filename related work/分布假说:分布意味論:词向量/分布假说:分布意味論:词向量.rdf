@@ -1,0 +1,2745 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#">
+    <bib:Article rdf:about="https://www.hanspub.org/journal/paperinformation?paperid=87661#abstract">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.12677/ml.2024.125363</dc:identifier>
+                <prism:volume>12</prism:volume>
+                <dc:title>Modern Linguistics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>中文学术期刊,汉斯出版社,Hans Publishers</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>高晗瑜</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>常云翼</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_695"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:subject>Done</dc:subject>
+        <dc:title>自然语言处理视角下日语复合动词的语义计量方法探索——以“V1-あげる”和“V1-あがる”为例</dc:title>
+        <dcterms:abstract>本文在自然语言处理视角下，利用Doc2vec句向量工具，以“V1-あげる”、“V1-あがる”为例，就日语复合动词的语义计量方法进行了探索。结果表明，语义分类的平均正确率达90%，利用句向量技术对日语复合动词的语义计量研究具有可行性。同时，对于同一复合动词的多个语义，该工具可为大规模自动判断实际语境中的具体语义提供可靠手段。 From the perspective of natural language processing, this paper uses Doc2vec sentence vector tool and takes “V1-あげる” and “V1-あがる” as examples to explore the semantic measurement of Japanese compound verbs. The results show that the average accuracy of semantic classification is 90%, and it is feasible to use sentence vector technology to study the semantic measurement of Japanese compound verbs. At the same time, for multiple meanings of the same compound verb, the tool can provide a reliable means for large-scale automatic judgment of specific meaning in the actual context.</dcterms:abstract>
+        <dc:date>2024/05/29</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.hanspub.org/journal/paperinformation?paperid=87661#abstract</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:28:49</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.hanspub.org</z:libraryCatalog>
+        <bib:pages>310</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_695">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="高 - 2024 - Study on Semantic Measurement of Japanese Compound Verbs from the Perspective of Natural Language Pr.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://cir.nii.ac.jp/crid/1970867909855206930">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>講談社</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>谷中瞳</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_638"/>
+        <dc:title>ことばの意味を計算するしくみ : 計算言語学と自然言語処理の基礎</dc:title>
+        <dc:date>2024</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1970867909855206930</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 08:57:30</dcterms:dateSubmitted>
+        <z:shortTitle>ことばの意味を計算するしくみ</z:shortTitle>
+        <z:libraryCatalog>CiNii Research</z:libraryCatalog>
+        <dc:description>无原文应读</dc:description>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_638">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="1970867909855206930.html"/>
+        <dc:title>ことばの意味を計算するしくみ : 計算言語学と自然言語処理の基礎 Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1970867909855206930</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 08:57:35</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://compass.onlinelibrary.wiley.com/doi/10.1111/lnc3.12050">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1749-818X,%201749-818X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_410"/>
+        <dc:title>Composition in Distributional Semantics</dc:title>
+        <dcterms:abstract>Abstract
+            
+              Distributional Semantic Models, which automatically induce word meaning representations from naturally occurring textual data, are a success story of computational linguistics. Recently, there has been much interest in whether such models, endowed with a compositional component, can also successfully approximate the meaning of phrases and sentences. In this article, mostly addressed to theoretical linguists curious about distributional semantics, I first discuss
+              why
+              developing compositional Distributional Semantic Models is an interesting and important pursuit, and then I survey current ideas about
+              how
+              this can be achieved.</dcterms:abstract>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://compass.onlinelibrary.wiley.com/doi/10.1111/lnc3.12050</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-25 03:56:57</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>511-522</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1749-818X,%201749-818X">
+        <dc:identifier>DOI 10.1111/lnc3.12050</dc:identifier>
+        <prism:volume>7</prism:volume>
+        <dc:title>Language and Linguistics Compass</dc:title>
+        <dc:identifier>ISSN 1749-818X, 1749-818X</dc:identifier>
+        <prism:number>10</prism:number>
+        <dcterms:alternative>Language and Linguist. Compass</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_410">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Baroni - 2013 - Composition in Distributional Semantics.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://static1.abbyy.com/abbyycommedia/7787/marco-baroni.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-25 03:56:59</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://cir.nii.ac.jp/crid/1570291226294884736">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Interscience tracts in pure and applied mathematics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Harris</foaf:surname>
+                        <foaf:givenName>Zellig</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Mathematical structures of language</dc:title>
+        <dc:date>1968</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1570291226294884736</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 08:35:12</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>无原文</dc:description>
+    </bib:Article>
+    <bib:Article rdf:about="https://doi.org/10.1162/coli_a_00454">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0891-2017"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Amigó</foaf:surname>
+                        <foaf:givenName>Enrique</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ariza-Casabona</foaf:surname>
+                        <foaf:givenName>Alejandro</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fresno</foaf:surname>
+                        <foaf:givenName>Victor</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Martí</foaf:surname>
+                        <foaf:givenName>M. Antònia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_469"/>
+        <dc:title>Information Theory–based Compositional Distributional Semantics</dc:title>
+        <dcterms:abstract>In the context of text representation, Compositional Distributional Semantics
+models aim to fuse the Distributional Hypothesis and the Principle of
+Compositionality. Text embedding is based on co-ocurrence distributions and the
+representations are in turn combined by compositional functions taking into
+account the text structure. However, the theoretical basis of compositional
+functions is still an open issue. In this article we define and study the notion
+of Information Theory–based Compositional Distributional Semantics
+(ICDS): (i) We first establish formal properties for embedding, composition, and
+similarity functions based on Shannon’s Information Theory; (ii) we
+analyze the existing approaches under this prism, checking whether or not they
+comply with the established desirable properties; (iii) we propose two
+parameterizable composition and similarity functions that generalize traditional
+approaches while fulfilling the formal properties; and finally (iv) we perform
+an empirical study on several textual similarity datasets that include sentences
+with a high and low lexical overlap, and on the similarity between words and
+their description. Our theoretical analysis and empirical results show that
+fulfilling formal properties affects positively the accuracy of text
+representation models in terms of correspondence (isometry) between the
+embedding and meaning spaces.</dcterms:abstract>
+        <dc:date>2022-12-01</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.1162/coli_a_00454</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-09 11:00:13</dcterms:dateSubmitted>
+        <z:libraryCatalog>Silverchair</z:libraryCatalog>
+        <bib:pages>907-948</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0891-2017">
+        <dc:identifier>DOI 10.1162/coli_a_00454</dc:identifier>
+        <prism:volume>48</prism:volume>
+        <dc:title>Computational Linguistics</dc:title>
+        <dc:identifier>ISSN 0891-2017</dc:identifier>
+        <prism:number>4</prism:number>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_469">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Amigó et al. - 2022 - Information Theory–based Compositional Distributional Semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://direct.mit.edu/coli/article-pdf/48/4/907/2061987/coli_a_00454.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-09 11:00:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/P13-1149/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Sofia, Bulgaria</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lazaridou</foaf:surname>
+                        <foaf:givenName>Angeliki</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Marelli</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zamparelli</foaf:surname>
+                        <foaf:givenName>Roberto</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schuetze</foaf:surname>
+                        <foaf:givenName>Hinrich</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fung</foaf:surname>
+                        <foaf:givenName>Pascale</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Poesio</foaf:surname>
+                        <foaf:givenName>Massimo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_497"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Compositional-ly Derived Representations of Morphologically Complex Words in Distributional Semantics</dc:title>
+        <dc:date>2013-08</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P13-1149/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 10:03:42</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>1517–1526</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>ACL 2013</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_497">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Lazaridou et al. - 2013 - Compositional-ly Derived Representations of Morphologically Complex Words in Distributional Semantic.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P13-1149.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 10:03:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://aclanthology.org/2014.lilt-9.5/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>9</prism:volume>
+                <dc:title>Linguistic Issues in Language Technology</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>CSLI Publications</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bernardi</foaf:surname>
+                        <foaf:givenName>Raffaella</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zamparelli</foaf:surname>
+                        <foaf:givenName>Roberto</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_634"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Frege in Space: A Program for Composition Distributional Semantics</dc:title>
+        <dcterms:abstract>The lexicon of any natural language encodes a huge number of distinct word meanings. Just to understand this article, you will need to know what thousands of words mean. The space of possible sentential meanings is infinite: In this article alone, you will encounter many sentences that express ideas you have never heard before, we hope. Statistical semantics has addressed the issue of the vastness of word meaning by proposing methods to harvest meaning automatically from large collections of text (corpora). Formal semantics in the Fregean tradition has developed methods to account for the infinity of sentential meaning based on the crucial insight of compositionality, the idea that meaning of sentences is built incrementally by combining the meanings of their constituents. This article sketches a new approach to semantics that brings together ideas from statistical and formal semantics to account, in parallel, for the richness of lexical meaning and the combinatorial power of sentential semantics. We adopt, in particular, the idea that word meaning can be approximated by the patterns of co-occurrence of words in corpora from statistical semantics, and the idea that compositionality can be captured in terms of a syntax-driven calculus of function application from formal semantics.</dcterms:abstract>
+        <dc:date>2014</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/2014.lilt-9.5/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 07:09:42</dcterms:dateSubmitted>
+        <z:shortTitle>Frege in Space</z:shortTitle>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_634">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Baroni et al. - 2014 - Frege in Space A Program for Composition Distributional Semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/2014.lilt-9.5.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 07:10:19</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/P10-1093.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 48th Annual Meeting of the Association for Computational Linguistics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rudolph</foaf:surname>
+                        <foaf:givenName>Sebastian</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Giesbrecht</foaf:surname>
+                        <foaf:givenName>Eugenie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_472"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Compositional matrix-space models of language</dc:title>
+        <dc:date>2010</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P10-1093.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:44:18</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>907–916</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_472">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Rudolph and Giesbrecht - 2010 - Compositional matrix-space models of language.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P10-1093.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:44:19</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://www.tandfonline.com/doi/abs/10.1080/01638539809545029">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0163-853X,%201532-6950"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Foltz</foaf:surname>
+                        <foaf:givenName>Peter W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kintsch</foaf:surname>
+                        <foaf:givenName>Walter</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Landauer</foaf:surname>
+                        <foaf:givenName>Thomas K</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_473"/>
+        <dc:title>The measurement of textual coherence with latent semantic analysis</dc:title>
+        <dc:date>01/1998</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.tandfonline.com/doi/abs/10.1080/01638539809545029</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:39:48</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>285-307</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0163-853X,%201532-6950">
+        <dc:identifier>DOI 10.1080/01638539809545029</dc:identifier>
+        <prism:volume>25</prism:volume>
+        <dc:title>Discourse Processes</dc:title>
+        <dc:identifier>ISSN 0163-853X, 1532-6950</dc:identifier>
+        <prism:number>2-3</prism:number>
+        <dcterms:alternative>Discourse Processes</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_473">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Foltz et al. - 1998 - The measurement of textual coherence with latent semantic analysis.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://people.cs.pitt.edu/~litman/courses/slate/pdf/dp2.foltz.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:39:52</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/1301.3781">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mikolov</foaf:surname>
+                        <foaf:givenName>Tomas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chen</foaf:surname>
+                        <foaf:givenName>Kai</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Corrado</foaf:surname>
+                        <foaf:givenName>Greg</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dean</foaf:surname>
+                        <foaf:givenName>Jeffrey</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_850"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Efficient Estimation of Word Representations in Vector Space</dc:title>
+        <dcterms:abstract>We propose two novel model architectures for computing continuous vector representations of words from very large data sets. The quality of these representations is measured in a word similarity task, and the results are compared to the previously best performing techniques based on different types of neural networks. We observe large improvements in accuracy at much lower computational cost, i.e. it takes less than a day to learn high quality word vectors from a 1.6 billion words data set. Furthermore, we show that these vectors provide state-of-the-art performance on our test set for measuring syntactic and semantic word similarities.</dcterms:abstract>
+        <dc:date>2013-09-07</dc:date>
+        <dc:identifier>DOI 10.48550/arXiv.1301.3781</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/1301.3781</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:36:11</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:description>arXiv:1301.3781 [cs]</dc:description>
+        <prism:number>arXiv:1301.3781</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_850">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Mikolov 等 - 2013 - Efficient Estimation of Word Representations in Vector Space.pdf"/>
+        <dc:title>Preprint PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/pdf/1301.3781v3</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:36:13</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://www.researchgate.net/profile/Bob-Coecke/publication/228358393_A_compositional_distributional_model_of_meaning/links/02bfe510a49a9a50d2000000/A-compositional-distributional-model-of-meaning.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the second quantum interaction symposium (qi-2008)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Oxford.</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Clark</foaf:surname>
+                        <foaf:givenName>Stephen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Coecke</foaf:surname>
+                        <foaf:givenName>Bob</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sadrzadeh</foaf:surname>
+                        <foaf:givenName>Mehrnoosh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_474"/>
+        <dc:title>A compositional distributional model of meaning</dc:title>
+        <dc:date>2008</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Bob-Coecke/publication/228358393_A_compositional_distributional_model_of_meaning/links/02bfe510a49a9a50d2000000/A-compositional-distributional-model-of-meaning.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:13:32</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>133–140</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_474">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Clark et al. - 2008 - A compositional distributional model of meaning.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Bob-Coecke/publication/228358393_A_compositional_distributional_model_of_meaning/links/02bfe510a49a9a50d2000000/A-compositional-distributional-model-of-meaning.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:13:33</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/D10-1115/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 2010 Conference on Empirical Methods in Natural Language Processing</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Cambridge, MA</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zamparelli</foaf:surname>
+                        <foaf:givenName>Roberto</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Li</foaf:surname>
+                        <foaf:givenName>Hang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Màrquez</foaf:surname>
+                        <foaf:givenName>Lluís</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_648"/>
+        <dc:title>Nouns are Vectors, Adjectives are Matrices: Representing Adjective-Noun Constructions in Semantic Space</dc:title>
+        <dc:date>2010-10</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D10-1115/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:56:50</dcterms:dateSubmitted>
+        <z:shortTitle>Nouns are Vectors, Adjectives are Matrices</z:shortTitle>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>1183–1193</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>EMNLP 2010</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_648">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Baroni和Zamparelli - 2010 - Nouns are Vectors, Adjectives are Matrices Representing Adjective-Noun Constructions in Semantic Sp.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D10-1115.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:56:54</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/N13-1090.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 2013 conference of the north american chapter of the association for computational linguistics: Human language technologies</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mikolov</foaf:surname>
+                        <foaf:givenName>Tomáš</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yih</foaf:surname>
+                        <foaf:givenName>Wen-tau</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zweig</foaf:surname>
+                        <foaf:givenName>Geoffrey</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_490"/>
+        <dc:title>Linguistic regularities in continuous space word representations</dc:title>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/N13-1090.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 12:16:40</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>746–751</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_490">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Mikolov et al. - 2013 - Linguistic regularities in continuous space word representations.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/N13-1090.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 12:16:47</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.nature.com/articles/323533a0">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>323</prism:volume>
+                <dc:title>nature</dc:title>
+                <prism:number>6088</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Nature Publishing Group UK London</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rumelhart</foaf:surname>
+                        <foaf:givenName>David E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hinton</foaf:surname>
+                        <foaf:givenName>Geoffrey E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Williams</foaf:surname>
+                        <foaf:givenName>Ronald J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_491"/>
+        <dc:title>Learning representations by back-propagating errors</dc:title>
+        <dc:date>1986</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://www.nature.com/articles/323533a0</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 12:06:49</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>533–536</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_491">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Rumelhart et al. - 1986 - Learning representations by back-propagating errors.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.cs.toronto.edu/~hinton/absps/naturebp.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 12:07:02</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://books.google.com/books?hl=en&amp;lr=&amp;id=sQyJiDk45HEC&amp;oi=fnd&amp;pg=PA412&amp;dq=How+well+can+passage+meaning+be+derived+without+using+word+orde&amp;ots=5dKAdbAckC&amp;sig=51etRcYzSQPBDuGZrcKQupa7iPI">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 19th annual meeting of the Cognitive Science Society</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Landauer</foaf:surname>
+                        <foaf:givenName>Thomas K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Laham</foaf:surname>
+                        <foaf:givenName>Darrell</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rehder</foaf:surname>
+                        <foaf:givenName>Bob</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schreiner</foaf:surname>
+                        <foaf:givenName>Missy E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_492"/>
+        <dc:title>How well can passage meaning be derived without using word order? A comparison of Latent Semantic Analysis and humans</dc:title>
+        <dc:date>1997</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?hl=en&amp;lr=&amp;id=sQyJiDk45HEC&amp;oi=fnd&amp;pg=PA412&amp;dq=How+well+can+passage+meaning+be+derived+without+using+word+orde&amp;ots=5dKAdbAckC&amp;sig=51etRcYzSQPBDuGZrcKQupa7iPI</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 11:51:46</dcterms:dateSubmitted>
+        <z:shortTitle>How well can passage meaning be derived without using word order?</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>412–417</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_492">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Landauer et al. - 1997 - How well can passage meaning be derived without using word order A comparison of Latent Semantic An.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://escholarship.org/content/qt5gz2k513/qt5gz2k513_noSplash_63c3193bf33fa8cdc497943c8c20dab3.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 11:52:19</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://psycnet.apa.org/record/1997-03612-001">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>104</prism:volume>
+                <dc:title>Psychological review</dc:title>
+                <prism:number>2</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>American Psychological Association</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Landauer</foaf:surname>
+                        <foaf:givenName>Thomas K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dumais</foaf:surname>
+                        <foaf:givenName>Susan T.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_493"/>
+        <dc:title>A solution to Plato's problem: The latent semantic analysis theory of acquisition, induction, and representation of knowledge.</dc:title>
+        <dc:date>1997</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://psycnet.apa.org/record/1997-03612-001</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 11:40:12</dcterms:dateSubmitted>
+        <z:shortTitle>A solution to Plato's problem</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>211</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_493">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Landauer and Dumais - 1997 - A solution to Plato&#x27;s problem The latent semantic analysis theory of acquisition, induction, and re.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.stat.cmu.edu/~cshalizi/350/2008/readings/Landauer-Dumais.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 11:40:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://www.tandfonline.com/doi/abs/10.1080/01638539809545028">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1080/01638539809545028</dc:identifier>
+                <prism:volume>25</prism:volume>
+                <dc:title>Discourse Processes</dc:title>
+                <dc:identifier>ISSN 0163-853X, 1532-6950</dc:identifier>
+                <prism:number>2-3</prism:number>
+                <dcterms:alternative>Discourse Processes</dcterms:alternative>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Landauer</foaf:surname>
+                        <foaf:givenName>Thomas K</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Foltz</foaf:surname>
+                        <foaf:givenName>Peter W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Laham</foaf:surname>
+                        <foaf:givenName>Darrell</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_494"/>
+        <dc:title>An introduction to latent semantic analysis</dc:title>
+        <dc:date>01/1998</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.tandfonline.com/doi/abs/10.1080/01638539809545028</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 11:40:08</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>259-284</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_494">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Landauer et al. - 1998 - An introduction to latent semantic analysis.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://mainline.brynmawr.edu/Courses/cs380/fall2006/intro_to_LSA.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 11:40:14</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://dl.acm.org/doi/10.1145/361219.361220">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0001-0782,%201557-7317"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Salton</foaf:surname>
+                        <foaf:givenName>G.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wong</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yang</foaf:surname>
+                        <foaf:givenName>C. S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_495"/>
+        <dc:title>A vector space model for automatic indexing</dc:title>
+        <dcterms:abstract>In a document retrieval, or other pattern matching environment where stored entities (documents) are compared with each other or with incoming patterns (search requests), it appears that the best indexing (property) space is one where each entity lies as far away from the others as possible; in these circumstances the value of an indexing system may be expressible as a function of the density of the object space; in particular, retrieval performance may correlate inversely with space density. An approach based on space density computations is used to choose an optimum indexing vocabulary for a collection of documents. Typical evaluation results are shown, demonstating the usefulness of the model.</dcterms:abstract>
+        <dc:date>11/1975</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://dl.acm.org/doi/10.1145/361219.361220</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 10:57:43</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>613-620</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0001-0782,%201557-7317">
+        <dc:identifier>DOI 10.1145/361219.361220</dc:identifier>
+        <prism:volume>18</prism:volume>
+        <dc:title>Communications of the ACM</dc:title>
+        <dc:identifier>ISSN 0001-0782, 1557-7317</dc:identifier>
+        <prism:number>11</prism:number>
+        <dcterms:alternative>Commun. ACM</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_495">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Salton et al. - 1975 - A vector space model for automatic indexing.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1097-4571(199009)41:6&lt;391::AID-ASI1&gt;3.0.CO;2-9">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0002-8231,%201097-4571"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Deerwester</foaf:surname>
+                        <foaf:givenName>Scott</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dumais</foaf:surname>
+                        <foaf:givenName>Susan T.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Furnas</foaf:surname>
+                        <foaf:givenName>George W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Landauer</foaf:surname>
+                        <foaf:givenName>Thomas K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Harshman</foaf:surname>
+                        <foaf:givenName>Richard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_496"/>
+        <dc:title>Indexing by latent semantic analysis</dc:title>
+        <dc:date>09/1990</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1097-4571(199009)41:6&lt;391::AID-ASI1&gt;3.0.CO;2-9</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 10:52:43</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:rights>http://doi.wiley.com/10.1002/tdm_license_1.1</dc:rights>
+        <bib:pages>391-407</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0002-8231,%201097-4571">
+        <dc:identifier>DOI 10.1002/(SICI)1097-4571(199009)41:6&lt;391::AID-ASI1&gt;3.0.CO;2-9</dc:identifier>
+        <prism:volume>41</prism:volume>
+        <dc:title>Journal of the American Society for Information Science</dc:title>
+        <dc:identifier>ISSN 0002-8231, 1097-4571</dc:identifier>
+        <prism:number>6</prism:number>
+        <dcterms:alternative>J. Am. Soc. Inf. Sci.</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_496">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Deerwester et al. - 1990 - Indexing by latent semantic analysis.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://psychology.uwo.ca/faculty/harshman/latentsa.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 10:52:57</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/D12-1110.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 2012 joint conference on empirical methods in natural language processing and computational natural language learning</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Socher</foaf:surname>
+                        <foaf:givenName>Richard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Huval</foaf:surname>
+                        <foaf:givenName>Brody</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Manning</foaf:surname>
+                        <foaf:givenName>Christopher D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ng</foaf:surname>
+                        <foaf:givenName>Andrew Y.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_507"/>
+        <dc:title>Semantic compositionality through recursive matrix-vector spaces</dc:title>
+        <dc:date>2012</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D12-1110.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 09:41:52</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>1201–1211</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_507">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Socher et al. - 2012 - Semantic compositionality through recursive matrix-vector spaces.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D12-1110.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 09:41:55</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/P08-1028.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>proceedings of ACL-08: HLT</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mitchell</foaf:surname>
+                        <foaf:givenName>Jeff</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lapata</foaf:surname>
+                        <foaf:givenName>Mirella</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_788"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Vector-based models of semantic composition</dc:title>
+        <dc:date>2008</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P08-1028.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 14:10:46</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>236–244</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_788">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Mitchell和Lapata - 2008 - Vector-based models of semantic composition.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P08-1028.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 14:10:49</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://cir.nii.ac.jp/crid/1574231874045325568">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>Studies in linguistic analysis</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Firth</foaf:surname>
+                        <foaf:givenName>John</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>A synopsis of linguistic theory, 1930-1955</dc:title>
+        <dc:date>1957</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1574231874045325568</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 09:03:28</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>无原文,6k引用</dc:description>
+        <bib:pages>10–32</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="http://www.tandfonline.com/doi/full/10.1080/00437956.1954.11659520">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0043-7956,%202373-5112"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Harris</foaf:surname>
+                        <foaf:givenName>Zellig S.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_791"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Distributional Structure</dc:title>
+        <dc:date>1954</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.tandfonline.com/doi/full/10.1080/00437956.1954.11659520</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 08:45:06</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>146-162</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0043-7956,%202373-5112">
+        <dc:identifier>DOI 10.1080/00437956.1954.11659520</dc:identifier>
+        <prism:volume>10</prism:volume>
+        <dc:title>&lt;i&gt;WORD&lt;/i&gt;</dc:title>
+        <dc:identifier>ISSN 0043-7956, 2373-5112</dc:identifier>
+        <prism:number>2-3</prism:number>
+        <dcterms:alternative>&lt;i&gt;WORD&lt;/i&gt;</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_791">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Harris - 1954 - Distributional Structure.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.italian-journal-linguistics.com/app/uploads/2021/05/2_Sahlgren-1.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>20</prism:volume>
+                <dc:title>Italian Journal of linguistics</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sahlgren</foaf:surname>
+                        <foaf:givenName>Magnus</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_632"/>
+        <link:link rdf:resource="#item_630"/>
+        <dc:title>The distributional hypothesis</dc:title>
+        <dc:date>2008</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.italian-journal-linguistics.com/app/uploads/2021/05/2_Sahlgren-1.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 08:17:43</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>33–54</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_632">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Sahlgren - 2008 - The distributional hypothesis (2).pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.italian-journal-linguistics.com/app/uploads/2021/05/2_Sahlgren-1.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 08:18:13</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_630">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Sahlgren - 2008 - The distributional hypothesis.pdf"/>
+        <dc:title>Sahlgren - 2008 - The distributional hypothesis</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://onlinelibrary.wiley.com/doi/10.1111/j.1551-6709.2010.01106.x">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0364-0213,%201551-6709"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mitchell</foaf:surname>
+                        <foaf:givenName>Jeff</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lapata</foaf:surname>
+                        <foaf:givenName>Mirella</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_633"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Composition in Distributional Models of Semantics</dc:title>
+        <dcterms:abstract>Abstract
+            Vector‐based models of word meaning have become increasingly popular in cognitive science. The appeal of these models lies in their ability to represent meaning simply by using distributional information under the assumption that words occurring within similar contexts are semantically similar. Despite their widespread use, vector‐based models are typically directed at representing words in isolation, and methods for constructing representations for phrases or sentences have received little attention in the literature. This is in marked contrast to experimental evidence (e.g., in sentential priming) suggesting that semantic similarity is more complex than simply a relation between isolated words. This article proposes a framework for representing the meaning of word combinations in vector space. Central to our approach is vector composition, which we operationalize in terms of additive and multiplicative functions. Under this framework, we introduce a wide range of composition models that we evaluate empirically on a phrase similarity task.</dcterms:abstract>
+        <dc:date>11/2010</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/10.1111/j.1551-6709.2010.01106.x</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 07:30:13</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>1388-1429</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0364-0213,%201551-6709">
+        <dc:identifier>DOI 10.1111/j.1551-6709.2010.01106.x</dc:identifier>
+        <prism:volume>34</prism:volume>
+        <dc:title>Cognitive Science</dc:title>
+        <dc:identifier>ISSN 0364-0213, 1551-6709</dc:identifier>
+        <prism:number>8</prism:number>
+        <dcterms:alternative>Cognitive Science</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_633">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Mitchell と Lapata - 2010 - Composition in Distributional Models of Semantics.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/1310.4546">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mikolov</foaf:surname>
+                        <foaf:givenName>Tomas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sutskever</foaf:surname>
+                        <foaf:givenName>Ilya</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chen</foaf:surname>
+                        <foaf:givenName>Kai</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Corrado</foaf:surname>
+                        <foaf:givenName>Greg</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dean</foaf:surname>
+                        <foaf:givenName>Jeffrey</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_849"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Distributed Representations of Words and Phrases and their Compositionality</dc:title>
+        <dcterms:abstract>The recently introduced continuous Skip-gram model is an efficient method for learning high-quality distributed vector representations that capture a large number of precise syntactic and semantic word relationships. In this paper we present several extensions that improve both the quality of the vectors and the training speed. By subsampling of the frequent words we obtain significant speedup and also learn more regular word representations. We also describe a simple alternative to the hierarchical softmax called negative sampling. An inherent limitation of word representations is their indifference to word order and their inability to represent idiomatic phrases. For example, the meanings of &quot;Canada&quot; and &quot;Air&quot; cannot be easily combined to obtain &quot;Air Canada&quot;. Motivated by this example, we present a simple method for finding phrases in text, and show that learning good vector representations for millions of phrases is possible.</dcterms:abstract>
+        <dc:date>2013-10-16</dc:date>
+        <dc:identifier>DOI 10.48550/arXiv.1310.4546</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/1310.4546</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:36:51</dcterms:dateSubmitted>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:description>arXiv:1310.4546 [cs]</dc:description>
+        <prism:number>arXiv:1310.4546</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_849">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Mikolov 等 - 2013 - Distributed Representations of Words and Phrases and their Compositionality.pdf"/>
+        <dc:title>Preprint PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/pdf/1310.4546v1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:36:52</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://arxiv.org/abs/1401.5327">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2213-7793,%202213-7793"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kartsaklis</foaf:surname>
+                        <foaf:givenName>Dimitri</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_660"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Compositional Operators in Distributional Semantics</dc:title>
+        <dcterms:abstract>This survey presents in some detail the main advances that have been recently taking place in Computational Linguistics towards the unification of the two prominent semantic paradigms: the compositional formal semantics view and the distributional models of meaning based on vector spaces. After an introduction to these two approaches, I review the most important models that aim to provide compositionality in distributional semantics. Then I proceed and present in more detail a particular framework by Coecke, Sadrzadeh and Clark (2010) based on the abstract mathematical setting of category theory, as a more complete example capable to demonstrate the diversity of techniques and scientific disciplines that this kind of research can draw from. This paper concludes with a discussion about important open issues that need to be addressed by the researchers in the future.</dcterms:abstract>
+        <dc:date>12/2014</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/1401.5327</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 08:09:54</dcterms:dateSubmitted>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:description>arXiv:1401.5327 [cs.CL]</dc:description>
+        <bib:pages>161-177</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2213-7793,%202213-7793">
+        <dc:identifier>DOI 10.1007/s40362-014-0017-z</dc:identifier>
+        <prism:volume>2</prism:volume>
+        <dc:title>Springer Science Reviews</dc:title>
+        <dc:identifier>ISSN 2213-7793, 2213-7793</dc:identifier>
+        <prism:number>1-2</prism:number>
+        <dcterms:alternative>Springer Science Reviews</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_660">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Kartsaklis - 2014 - Compositional Operators in Distributional Semantics.pdf"/>
+        <dc:title>Preprint PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/pdf/1401.5327v1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 08:09:56</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/P14-1009/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.3115/v1/P14-1009</dc:identifier>
+                <dc:title>Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Baltimore, Maryland</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Paperno</foaf:surname>
+                        <foaf:givenName>Denis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pham</foaf:surname>
+                        <foaf:givenName>Nghia The</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Toutanova</foaf:surname>
+                        <foaf:givenName>Kristina</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wu</foaf:surname>
+                        <foaf:givenName>Hua</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_650"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>A practical and linguistically-motivated approach to compositional distributional semantics</dc:title>
+        <dc:date>2014-06</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P14-1009/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:48:04</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>90–99</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>ACL 2014</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_650">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Paperno 等 - 2014 - A practical and linguistically-motivated approach to compositional distributional semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P14-1009.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:48:07</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.annualreviews.org/content/journals/10.1146/annurev-linguistics-030514-125254">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2333-9683,%202333-9691"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Annual Reviews</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lenci</foaf:surname>
+                        <foaf:givenName>Alessandro</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_653"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Distributional Models of Word Meaning</dc:title>
+        <dcterms:abstract>Distributional semantics is a usage-based model of meaning, based on the assumption that the statistical distribution of linguistic items in context plays a key role in characterizing their semantic behavior. Distributional models build semantic representations by extracting co-occurrences from corpora and have become a mainstream research paradigm in computational linguistics. In this review, I present the state of the art in distributional semantics, focusing on its assets and limits as a model of meaning and as a method for semantic analysis.</dcterms:abstract>
+        <dc:date>2018/01/14</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.annualreviews.org/content/journals/10.1146/annurev-linguistics-030514-125254</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:37:43</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.annualreviews.org</z:libraryCatalog>
+        <bib:pages>151-171</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2333-9683,%202333-9691">
+        <dc:identifier>DOI 10.1146/annurev-linguistics-030514-125254</dc:identifier>
+        <prism:volume>4</prism:volume>
+        <dc:title>Annual Review of Linguistics</dc:title>
+        <dc:identifier>ISSN 2333-9683, 2333-9691</dc:identifier>
+        <prism:number>Volume 4, 2018</prism:number>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_653">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Lenci - 2018 - Distributional Models of Word Meaning.pdf"/>
+        <dc:title>全文</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.annualreviews.org/doi/pdf/10.1146/annurev-linguistics-030514-125254</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:37:49</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://escholarship.org/uc/item/79w838g1">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>8</prism:volume>
+                <dc:title>Proceedings of the Annual Meeting of the Cognitive Science Society</dc:title>
+                <prism:number>0</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hinton</foaf:surname>
+                        <foaf:givenName>Geoffrey E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_635"/>
+        <dc:title>Learning Distributed Representations of Concepts</dc:title>
+        <dcterms:abstract>Concepts can be represented by distributed patterns of activity in networks of neuron-like units. One advantage of this kind of representation is that it leads to automatic generalization. When the weights in the network are changed to incorporate new knowledge about one concept, the changes affect the knowledge associated with other concepts that are represented by similar activity patterns. There have been numerous demonstrations of sensible generalization which have depended on the experimenter choosing appropriately similar patterns for different concepts. This paper shows how the network can be made to choose the patterns itself when shown a set of propositions that use the concepts. It chooses patterns which make explicit the underlying features that are only implicit in the propositions it is shown.</dcterms:abstract>
+        <dc:date>1986</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://escholarship.org/uc/item/79w838g1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-27 09:56:22</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>escholarship.org</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_635">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Hinton - 1986 - Learning Distributed Representations of Concepts.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://escholarship.org/content/qt79w838g1/qt79w838g1.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-27 09:56:26</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://aclanthology.org/J12-1002/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1162/COLI_a_00084</dc:identifier>
+                <prism:volume>38</prism:volume>
+                <dc:title>Computational Linguistics</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>MIT Press</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Cambridge, MA</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Clarke</foaf:surname>
+                        <foaf:givenName>Daoud</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_661"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>A Context-Theoretic Framework for Compositionality in Distributional Semantics</dc:title>
+        <dc:date>2012-03</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/J12-1002/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 08:04:10</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>41–71</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_661">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Clarke - 2012 - A Context-Theoretic Framework for Compositionality in Distributional Semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/J12-1002.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 08:04:13</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/C14-1137/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of COLING 2014, the 25th International Conference on Computational Linguistics: Technical Papers</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Dublin City University and Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Dublin, Ireland</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Grave</foaf:surname>
+                        <foaf:givenName>Édouard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Obozinski</foaf:surname>
+                        <foaf:givenName>Guillaume</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bach</foaf:surname>
+                        <foaf:givenName>Francis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tsujii</foaf:surname>
+                        <foaf:givenName>Junichi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hajic</foaf:surname>
+                        <foaf:givenName>Jan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_649"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>A Markovian approach to distributional semantics with application to semantic compositionality</dc:title>
+        <dc:date>2014-08</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/C14-1137/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:49:52</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>1447–1456</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>COLING 2014</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_649">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Grave 等 - 2014 - A Markovian approach to distributional semantics with application to semantic compositionality.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/C14-1137.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:49:56</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.annualreviews.org/content/journals/10.1146/annurev-linguistics-011619-030303">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1146/annurev-linguistics-011619-030303</dc:identifier>
+                <prism:volume>6</prism:volume>
+                <dc:title>Annual Review of Linguistics</dc:title>
+                <dc:identifier>ISSN 2333-9683, 2333-9691</dc:identifier>
+                <prism:number>Volume 6, 2020</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Annual Reviews</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Boleda</foaf:surname>
+                        <foaf:givenName>Gemma</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_651"/>
+        <dc:title>Distributional Semantics and Linguistic Theory</dc:title>
+        <dcterms:abstract>Distributional semantics provides multidimensional, graded, empirically induced word representations that successfully capture many aspects of meaning in natural languages, as shown by a large body of research in computational linguistics; yet, its impact in theoretical linguistics has so far been limited. This review provides a critical discussion of the literature on distributional semantics, with an emphasis on methods and results that are relevant for theoretical linguistics, in three areas: semantic change, polysemy and composition, and the grammar–semantics interface (specifically, the interface of semantics with syntax and with derivational morphology). The goal of this review is to foster greater cross-fertilization of theoretical and computational approaches to language as a means to advance our collective knowledge of how it works.</dcterms:abstract>
+        <dc:date>2020/01/14</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.annualreviews.org/content/journals/10.1146/annurev-linguistics-011619-030303</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:44:03</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.annualreviews.org</z:libraryCatalog>
+        <bib:pages>213-234</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_651">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Boleda - 2020 - Distributional Semantics and Linguistic Theory.pdf"/>
+        <dc:title>全文</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.annualreviews.org/doi/pdf/10.1146/annurev-linguistics-011619-030303</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:44:09</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.19678/j.issn.1000-3428.0068086">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.19678/j.issn.1000-3428.0068086</dc:identifier>
+                <prism:volume>50</prism:volume>
+                <dc:title>计算机工程</dc:title>
+                <prism:number>9</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>魏嵬</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>丁香香</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>郭梦星</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>杨钊</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>刘辉</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_662"/>
+        <dc:title>文本相似度计算方法</dc:title>
+        <dcterms:abstract>文本相似度计算是自然语言处理的一部分，用来计算两个词、句子及文本之间的相似程度，具有多种应用场景，文本相似度计算的研究对于人工智能的发展有着重要作用。文本相似度计算起初基于字符串表面，随着词向量的提出，文本相似度计算可进行基于统计以及深度学习的建模与计算，也可与预训练模型相结合。首先，将文本相似度计算方法分为基于字符串、基于词向量、基于预训练模型、基于深度学习、其他方法5类，并对这些方法进行简要介绍。然后，根据不同文本相似度计算方法的原理，具体介绍了编辑距离、汉明距离、词袋模型、向量空间模型(VSM)、深度结构语义模型(DSSM)、句子嵌入的简单对比学习(SimCSE)等常见方法。最后，对文本相似度计算常用的数据集以及评价标准进行整理和分析，并对文本相似度计算的未来发展进行展望。</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doi.org/10.19678/j.issn.1000-3428.0068086</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 07:53:46</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Fund: 国家重点研发计划项目(2022YFE0138600)； 教育部人文社会科学研究规划基金(23YJA870011)； 重庆市计算智能重点实验室项目(2020FF02)；</dc:description>
+        <bib:pages>18-32</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_662">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="魏嵬 等 - 2024 - 文本相似度计算方法.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6KdrCpOSDrTKNGQdBiFAHwa0K7lBcrJ8XnDTvjmBracvcUo38nCQwE0t3hqC6ShOxk0l7b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk7rjz3t4BYKxcKBjRXBAaPFlgv7q8C%2BP7FPVW3hwYPcqveGzrp%2B41EH7caBaJ8FVkg%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 07:53:49</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=&amp;filename=">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>33</prism:volume>
+                <dc:title>计算机技术与发展</dc:title>
+                <prism:number>12</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>安俊秀</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>蒋思畅</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_663"/>
+        <dc:title>面向自然语言处理的词向量模型研究综述</dc:title>
+        <dcterms:abstract>从20世纪50年代至今，自然语言处理(Natural Language Processing, NLP)取得了长足的发展。早期的词向量模型证明了对该领域的研究需要使用数学方法，而不是人类的语言规则。进入21世纪后，静态模型以深度学习技术为基础，在很多任务中取得了不错的表现；动态模型再将预训练技术融入进来，实现了根据语境对词向量进行调整的功能，为NLP领域带来了里程碑式的突破，后续研究在此基础上向各领域延伸扩展，并且在现实生活中得到了大规模的应用。文章首先对词向量模型及其发展历史做了介绍，然后分析了现代的词向量模型(NNLM,Word2Vec, FastText, Glove, ELMo, GPT,BERT),其次说明了多种基于预训练技术的扩展模型和当前自然语言处理技术的应用现状，最后总结了目前存在的主要问题，并提出对未来研究的展望。</dcterms:abstract>
+        <dc:date>2023</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=&amp;filename=</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 07:53:17</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Fund: 国家社会科学基金项目(22BXW048)；</dc:description>
+        <bib:pages>17-22</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_663">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="安俊秀和蒋思畅 - 2023 - 面向自然语言处理的词向量模型研究综述.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6KdrCpOSDrTKNGQdBiFAHwa0Kfvszz%2B0%2BW6BDPUSCDKFLc7EClq3P7I7CwS0FQFNtL%2B57b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk2NmrthIBQiUVKNseDXkALJlgv7q8C%2BP7FPVW3hwYPcqveGzrp%2B41EH7caBaJ8FVkg%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 07:53:18</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CCJD&amp;dbname=CCJDLAST2&amp;filename=YLYY202402009">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>11</prism:volume>
+                <dc:title>语料库语言学</dc:title>
+                <prism:number>2</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>杨艺</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_693"/>
+        <dc:subject>Done</dc:subject>
+        <dc:title>词向量在语言学研究中的应用</dc:title>
+        <dcterms:abstract>词向量是计算语言学领域的重要方法，在神经网络学习的发展中扮演着重要角色。本文介绍了词向量的理论背景和基本原理，总结了词向量在语言学前沿研究中的应用，及其与其他方法结合的潜力，并讨论了这一方法的优势及不足，旨在加强国内语言学界对词向量应用的研究兴趣，以进一步推动这一领域的发展，为语言学研究带来新的视角和方法。</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CCJD&amp;dbname=CCJDLAST2&amp;filename=YLYY202402009</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 01:58:23</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Fund: 欧洲研究委员会高级项目（SUBLIMINAL-101054902）的资助；</dc:description>
+        <bib:pages>115-126</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_693">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="词向量在语言学研究中的应用_杨艺.pdf"/>
+        <dc:title>词向量在语言学研究中的应用_杨艺</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFDLAST2025&amp;filename=DDYX202404003">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>26</prism:volume>
+                <dc:title>当代语言学</dc:title>
+                <prism:number>4</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>施建军</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_694"/>
+        <dc:subject>Done</dc:subject>
+        <dc:title>大语言模型词向量的语言学价值及其应用所面临的课题</dc:title>
+        <dcterms:abstract>词向量是利用大语言模型提取的人类语言的数学表征，可为语言研究提供科学手段。词向量的方法论价值在于引入数学方法研究语言规律，为解决语言计算问题打下了理论基础。研究表明，用词向量可以实现一些语义和语法关系的计算，在解决语言学问题上具有应用价值。词向量技术虽然已经达到一定的高度，但在利用词向量开展语言学研究时仍面临一些课题，如语言学研究中词向量的应用范式、跨语言研究词向量的应用等等。</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFDLAST2025&amp;filename=DDYX202404003</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 01:57:46</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Fund: 国家社科基金重点项目“基于词向量的中日现代语言通用汉字词汇语义计量研究”(22AYY024)的阶段性成果；</dc:description>
+        <bib:pages>496-512</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_694">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="大语言模型词向量的语言学价值及其应用所面临的课题_施建军.pdf"/>
+        <dc:title>大语言模型词向量的语言学价值及其应用所面临的课题_施建军</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFDLAST2023&amp;filename=GWJX202301004">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>外语教学理论与实践</dc:title><prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>施建军</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>刘磊</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>周瓴</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_776"/>
+        <dc:title>基于词向量的汉日通用汉字词语义计量研究方法探索</dc:title>
+        <dcterms:abstract>中日现代语言通用汉字词各义项在两种语言中的使用情况一直是学界关注的难题。基于高频中日同形词的研究结果表明，利用BERT词向量技术对日语目标词义项统计的平均准确率达到了90%,最高达到97%;对汉语目标词义项统计的平均准确率达到了88.3%,最高也达到97%,利用词向量技术对中日汉字词汇语义开展计量研究具备可行性。同时研究还发现，传统词典义项设立的科学性、例句规范性和句长等因素都会对基于词向量的语义分析产生影响。</dcterms:abstract>
+        <dc:date>2023</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFDLAST2023&amp;filename=GWJX202301004</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-21 03:07:31</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Fund: 2022年度国家社科基金重点项目“基于词向量的中日现代语言汉字词汇语义计量研究”(批准号：22AYY024)中期成果；</dc:description>
+        <bib:pages>18-36</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_776">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="施建军 等 - 2023 - 基于词向量的汉日通用汉字词语义计量研究方法探索.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6KdpfnxH0ifbNup32DgGqxCY8e3v4vDpg2FJEyMpB445hYiMiXMcCWXKcPp148HDVn9x7b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIkzsEKMvX%2FN411DtHt0YYW%2Bdlgv7q8C%2BP7FPVW3hwYPcqveGzrp%2B41EH7caBaJ8FVkg%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-21 03:07:32</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://link.cnki.net/doi/10.27316/d.cnki.gswyu.2025.000653">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>上海外国语大学</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>沈纳川</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:contributors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>施建军</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:contributors>
+        <link:link rdf:resource="#item_784"/>
+        <dc:title>基于BERT语言模型词向量的日语格助词「で」「に」用法研究</dc:title>
+        <dcterms:abstract>格助词是日语的重要虚词。格助词被认为存在多义性问题,即同一格助词在不同语境中可以表示多种不同的语义关系。传统上,这些关系在日语语言学研究或日语教学中通常被称为“用法”。
+目前与日语格助词用法相关的研究主要基于母语者的经验来解释格助词用法类别,虽然目前有关日语格助词的理论体系较为发达,但普遍存在分类比较主观、缺少实证数据支持等问题。具体表现为,不同研究者提出的用法分类方案没有取得统一,且其中部分分类方案存在边界模糊等问题。
+本研究关注被认为用法较多且复杂的「で」和「に」等两个格助词,旨在以BERT语言模型词向量为工具,通过计算手段,探索两个格助词用法划分方案和大模型技术在该领域研究中的有效性。实验表明,BERT模型能够有效捕捉格助词与中心词(存在格支配关系的词)之间的语法关系,证明了使用该方法具有可行性。
+本研究通过BERT模型生成的动态词向量,进一步探讨了日语格助词「で」和「に」的用法区分。基于词向量的聚类结果显示各用法在空间中边界模糊,说明这两个格助词各个用法之间存在连续性,无监督学习的方法不能对其进行有效划分,但是,基于机器学习的分类算法却可以取得较好效果。结合格助词意义用法的传统理...</dcterms:abstract>
+        <dc:date>2026-01-16</dc:date>
+        <dc:identifier>DOI 10.27316/d.cnki.gswyu.2025.000653</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.cnki.net/doi/10.27316/d.cnki.gswyu.2025.000653</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-09 06:35:56</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Major: 外国语言学及应用语言学</dc:description>
+        <z:type>硕士学位论文</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_784">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="沈纳川 - 2026 - 基于BERT语言模型词向量的日语格助词「で」「に」用法研究.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyTVxWqfZ5xsj5Wct2j1CzWtVkTBStnvQmcAhRPkKHDP3EGvHeYItLBEMAvNuYTHMHQil80vbNomKFjMOhCCNkgbRL5TrvbD%2FzoXbHrAua2D%2FEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1OnxAObnBtMSMRflIfhax3xM1LAz5ccy97NtK8lm7%2BuLfE0INJdl1quo7YLY1aqNDsHQ%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-09 06:35:58</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/L18-1550.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the eleventh international conference on language resources and evaluation (LREC 2018)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Grave</foaf:surname>
+                        <foaf:givenName>Edouard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bojanowski</foaf:surname>
+                        <foaf:givenName>Piotr</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gupta</foaf:surname>
+                        <foaf:givenName>Prakhar</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Joulin</foaf:surname>
+                        <foaf:givenName>Armand</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mikolov</foaf:surname>
+                        <foaf:givenName>Tomáš</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_786"/>
+        <dc:title>Learning word vectors for 157 languages</dc:title>
+        <dc:date>2018</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/L18-1550.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-08 01:03:16</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_786">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Grave 等 - 2018 - Learning word vectors for 157 languages.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/L18-1550.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-08 01:03:18</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.20139/j.issn.1001-5795.2021.01.001">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.20139/j.issn.1001-5795.2021.01.001</dc:identifier>
+                <dc:title>外语电化教学</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>冯志伟</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_837"/>
+        <dc:title>生成词向量的三种方法</dc:title>
+        <dcterms:abstract>在人工智能时代,神经网络已成为自然语言处理的一种重要工具。为了建立用于自然语言处理的神经网络系统,必须进行词向量的生成。本文讨论生成词向量的三种方法:连续跳元和连续词袋的方法、奇异值分解的方法、布劳恩聚类的方法。使用这些方法可以生成稠密的词向量,从而改进自然语言处理中神经网络的性能。这种稠密的词向量具有很多潜在优点。它们容易作为连续的实数值特征被纳入深度学习系统中,并在自然语言处理的神经网络系统中更好地发挥词嵌入的作用。连续跳元和连续词袋的方法通过发现嵌入的方式来学习词嵌入,在这样的嵌入中,邻近的单词具有较高的点积,而噪声词则具有较低的点积。因而这种方法可以训练一个神经网络来预测邻近的单词。在语义上相似的单词在文本中出现时常常是彼此邻近的,所以,如果能够很好地预测邻近单词的词嵌入,就可以较好地表示单词之间的相似性。在计算词嵌入时,这种方法得到广泛的采用,而且是行之有效的。奇异值分解是发现数据集合中最为重要的维度的方法。这种方法能够用于从完整的词项一词项矩阵或词项一文献矩阵中构建维度较低的词嵌入。布劳恩聚类方法是推导词向量表示的一种聚类算法。这种方法根据前面单词和后面单词之间的关联特征来对单词进行聚类。其算法使用了基于类别的语言模型。布劳恩聚类可以用来给单词建立二进制符号的向量,使其具有句法表示的功能。</dcterms:abstract>
+        <dc:date>2021</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doi.org/10.20139/j.issn.1001-5795.2021.01.001</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 02:12:09</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>18-26</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_837">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="冯志伟 - 2021 - 生成词向量的三种方法.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6KdoabmU4NncMetQGnHwQAYvksGzfWyNhNsWVkhoTB%2F1ol7r5b74taXz5qhI6G%2F72StZ7b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk1UYfZQwBghnxCYGkcEgPTVlgv7q8C%2BP7FPVW3hwYPcqveGzrp%2B41EH7caBaJ8FVkg%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 02:12:12</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/W14-1618/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.3115/v1/W14-1618</dc:identifier>
+                <dc:title>Proceedings of the Eighteenth Conference on Computational Natural Language Learning</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Ann Arbor, Michigan</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Levy</foaf:surname>
+                        <foaf:givenName>Omer</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Goldberg</foaf:surname>
+                        <foaf:givenName>Yoav</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Morante</foaf:surname>
+                        <foaf:givenName>Roser</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yih</foaf:surname>
+                        <foaf:givenName>Scott Wen-tau</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_839"/>
+        <dc:title>Linguistic Regularities in Sparse and Explicit Word Representations</dc:title>
+        <dc:date>2014-06</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/W14-1618/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 07:38:34</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>171–180</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>CoNLL 2014</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_839">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Levy和Goldberg - 2014 - Linguistic Regularities in Sparse and Explicit Word Representations.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/W14-1618.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 07:38:36</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://openreview.net/forum?id=SyK00v5xx">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Arora</foaf:surname>
+                        <foaf:givenName>Sanjeev</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Liang</foaf:surname>
+                        <foaf:givenName>Yingyu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ma</foaf:surname>
+                        <foaf:givenName>Tengyu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_840"/>
+        <dc:title>A Simple but Tough-to-Beat Baseline for Sentence Embeddings</dc:title>
+        <dcterms:abstract>The success of neural network methods for computing word embeddings has motivated methods for generating semantic embeddings of longer pieces of text, such as sentences and paragraphs. Surprisingly, Wieting et al (ICLR'16) showed that such complicated methods are outperformed, especially in out-of-domain (transfer learning) settings, by simpler methods involving mild retraining of word embeddings and basic linear regression. The method of Wieting et al. requires retraining with a substantial labeled dataset such as Paraphrase Database (Ganitkevitch et al., 2013). The current paper goes further, showing that the following completely unsupervised sentence embedding is a formidable baseline: Use word embeddings computed using one of the popular methods on unlabeled corpus like Wikipedia, represent the sentence by a weighted average of the word vectors, and then modify them a bit using PCA/SVD. This weighting improves performance by about 10% to 30% in textual similarity tasks, and beats sophisticated supervised methods including RNN's and LSTM's. It even improves Wieting et al.'s embeddings. This simple method should be used as the baseline to beat in future, especially when labeled training data is scarce or nonexistent. The paper also gives a theoretical explanation of the success of the above unsupervised method using a latent variable generative model for sentences, which is a simple extension of the model in Arora et al. (TACL'16) with new &quot;smoothing&quot; terms that allow for words occurring out of context, as well as high probabilities for words like and, not in all contexts.</dcterms:abstract>
+        <dc:date>2017/02/06</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://openreview.net/forum?id=SyK00v5xx</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 07:25:26</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>openreview.net</z:libraryCatalog>
+        <bib:presentedAt>
+            <bib:Conference>
+                <dc:title>International Conference on Learning Representations</dc:title>
+            </bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_840">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Arora 等 - 2017 - A Simple but Tough-to-Beat Baseline for Sentence Embeddings.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://openreview.net/pdf?id=SyK00v5xx</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 07:25:31</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.20139/j.issn.1001-5795.2019.01.001">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.20139/j.issn.1001-5795.2019.01.001</dc:identifier>
+                <dc:title>外语电化教学</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>冯志伟</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_844"/>
+        <dc:title>词向量及其在自然语言处理中的应用</dc:title>
+        <dcterms:abstract>词向量来源于语言学中的&quot;价值&quot;和&quot;分布&quot;等概念。文章分析了词向量的语言学根据,介绍了词向量的矩阵描述和计算方法,说明了词向量将有助于揭示神经机器翻译这个&quot;黑箱&quot;的秘密。</dcterms:abstract>
+        <dc:date>2019</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doi.org/10.20139/j.issn.1001-5795.2019.01.001</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 02:00:24</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>3-11</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_844">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="词向量及其在自然语言处理中的应用_冯志伟.pdf"/>
+        <dc:title>词向量及其在自然语言处理中的应用_冯志伟</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://link.cnki.net/doi/10.27461/d.cnki.gzjdx.2025.000117">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>浙江大学</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>蒋泽华</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:contributors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>钱秀莹</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>S.Q.Siew</foaf:surname>
+                        <foaf:givenName>Cynthia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:contributors>
+        <link:link rdf:resource="#item_845"/>
+        <dc:title>基于分布式语义网络的中文双字词字义激活机制研究</dc:title>
+        <dcterms:abstract>中文的词语间缺乏明显的间隔,且其书写单元为汉字。汉字既是词汇构成的基本单位,又具备独立的语义功能。这一特性使得中文词汇识别中“字”与“词”孰为基本加工单元成为认知心理学研究的重要议题。目前研究存在诸多空缺:一方面,当前关于字词加工单元之争的研究主要涉及正字法层面,而对语义加工的探究相对较少;另一方面,在已有的语义加工研究中,字义在词汇识别中的激活状态及作用机制仍存在理论争议。整词优先理论认为词汇是中文语义加工的基本单位,汉字主要承担正字法功能;字义激活理论则主张字义在词汇加工中被激活且作用于后续的加工。此外,现有研究多局限于单一实验范式和特定材料,未能充分阐释中文词汇识别的具体语义激活机制。更重要的是,字义与词义是否并行激活,抑或只激活其中一种语义表征,在中文研究中尚缺乏系统的实证研究,亟需深入探讨。
+本研究以双字词为主要研究对象,结合行为学实验与计算建模,系统考察字义在中文词汇识别中的作用机制,探究在不同的语义加工路径中,字义在词汇识别过程中是否被激活,以及词义是否与字义并行激活。首先,基于SUBTLEX-CH(Cai&amp;Brysbaert,2010)语料分别构建字义和词义的分布...</dcterms:abstract>
+        <dc:date>2025-10-16</dc:date>
+        <dc:identifier>DOI 10.27461/d.cnki.gzjdx.2025.000117</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.cnki.net/doi/10.27461/d.cnki.gzjdx.2025.000117</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 01:59:13</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Major: 心理学</dc:description>
+        <z:type>博士学位论文</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_845">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="基于分布式语义网络的中文双字词字义激活机制研究_蒋泽华.pdf"/>
+        <dc:title>基于分布式语义网络的中文双字词字义激活机制研究_蒋泽华</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/N19-1423/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.18653/v1/N19-1423</dc:identifier>
+                <dc:title>Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Minneapolis, Minnesota</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Devlin</foaf:surname>
+                        <foaf:givenName>Jacob</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chang</foaf:surname>
+                        <foaf:givenName>Ming-Wei</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lee</foaf:surname>
+                        <foaf:givenName>Kenton</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Toutanova</foaf:surname>
+                        <foaf:givenName>Kristina</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Burstein</foaf:surname>
+                        <foaf:givenName>Jill</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Doran</foaf:surname>
+                        <foaf:givenName>Christy</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Solorio</foaf:surname>
+                        <foaf:givenName>Thamar</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_846"/>
+        <dc:title>BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</dc:title>
+        <dcterms:abstract>We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5 (7.7 point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).</dcterms:abstract>
+        <dc:date>2019-06</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/N19-1423/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:39:17</dcterms:dateSubmitted>
+        <z:shortTitle>BERT</z:shortTitle>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>4171–4186</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>NAACL-HLT 2019</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_846">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Devlin 等 - 2019 - BERT Pre-training of Deep Bidirectional Transformers for Language Understanding.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/N19-1423.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:39:19</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/1607.01759">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Joulin</foaf:surname>
+                        <foaf:givenName>Armand</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Grave</foaf:surname>
+                        <foaf:givenName>Edouard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bojanowski</foaf:surname>
+                        <foaf:givenName>Piotr</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mikolov</foaf:surname>
+                        <foaf:givenName>Tomas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_847"/>
+        <dc:title>Bag of Tricks for Efficient Text Classification</dc:title>
+        <dcterms:abstract>This paper explores a simple and efficient baseline for text classification. Our experiments show that our fast text classifier fastText is often on par with deep learning classifiers in terms of accuracy, and many orders of magnitude faster for training and evaluation. We can train fastText on more than one billion words in less than ten minutes using a standard multicore~CPU, and classify half a million sentences among~312K classes in less than a minute.</dcterms:abstract>
+        <dc:date>2016-08-09</dc:date>
+        <dc:identifier>DOI 10.48550/arXiv.1607.01759</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/1607.01759</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:38:55</dcterms:dateSubmitted>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:description>arXiv:1607.01759 [cs]</dc:description>
+        <prism:number>arXiv:1607.01759</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_847">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Joulin 等 - 2016 - Bag of Tricks for Efficient Text Classification.pdf"/>
+        <dc:title>Preprint PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/pdf/1607.01759v3</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:38:56</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="http://arxiv.org/abs/1607.04606">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>arXiv</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bojanowski</foaf:surname>
+                        <foaf:givenName>Piotr</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Grave</foaf:surname>
+                        <foaf:givenName>Edouard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Joulin</foaf:surname>
+                        <foaf:givenName>Armand</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mikolov</foaf:surname>
+                        <foaf:givenName>Tomas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_851"/>
+        <dc:title>Enriching Word Vectors with Subword Information</dc:title>
+        <dcterms:abstract>Continuous word representations, trained on large unlabeled corpora are useful for many natural language processing tasks. Popular models that learn such representations ignore the morphology of words, by assigning a distinct vector to each word. This is a limitation, especially for languages with large vocabularies and many rare words. In this paper, we propose a new approach based on the skipgram model, where each word is represented as a bag of character $n$-grams. A vector representation is associated to each character $n$-gram; words being represented as the sum of these representations. Our method is fast, allowing to train models on large corpora quickly and allows us to compute word representations for words that did not appear in the training data. We evaluate our word representations on nine different languages, both on word similarity and analogy tasks. By comparing to recently proposed morphological word representations, we show that our vectors achieve state-of-the-art performance on these tasks.</dcterms:abstract>
+        <dc:date>2017-06-19</dc:date>
+        <dc:identifier>DOI 10.48550/arXiv.1607.04606</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/1607.04606</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:35:35</dcterms:dateSubmitted>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <dc:description>arXiv:1607.04606 [cs]</dc:description>
+        <prism:number>arXiv:1607.04606</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_851">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Bojanowski 等 - 2017 - Enriching Word Vectors with Subword Information.pdf"/>
+        <dc:title>Preprint PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/pdf/1607.04606v2</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:35:38</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+</rdf:RDF>

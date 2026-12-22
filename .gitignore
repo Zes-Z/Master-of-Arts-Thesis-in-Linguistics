@@ -1,0 +1,10 @@
+config.local.toml
+.venv/
+__pycache__/
+*.py[cod]
+
+xlsx2db2compute.py
+source
+论文笔记
+研究生论文zh.docx
+修士論文ja.docx

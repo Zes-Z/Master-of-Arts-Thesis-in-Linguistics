@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>複合動詞の語ベクトル空間 | PCA・クラスタリング</title>
+  <style>
+    :root { color-scheme: light; --ink:#203349; --muted:#617187; --line:#dbe3eb; --blue:#427fa8; --panel:#fff; --wash:#f4f7fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans CJK JP","Yu Gothic",sans-serif; background:var(--wash); color:var(--ink); }
+    .shell { max-width:1720px; margin:auto; padding:30px 32px 38px; }
+    .mast { display:flex; justify-content:space-between; align-items:flex-start; gap:20px; margin-bottom:22px; }
+    h1 { margin:0; font-size:27px; letter-spacing:.015em; line-height:1.3; }
+    .subtitle { margin:8px 0 0; color:var(--muted); font-size:14px; line-height:1.6; }
+    .stamp { text-align:right; color:var(--muted); font-size:13px; line-height:1.55; white-space:nowrap; }
+    .stats { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-bottom:16px; }
+    .stat { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 17px; min-height:76px; }
+    .stat .k { font-size:12px; color:var(--muted); margin-bottom:6px; }
+    .stat .v { font-size:21px; font-weight:700; font-variant-numeric:tabular-nums; }
+    .toolbar { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 16px; display:flex; flex-wrap:wrap; align-items:end; gap:10px 16px; margin-bottom:16px; }
+    label.control { display:flex; flex-direction:column; gap:5px; font-size:12px; color:var(--muted); }
+    select,input,button { font:inherit; }
+    select,input[type="search"] { height:36px; background:#fff; color:var(--ink); border:1px solid #cfd9e3; border-radius:7px; padding:0 10px; min-width:130px; outline-color:#6c9dc6; }
+    input[type="search"] { min-width:190px; }
+    button { height:36px; border:1px solid #cfd9e3; background:white; color:var(--ink); border-radius:7px; padding:0 12px; cursor:pointer; }
+    button:hover { background:#eef4f9; }
+    .toolbar .buttons { display:flex; gap:6px; margin-left:auto; }
+    .grid { display:grid; grid-template-columns:minmax(560px,1.5fr) minmax(360px,.82fr); gap:16px; align-items:stretch; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:17px 18px 16px; min-width:0; }
+    .panel-title { margin:0; font-size:17px; line-height:1.4; }
+    .panel-note { margin:6px 0 0; color:var(--muted); font-size:12px; line-height:1.55; }
+    .canvas-wrap { position:relative; height:min(62vh,650px); min-height:460px; margin-top:12px; border:1px solid #e7edf3; border-radius:10px; overflow:hidden; background:#fff; }
+    canvas { display:block; width:100%; height:100%; cursor:crosshair; touch-action:none; }
+    canvas.dragging { cursor:grabbing; }
+    .tooltip { position:absolute; display:none; pointer-events:none; z-index:4; background:#203349; color:white; padding:7px 10px; border-radius:6px; font-size:12px; line-height:1.45; box-shadow:0 4px 14px #15263833; max-width:250px; }
+    .legend { display:flex; flex-wrap:wrap; gap:7px 16px; margin:11px 2px 2px; min-height:21px; }
+    .legend span { display:inline-flex; align-items:center; gap:6px; color:#596b7d; font-size:12px; white-space:nowrap; }
+    .dot { width:10px; height:10px; border-radius:50%; flex:none; }
+    .data-count { color:var(--muted); margin-top:10px; font-size:12px; }
+    .right-section { border-top:1px solid var(--line); padding-top:17px; margin-top:17px; }
+    .right-section:first-of-type { border-top:0; padding-top:2px; margin-top:8px; }
+    .section-head { display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin-bottom:10px; }
+    .section-head h3 { margin:0; font-size:14px; }
+    .section-head small { color:var(--muted); }
+    .cluster-bar { display:grid; grid-template-columns:40px 1fr 45px; align-items:center; gap:10px; margin:10px 0; font-size:12px; cursor:pointer; }
+    .cluster-bar .track,.neighbor .track { height:9px; background:#ecf1f6; border-radius:20px; overflow:hidden; }
+    .cluster-bar .fill,.neighbor .fill { display:block; height:100%; border-radius:20px; }
+    .cluster-bar .num { text-align:right; font-variant-numeric:tabular-nums; color:#586b7e; }
+    .detail-empty { border:1px dashed #c9d4de; border-radius:10px; padding:20px; color:var(--muted); line-height:1.65; font-size:13px; }
+    .word-head { display:flex; justify-content:space-between; align-items:start; gap:10px; }
+    .word-name { font-size:24px; font-weight:700; line-height:1.3; }
+    .word-gloss { margin-top:4px; color:var(--muted); font-size:12px; }
+    .badge { border:1px solid #d8e3ed; border-radius:6px; background:#f4f8fb; color:#385a78; padding:4px 7px; white-space:nowrap; font-size:12px; }
+    .meta { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:15px; }
+    .meta div { background:#f5f8fb; border-radius:8px; padding:8px 9px; }
+    .meta small { color:var(--muted); display:block; font-size:11px; margin-bottom:4px; }
+    .meta strong { display:block; font-size:14px; font-variant-numeric:tabular-nums; }
+    .neighbor { display:grid; grid-template-columns:minmax(0,1fr) minmax(38px, 22%) 42px; align-items:center; gap:8px; padding:7px 0; border-bottom:1px solid #eef2f5; font-size:12px; cursor:pointer; }
+    .neighbor:hover { color:#2e759e; }
+    .neighbor .name { font-weight:600; overflow-wrap:anywhere; }
+    .neighbor .value { text-align:right; font-variant-numeric:tabular-nums; color:#637487; }
+    .help { margin-top:16px; color:#66788b; font-size:12px; line-height:1.7; }
+    .help strong { color:#43586e; }
+    footer { color:#697a8c; font-size:11px; line-height:1.65; margin-top:16px; }
+    @media (max-width:1120px) { .grid { grid-template-columns:1fr; } .stats { grid-template-columns:repeat(3,1fr); } .canvas-wrap { height:550px; } }
+    @media (max-width:650px) { .shell { padding:18px 12px 26px; } .mast { display:block; } .stamp { text-align:left; margin-top:10px; } .stats { grid-template-columns:repeat(2,1fr); } .toolbar .buttons { margin-left:0; } .canvas-wrap { min-height:400px; height:460px; } .meta { grid-template-columns:repeat(2,1fr); } }
+    .vec { font: italic 700 1.1em "Times New Roman", "Hiragino Sans GB", "PingFang SC", "Noto Sans CJK SC", serif; color: #000; fill: #000; white-space: nowrap; }
+    .vec sub { font-size: .76em; line-height: 0; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="mast">
+      <div><h1>VV型複合動詞の語ベクトル空間</h1><p class="subtitle">「複合動詞」の 100 次元ベクトルによる K-means と PCA 投影</p></div>
+      <div class="stamp" id="stamp"></div>
+    </header>
+    <div class="stats">
+      <div class="stat"><div class="k">表示する複合動詞</div><div class="v" id="count-stat">—</div></div>
+      <div class="stat"><div class="k">元のベクトル空間</div><div class="v" id="dim-stat">—</div></div>
+      <div class="stat"><div class="k">PC1 の説明率</div><div class="v" id="pc1-stat">—</div></div>
+      <div class="stat"><div class="k">PC2 の説明率</div><div class="v" id="pc2-stat">—</div></div>
+      <div class="stat"><div class="k">選択中のクラスタ数</div><div class="v" id="k-stat">—</div></div>
+    </div>
+    <div class="toolbar">
+      <label class="control">色分け<select id="color-mode"><option value="cluster">クラスタ</option><option value="category">語構造</option></select></label>
+      <label class="control">語彙表収録<select id="coverage-filter"><option value="known">三語とも収録</option><option value="derived">一語以上未収録</option><option value="all">全語</option></select></label>
+      <label class="control">クラスタ数 K<select id="k-select"></select></label>
+      <label class="control">語構造で絞る<select id="category-filter"><option value="all">すべて</option></select></label>
+      <label class="control">クラスタで絞る<select id="cluster-filter"><option value="all">すべて</option></select></label>
+      <label class="control">語を検索<input id="search" type="search" placeholder="例「取り組む」"></label>
+      <div class="buttons"><button id="reset-view">表示をリセット</button><button id="download-png">図を PNG 保存</button></div>
+    </div>
+    <div class="grid">
+      <section class="panel">
+        <h2 class="panel-title">PCA による二次元投影</h2>
+        <p class="panel-note">スクロールで拡大・縮小、ドラッグで移動、点をクリックして詳細表示。収録条件ごとに PCA と 100 次元 K-means を再計算。</p>
+        <div class="canvas-wrap" id="canvas-wrap"><canvas id="plot"></canvas><div class="tooltip" id="tooltip"></div></div>
+        <div class="legend" id="legend"></div>
+        <div class="data-count" id="data-count"></div>
+      </section>
+      <aside class="panel">
+        <h2 class="panel-title">クラスタと語例</h2>
+        <p class="panel-note" id="method-summary"></p>
+        <div class="right-section">
+          <div class="section-head"><h3>クラスタの語数</h3><small>クリックで絞り込み</small></div>
+          <div id="cluster-bars"></div>
+        </div>
+        <div class="right-section">
+          <div class="section-head"><h3>選択した語</h3><small>近傍語は 100 次元の余弦類似度</small></div>
+          <div id="detail" class="detail-empty">左の点を選ぶか、上の検索欄から語を選択してください。ここに構成動詞、語構造、クラスタ、近傍の複合動詞が表示されます。</div>
+        </div>
+      </aside>
+    </div>
+    <footer>
+      PCA と K-means は <span class="vec">vec<sub>复合动词</sub></span> のみを使用します。収録条件を変えると、その集合の 100 次元単位ベクトルから両方を再計算します。異なる条件の PCA 座標やクラスタ番号は直接比較できません。PCA の二軸が保持する変動は一部のみであり、図上の距離だけから元の 100 次元の近さを判断しません。maxcos は参考値としてのみ表示します。
+    </footer>
+  </div>
+  <script id="data" type="application/json">__VECTOR_CLUSTER_DATA__</script>
+  <script>
+  (() => {
+    'use strict';
+    const wordForm = value => `「${value}」`;
+    const data = JSON.parse(document.getElementById('data').textContent);
+    let cohort = data.cohorts[data.defaultCohort];
+    let words = cohort.words;
+    let byName = new Map(words.map(w => [w.compound, w.id]));
+    const clusterPalette = ['#3182a3','#df813a','#35a289','#967ab1','#bd6b76','#7f9a4b','#c59043','#637caa'];
+    const categoryPalette = {'VV':'#387da2','Vs':'#dc863b','pV':'#38a483','V (一語化)':'#9b7db0'};
+    const otherColor = '#9ba8b5';
+    const $ = id => document.getElementById(id);
+    const pct = v => `${(100*v).toFixed(2)}%`;
+    const state = {cohort:data.defaultCohort, k:cohort.defaultK, mode:'cluster', category:'all', cluster:'all', selected:null, hover:null, drag:null, view:null};
+    const canvas = $('plot'), wrap = $('canvas-wrap'), ctx = canvas.getContext('2d');
+    const tooltip = $('tooltip');
+    const margins = {left:72,right:20,top:19,bottom:56};
+    let width=0,height=0,plot={};
+    function naturalView() {
+      const xs=words.map(w=>w.x), ys=words.map(w=>w.y);
+      const xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(...ys),ymax=Math.max(...ys);
+      const px=(xmax-xmin)*.06 || .1, py=(ymax-ymin)*.06 || .1;
+      return {xmin:xmin-px,xmax:xmax+px,ymin:ymin-py,ymax:ymax+py};
+    }
+    let natural = naturalView();
+    state.view={...natural};
+
+    function categoryColor(cat) { return categoryPalette[cat] || otherColor; }
+    function currentCluster(w) { return w.clusters[String(state.k)]; }
+    function visible(w) { return (state.category==='all' || w.category===state.category) && (state.cluster==='all' || currentCluster(w)===Number(state.cluster)); }
+    function dotColor(w) { return state.mode==='cluster' ? clusterPalette[currentCluster(w)%clusterPalette.length] : categoryColor(w.category); }
+    function screenX(x) { return plot.left+(x-state.view.xmin)/(state.view.xmax-state.view.xmin)*plot.width; }
+    function screenY(y) { return plot.top+(state.view.ymax-y)/(state.view.ymax-state.view.ymin)*plot.height; }
+    function dataX(x) { return state.view.xmin+(x-plot.left)/plot.width*(state.view.xmax-state.view.xmin); }
+    function dataY(y) { return state.view.ymax-(y-plot.top)/plot.height*(state.view.ymax-state.view.ymin); }
+
+    function resize() {
+      const rect=wrap.getBoundingClientRect(); width=rect.width; height=rect.height;
+      const dpi=window.devicePixelRatio||1;
+      canvas.width=Math.round(width*dpi); canvas.height=Math.round(height*dpi);
+      ctx.setTransform(dpi,0,0,dpi,0,0);
+      plot={left:margins.left,top:margins.top,width:width-margins.left-margins.right,height:height-margins.top-margins.bottom};
+      draw();
+    }
+    function draw() {
+      if (!plot.width) return;
+      ctx.clearRect(0,0,width,height);ctx.fillStyle='#fff';ctx.fillRect(0,0,width,height);
+      ctx.strokeStyle='#e9eef3';ctx.lineWidth=1;ctx.font='12px system-ui, sans-serif';ctx.fillStyle='#708093';
+      for(let i=0;i<=5;i++) {
+        const xx=plot.left+plot.width*i/5, yy=plot.top+plot.height*i/5;
+        ctx.beginPath();ctx.moveTo(xx,plot.top);ctx.lineTo(xx,plot.top+plot.height);ctx.stroke();
+        ctx.beginPath();ctx.moveTo(plot.left,yy);ctx.lineTo(plot.left+plot.width,yy);ctx.stroke();
+        const xv=state.view.xmin+(state.view.xmax-state.view.xmin)*i/5;
+        const yv=state.view.ymax-(state.view.ymax-state.view.ymin)*i/5;
+        ctx.textAlign='center';ctx.fillText(xv.toFixed(2),xx,plot.top+plot.height+20);
+        ctx.textAlign='right';ctx.fillText(yv.toFixed(2),plot.left-10,yy+4);
+      }
+      ctx.strokeStyle='#a9b6c3';ctx.lineWidth=1.2;ctx.strokeRect(plot.left,plot.top,plot.width,plot.height);
+      ctx.fillStyle='#50637a';ctx.font='13px system-ui, sans-serif';ctx.textAlign='center';
+      ctx.fillText(`PC1 (${pct(cohort.explained[0])})`,plot.left+plot.width/2,height-10);
+      ctx.save();ctx.translate(18,plot.top+plot.height/2);ctx.rotate(-Math.PI/2);ctx.fillText(`PC2 (${pct(cohort.explained[1])})`,0,0);ctx.restore();
+      ctx.save();ctx.beginPath();ctx.rect(plot.left,plot.top,plot.width,plot.height);ctx.clip();
+      for(const w of words) {
+        if(!visible(w) || w.id===state.selected) continue;
+        const x=screenX(w.x),y=screenY(w.y);
+        if(x<plot.left-4||x>plot.left+plot.width+4||y<plot.top-4||y>plot.top+plot.height+4) continue;
+        ctx.globalAlpha=.64;ctx.fillStyle=dotColor(w);ctx.beginPath();ctx.arc(x,y,3.0,0,Math.PI*2);ctx.fill();
+      }
+      ctx.globalAlpha=1;
+      if(state.selected!==null) {
+        const w=words[state.selected],x=screenX(w.x),y=screenY(w.y);
+        if(x>=plot.left&&x<=plot.left+plot.width&&y>=plot.top&&y<=plot.top+plot.height) {
+          ctx.strokeStyle='#172b42';ctx.lineWidth=2.1;ctx.fillStyle=dotColor(w);
+          ctx.beginPath();ctx.arc(x,y,8.2,0,Math.PI*2);ctx.fill();ctx.stroke();
+          ctx.fillStyle='#172b42';ctx.font='bold 13px system-ui, sans-serif';ctx.textAlign=x+12+ctx.measureText(wordForm(w.compound)).width>plot.left+plot.width?'right':'left';
+          ctx.fillText(wordForm(w.compound),x+(ctx.textAlign==='right'?-12:12),y<plot.top+20?y+23:y-10);
+        }
+      }
+      ctx.restore();
+      const n=words.filter(visible).length;
+      $('data-count').textContent=`表示条件に該当：${n.toLocaleString()} / ${words.length.toLocaleString()} 語。点の重なりは拡大して確認できます。`;
+    }
+    function closest(px,py,max=13) {
+      let best=null,bestD=max*max;
+      for(const w of words) {
+        if(!visible(w))continue;
+        const dx=screenX(w.x)-px,dy=screenY(w.y)-py,d=dx*dx+dy*dy;
+        if(d<bestD){best=w.id;bestD=d;}
+      }
+      return best;
+    }
+    function select(id) {
+      state.selected=id;
+      if(id!==null){const w=words[id];if(!visible(w)){state.category='all';state.cluster='all';$('category-filter').value='all';$('cluster-filter').value='all';}}
+      updateDetail();draw();
+    }
+    function updateDetail() {
+      const box=$('detail');
+      if(state.selected===null){box.className='detail-empty';box.textContent='左の点を選ぶか、上の検索欄から語を選択してください。ここに構成動詞、語構造、クラスタ、近傍の複合動詞が表示されます。';return;}
+      const w=words[state.selected];box.className='';box.replaceChildren();
+      const head=document.createElement('div');head.className='word-head';
+      const left=document.createElement('div');left.innerHTML=`<div class="word-name"></div><div class="word-gloss"></div>`;
+      left.querySelector('.word-name').textContent=wordForm(w.compound);
+      left.querySelector('.word-gloss').textContent=`${wordForm(w.pre)} ＋ ${wordForm(w.post)}`;
+      const badge=document.createElement('span');badge.className='badge';badge.textContent=w.category;
+      head.append(left,badge);box.append(head);
+      const meta=document.createElement('div');meta.className='meta';
+      const fields=[['語彙表収録',w.allThreeInVocab?'三語とも収録':'一語以上未収録'],['クラスタ',`C${currentCluster(w)+1} / K=${state.k}`],['maxcos',w.maxcos===null?'未計算':w.maxcos.toFixed(3)],['PCA 座標',`${w.x.toFixed(2)}, ${w.y.toFixed(2)}`]];
+      for(const [label,value] of fields){const d=document.createElement('div');const small=document.createElement('small'),strong=document.createElement('strong');small.textContent=label;strong.textContent=value;d.append(small,strong);meta.append(d);}box.append(meta);
+      const section=document.createElement('div');section.className='right-section';
+      const h=document.createElement('div');h.className='section-head';h.innerHTML='<h3>余弦類似度が高い近傍語</h3><small>上位 7 語</small>';section.append(h);
+      for(const [index,value] of w.neighbors){const target=words[index];const item=document.createElement('div');item.className='neighbor';item.title=`${wordForm(target.compound)} を選択`;const name=document.createElement('span');name.className='name';name.textContent=wordForm(target.compound);const track=document.createElement('div');track.className='track';const fill=document.createElement('span');fill.className='fill';fill.style.width=`${Math.max(0,Math.min(100,value*100))}%`;fill.style.background=categoryColor(target.category);track.append(fill);const val=document.createElement('span');val.className='value';val.textContent=value.toFixed(3);item.append(name,track,val);item.addEventListener('click',()=>{select(index);focusWord(words[index]);});section.append(item);}
+      box.append(section);
+    }
+    function focusWord(w) {
+      const v=state.view;
+      if(w.x<v.xmin||w.x>v.xmax||w.y<v.ymin||w.y>v.ymax){const spanX=v.xmax-v.xmin,spanY=v.ymax-v.ymin;state.view={xmin:w.x-spanX/2,xmax:w.x+spanX/2,ymin:w.y-spanY/2,ymax:w.y+spanY/2};draw();}
+    }
+    function updateK() {
+      $('k-stat').textContent=String(state.k);
+      const diagnostics=cohort.clusterDiagnostics[String(state.k)];
+      $('method-summary').textContent=`現在の収録条件の ${words.length} 語を独立に分析。K=${state.k}、各 K 10 回の初期化から最小慣性の解を採用。固定標本 ${cohort.silhouetteSample} 語の平均シルエット値 ${diagnostics.sampleSilhouette.toFixed(3)}。クラスタ番号に順位の意味はありません。`;
+      const filter=$('cluster-filter');filter.replaceChildren(new Option('すべて','all'));
+      for(let j=0;j<state.k;j++)filter.add(new Option(`C${j+1} (${diagnostics.sizes[j]} 語)`,String(j)));
+      state.cluster='all';filter.value='all';
+      const bars=$('cluster-bars');bars.replaceChildren();
+      const max=Math.max(...diagnostics.sizes);
+      diagnostics.sizes.forEach((size,j)=>{const item=document.createElement('div');item.className='cluster-bar';const lab=document.createElement('strong');lab.textContent=`C${j+1}`;const track=document.createElement('div');track.className='track';const fill=document.createElement('span');fill.className='fill';fill.style.width=`${100*size/max}%`;fill.style.background=clusterPalette[j];track.append(fill);const val=document.createElement('span');val.className='num';val.textContent=size.toLocaleString();item.append(lab,track,val);item.addEventListener('click',()=>{state.cluster=state.cluster===String(j)?'all':String(j);filter.value=state.cluster;draw();});bars.append(item);});
+      updateLegend();updateDetail();draw();
+    }
+    function updateLegend() {
+      const container=$('legend');container.replaceChildren();
+      if(state.mode==='cluster'){
+        const sizes=cohort.clusterDiagnostics[String(state.k)].sizes;
+        sizes.forEach((count,j)=>addLegend(`C${j+1} · ${count}`,clusterPalette[j]));
+      } else {
+        const counts=new Map();words.forEach(w=>counts.set(w.category,(counts.get(w.category)||0)+1));
+        for(const [cat,count] of counts)addLegend(`${cat} · ${count}`,categoryColor(cat));
+      }
+      function addLegend(label,color){const s=document.createElement('span');const dot=document.createElement('i');dot.className='dot';dot.style.background=color;s.append(dot,document.createTextNode(label));container.append(s);}
+    }
+    function setup() {
+      $('stamp').textContent=`${data.source} · ${data.rowsRead.toLocaleString()} 行${data.excluded.length?` · 除外 ${data.excluded.length} 語`:''}`;
+      $('count-stat').textContent=words.length.toLocaleString();$('dim-stat').textContent=`${data.dimension} 次元`;
+      $('pc1-stat').textContent=pct(cohort.explained[0]);$('pc2-stat').textContent=pct(cohort.explained[1]);
+      for(const k of Object.keys(cohort.clusterDiagnostics))$('k-select').add(new Option(k,k));$('k-select').value=String(state.k);
+      const cats=[...new Set(words.map(w=>w.category))];const priority=['VV','Vs','pV','V (一語化)'];cats.sort((a,b)=>{const ai=priority.indexOf(a),bi=priority.indexOf(b);return (ai<0?100:ai)-(bi<0?100:bi)||a.localeCompare(b);});
+      for(const cat of cats)$('category-filter').add(new Option(cat,cat));
+      for(const [name,label] of [['known','三語とも収録'],['derived','一語以上未収録'],['all','全語']]){
+        const option=$('coverage-filter').querySelector(`option[value="${name}"]`);
+        option.textContent=`${label}（${data.cohorts[name].words.length}）`;
+      }
+      $('coverage-filter').value=state.cohort;
+      $('coverage-filter').addEventListener('change',e=>{
+        state.cohort=e.target.value;cohort=data.cohorts[state.cohort];words=cohort.words;
+        byName=new Map(words.map(w=>[w.compound,w.id]));
+        state.k=cohort.defaultK;state.category='all';state.cluster='all';state.selected=null;
+        $('category-filter').replaceChildren(new Option('すべて','all'));
+        const categories=[...new Set(words.map(w=>w.category))];
+        const priority=['VV','Vs','pV','V (一語化)'];
+        categories.sort((a,b)=>{const ai=priority.indexOf(a),bi=priority.indexOf(b);return (ai<0?100:ai)-(bi<0?100:bi)||a.localeCompare(b);});
+        for(const category of categories)$('category-filter').add(new Option(category,category));
+        $('k-select').replaceChildren();
+        for(const k of Object.keys(cohort.clusterDiagnostics))$('k-select').add(new Option(k,k));
+        $('k-select').value=String(state.k);
+        $('count-stat').textContent=words.length.toLocaleString();
+        $('pc1-stat').textContent=pct(cohort.explained[0]);$('pc2-stat').textContent=pct(cohort.explained[1]);
+        natural=naturalView();state.view={...natural};tooltip.style.display='none';
+        updateK();
+      });
+      $('k-select').addEventListener('change',e=>{state.k=Number(e.target.value);updateK();});
+      $('color-mode').addEventListener('change',e=>{state.mode=e.target.value;updateLegend();draw();});
+      $('category-filter').addEventListener('change',e=>{state.category=e.target.value;draw();});
+      $('cluster-filter').addEventListener('change',e=>{state.cluster=e.target.value;draw();});
+      $('search').addEventListener('keydown',e=>{if(e.key!=='Enter')return;const q=e.target.value.trim().replace(/^「(.*)」$/, "$1").trim();if(!q)return;const exact=byName.get(q);const index=exact!==undefined?exact:words.find(w=>w.compound.includes(q))?.id;if(index!==undefined){select(index);focusWord(words[index]);}else{e.target.setCustomValidity('該当する複合動詞がありません');e.target.reportValidity();setTimeout(()=>e.target.setCustomValidity(''),1800);}});
+      $('reset-view').addEventListener('click',()=>{state.view={...natural};draw();});
+      $('download-png').addEventListener('click',()=>{const a=document.createElement('a');a.download=`compound-pca-${state.cohort}-k${state.k}-${state.mode}.png`;a.href=canvas.toDataURL('image/png');a.click();});
+      canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);const r=canvas.getBoundingClientRect();state.drag={x:e.clientX-r.left,y:e.clientY-r.top,view:{...state.view},moved:false};canvas.classList.add('dragging');});
+      canvas.addEventListener('pointermove',e=>{const r=canvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+        if(state.drag){const dx=x-state.drag.x,dy=y-state.drag.y;if(Math.abs(dx)+Math.abs(dy)>3)state.drag.moved=true;const sx=(state.drag.view.xmax-state.drag.view.xmin)/plot.width,sy=(state.drag.view.ymax-state.drag.view.ymin)/plot.height;state.view={xmin:state.drag.view.xmin-dx*sx,xmax:state.drag.view.xmax-dx*sx,ymin:state.drag.view.ymin+dy*sy,ymax:state.drag.view.ymax+dy*sy};tooltip.style.display='none';draw();return;}
+        const id=closest(x,y,9);if(id===null){tooltip.style.display='none';return;}const w=words[id];tooltip.style.display='block';tooltip.style.left=`${Math.min(x+15,width-245)}px`;tooltip.style.top=`${Math.max(8,y-40)}px`;tooltip.textContent=`${wordForm(w.compound)} · ${w.category} · C${currentCluster(w)+1}`;
+      });
+      canvas.addEventListener('pointerup',e=>{if(!state.drag)return;const moved=state.drag.moved;state.drag=null;canvas.classList.remove('dragging');if(moved)return;const r=canvas.getBoundingClientRect();const id=closest(e.clientX-r.left,e.clientY-r.top,14);if(id!==null)select(id);});
+      canvas.addEventListener('pointerleave',()=>{if(!state.drag)tooltip.style.display='none';});
+      canvas.addEventListener('wheel',e=>{e.preventDefault();const r=canvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;if(x<plot.left||x>plot.left+plot.width||y<plot.top||y>plot.top+plot.height)return;const fx=dataX(x),fy=dataY(y),s=e.deltaY<0?.84:1.19;const v=state.view;state.view={xmin:fx+(v.xmin-fx)*s,xmax:fx+(v.xmax-fx)*s,ymin:fy+(v.ymin-fy)*s,ymax:fy+(v.ymax-fy)*s};draw();},{passive:false});
+      new ResizeObserver(resize).observe(wrap);updateK();resize();
+    }
+    setup();
+  })();
+  </script>
+</body>
+</html>

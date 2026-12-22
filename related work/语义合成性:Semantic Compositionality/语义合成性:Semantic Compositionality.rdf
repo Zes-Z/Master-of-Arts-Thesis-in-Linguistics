@@ -1,0 +1,3248 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#">
+    <bib:Article rdf:about="#item_33">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1527/tjsai.41-4_AN40-A</dc:identifier>
+                <prism:volume>41</prism:volume>
+                <dc:title>人工知能学会論文誌</dc:title>
+                <prism:number>4</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>前田晃弘</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>鳥居拓馬</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>大関洋平</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>日髙昇平</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_641"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>構成性を実現する言語モデルの数理基盤</dc:title>
+        <dcterms:abstract>Large Language Models exhibit impressive linguistic competence, yet this has given rise to a foundationaldebate as to whether their capacity for generalization stems from human-like systematicity or mere stochastic parroting.Central to this is the principle of compositionality. This survey clarifies the mathematical requirements forcompositionality by examining major paradigms—from n-grams to deep neural architectures—through the lens ofhomomorphisms between syntactic and semantic algebras. We demonstrate that the limitations of these modelsconverge to the curse of dimensionality, rendering the learning of compositionality an inherently ill-posed inverseproblem. To address this, we propose formalizing learning as an inverse problem in representation theory, where linguisticsymmetries act as essential regularization to constrain the hypothesis space. We further suggest that geometricmachine learning, leveraging these symmetries as inductive biases, offers a novel mechanism, potentially utilizingmathematical formulations like Clifford algebra, where the establishment of homomorphisms serves as a critical indicatorof compositional generalization. This framework redirects the research focus toward elucidating the algebraicstructure of language itself.</dcterms:abstract>
+        <dc:date>2026</dc:date>
+        <z:libraryCatalog>J-Stage</z:libraryCatalog>
+        <bib:pages>AN40-A_1</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_641">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="前田 et al. - 2026 - 構成性を実現する言語モデルの数理基盤.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://koara.lib.keio.ac.jp/xoonips">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>慶應義塾大学大学院文学研究科</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>高谷遼平</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_408"/>
+        <link:link rdf:resource="#item_407"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>発見される意味 : 合成性原理の意味論的・メタ意味論的研究 (要旨)</dc:title>
+        <dcterms:abstract>慶應義塾大学学術情報リポジトリ(KeiO Associated Repository of Academic resources、略称KOARA)は、慶應義塾大学の知の発信と保存を目的として、慶應義塾大学内で生産・保有する学術的資産を電子的な形態で収集・蓄積し、国内外の誰もがアクセスし利用できるようにWeb上で公開するものです。</dcterms:abstract>
+        <dc:date>2021</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://koara.lib.keio.ac.jp/xoonips</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-26 06:52:11</dcterms:dateSubmitted>
+        <z:shortTitle>発見される意味</z:shortTitle>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>koara.lib.keio.ac.jp</z:libraryCatalog>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_408">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="高谷遼平 - 2021 - 発見される意味  合成性原理の意味論的・メタ意味論的研究 (要旨).pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO10001002-20215214-0002.pdf?file_id=163565</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-26 06:52:12</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_407">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="発見される意味 合成性原理の意味論的・メタ意味論的研究.pdf"/>
+        <dc:title>発見される意味 合成性原理の意味論的・メタ意味論的研究</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.jstage.jst.go.jp/article/kisoron/49/1/49_49/_article/-char/ja/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>49</prism:volume>
+                <dc:title>科学基礎論研究</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>科学基礎論学会</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>高谷遼平</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_409"/>
+        <dc:title>合成性はいかなるいみで必要なのか—非同義性の直観と代入原理に基づく方法論的論証—</dc:title>
+        <dc:date>2021</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstage.jst.go.jp/article/kisoron/49/1/49_49/_article/-char/ja/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-26 06:48:28</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>49–63</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_409">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="高谷遼平 - 2021 - 合成性はいかなるいみで必要なのか—非同義性の直観と代入原理に基づく方法論的論証—.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstage.jst.go.jp/article/kisoron/49/1/49_49/_pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-26 06:48:30</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://compass.onlinelibrary.wiley.com/doi/10.1111/lnc3.12050">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1749-818X,%201749-818X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_410"/>
+        <dc:title>Composition in Distributional Semantics</dc:title>
+        <dcterms:abstract>Abstract
+            
+              Distributional Semantic Models, which automatically induce word meaning representations from naturally occurring textual data, are a success story of computational linguistics. Recently, there has been much interest in whether such models, endowed with a compositional component, can also successfully approximate the meaning of phrases and sentences. In this article, mostly addressed to theoretical linguists curious about distributional semantics, I first discuss
+              why
+              developing compositional Distributional Semantic Models is an interesting and important pursuit, and then I survey current ideas about
+              how
+              this can be achieved.</dcterms:abstract>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://compass.onlinelibrary.wiley.com/doi/10.1111/lnc3.12050</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-25 03:56:57</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>511-522</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1749-818X,%201749-818X">
+        <dc:identifier>DOI 10.1111/lnc3.12050</dc:identifier>
+        <prism:volume>7</prism:volume>
+        <dc:title>Language and Linguistics Compass</dc:title>
+        <dc:identifier>ISSN 1749-818X, 1749-818X</dc:identifier>
+        <prism:number>10</prism:number>
+        <dcterms:alternative>Language and Linguist. Compass</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_410">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Baroni - 2013 - Composition in Distributional Semantics.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://static1.abbyy.com/abbyycommedia/7787/marco-baroni.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-25 03:56:59</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://www.jstor.org/stable/3720401?origin=crossref">
+        <z:itemType>book</z:itemType>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Stephen Ullmann</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_793"/>
+        <dc:title>Semantics. An Introduction to the Science of Meaning</dc:title>
+        <dc:date>1962</dc:date>
+        <dc:identifier>DOI 10.2307/3720401</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstor.org/stable/3720401?origin=crossref</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 03:30:11</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:description>语义透明度</dc:description>
+        <prism:volume>58</prism:volume>
+        <dc:identifier>ISSN 00267937</dc:identifier>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_793">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Stephen Ullmann - 1962 - Semantics. An Introduction to the Science of Meaning.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ia601507.us.archive.org/28/items/semantics-an-introduction-to-th-inconnue/semantics%20an%20introduction%20to%20th%20-%20Inconnu%28e%29.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 03:30:05</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="urn:isbn:978-0-300-01527-0">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>New Haven : Yale University Press</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Montague</foaf:surname>
+                        <foaf:givenName>Richard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:contributors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Internet Archive</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:contributors>
+        <dc:title>Formal philosophy : selected papers of Richard Montague</dc:title>
+        <dcterms:abstract>&quot;Works of Richard Montague, a bibliography&quot;: p. [360]-364; Includes bibliographies</dcterms:abstract>
+        <dc:date>1974</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://archive.org/details/formalphilosophy00mont</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-20 06:18:33</dcterms:dateSubmitted>
+        <z:shortTitle>Formal philosophy</z:shortTitle>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>Internet Archive</z:libraryCatalog>
+        <dc:description>无原文</dc:description>
+        <dc:identifier>ISBN 978-0-300-01527-0</dc:identifier>
+        <z:numPages>386</z:numPages>
+    </bib:Book>
+    <bib:Article rdf:about="https://kindai.repo.nii.ac.jp/record/13308/files/AA11591720-20090731-0049.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>9</prism:volume>
+                <dc:title>近畿大学語学教育部紀要</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>近畿大学語学教育部</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>吉田幸治</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>ヨシダコウジ</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_417"/>
+        <dc:title>意味合成と転移修飾</dc:title>
+        <dc:date>2009</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kindai.repo.nii.ac.jp/record/13308/files/AA11591720-20090731-0049.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:57:58</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>49–63</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_417">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="吉田幸治 and ヨシダコウジ - 2009 - 意味合成と転移修飾.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kindai.repo.nii.ac.jp/record/13308/files/AA11591720-20090731-0049.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:58:01</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://irdb.nii.ac.jp/01215/0002551549">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>日高俊夫</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_420"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合動詞「Ｖ-切る」における意味合成</dc:title>
+        <dc:date>2016</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://irdb.nii.ac.jp/01215/0002551549</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:51:03</dcterms:dateSubmitted>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>irdb.nii.ac.jp</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_420">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="日高俊夫 - 2016 - 複合動詞「Ｖ-切る」における意味合成.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://cir.nii.ac.jp/crid/1010568455729307776">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>４号</prism:volume><dc:title>日語偏誤与日語教学研究</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>由本陽子</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>「動詞＋動詞」型複合語の意味合成メカニズム再考</dc:title>
+        <dc:date>2019</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1010568455729307776</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-06 07:04:59</dcterms:dateSubmitted>
+        <z:libraryCatalog>CiNii Research</z:libraryCatalog>
+        <dc:description>无原文</dc:description>
+        <bib:pages>59-78</bib:pages>
+    </bib:Article>
+    <bib:BookSection rdf:about="https://library.oapen.org/bitstream/handle/20.500.12657/37598/9783110440577.pdf?sequence=1#page=344">
+        <z:itemType>bookSection</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Book>
+                <prism:volume>336</prism:volume>
+                <dc:title>Word knowledge and word usage</dc:title>
+            </bib:Book>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>De Gruyter</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Libben</foaf:surname>
+                        <foaf:givenName>Gary</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gagné</foaf:surname>
+                        <foaf:givenName>Christina L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dressler</foaf:surname>
+                        <foaf:givenName>Wolfgang U.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_435"/>
+        <dc:title>The representation and processing of compounds words</dc:title>
+        <dc:date>2020</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://library.oapen.org/bitstream/handle/20.500.12657/37598/9783110440577.pdf?sequence=1#page=344</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-20 08:10:55</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>336页起</dc:description>
+    </bib:BookSection>
+    <z:Attachment rdf:about="#item_435">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Libben et al. - 2020 - The representation and processing of compounds words.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_97">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal><dc:title>第32回年次大会 発表論文集</dc:title></bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>言語処理学会</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>佐久間香那</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>富田朝</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>戸次大介</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_439"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>依存型意味論による日本語複合動詞の意味合成と推論</dc:title>
+        <dc:date>2026</dc:date>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_439">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="佐久間香那 et al. - 2026 - 依存型意味論による日本語複合動詞の意味合成と推論.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/Q6-14.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-19 02:41:11</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://psycnet.apa.org/record/2022-50944-001">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>48</prism:volume>
+                <dc:title>Journal of Experimental Psychology: Learning, Memory, and Cognition</dc:title>
+                <prism:number>5</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>American Psychological Association</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Creemers</foaf:surname>
+                        <foaf:givenName>Ava</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Embick</foaf:surname>
+                        <foaf:givenName>David</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_436"/>
+        <dc:title>The role of semantic transparency in the processing of spoken compound words.</dc:title>
+        <dc:date>2022</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://psycnet.apa.org/record/2022-50944-001</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-20 08:01:27</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>734</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_436">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Creemers and Embick - 2022 - The role of semantic transparency in the processing of spoken compound words..pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://pure.mpg.de/rest/items/item_3370848/component/file_3386757/content</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-20 08:01:30</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.1162/coli_a_00454">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0891-2017"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Amigó</foaf:surname>
+                        <foaf:givenName>Enrique</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ariza-Casabona</foaf:surname>
+                        <foaf:givenName>Alejandro</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fresno</foaf:surname>
+                        <foaf:givenName>Victor</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Martí</foaf:surname>
+                        <foaf:givenName>M. Antònia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_469"/>
+        <dc:title>Information Theory–based Compositional Distributional Semantics</dc:title>
+        <dcterms:abstract>In the context of text representation, Compositional Distributional Semantics
+models aim to fuse the Distributional Hypothesis and the Principle of
+Compositionality. Text embedding is based on co-ocurrence distributions and the
+representations are in turn combined by compositional functions taking into
+account the text structure. However, the theoretical basis of compositional
+functions is still an open issue. In this article we define and study the notion
+of Information Theory–based Compositional Distributional Semantics
+(ICDS): (i) We first establish formal properties for embedding, composition, and
+similarity functions based on Shannon’s Information Theory; (ii) we
+analyze the existing approaches under this prism, checking whether or not they
+comply with the established desirable properties; (iii) we propose two
+parameterizable composition and similarity functions that generalize traditional
+approaches while fulfilling the formal properties; and finally (iv) we perform
+an empirical study on several textual similarity datasets that include sentences
+with a high and low lexical overlap, and on the similarity between words and
+their description. Our theoretical analysis and empirical results show that
+fulfilling formal properties affects positively the accuracy of text
+representation models in terms of correspondence (isometry) between the
+embedding and meaning spaces.</dcterms:abstract>
+        <dc:date>2022-12-01</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.1162/coli_a_00454</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-09 11:00:13</dcterms:dateSubmitted>
+        <z:libraryCatalog>Silverchair</z:libraryCatalog>
+        <bib:pages>907-948</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0891-2017">
+        <dc:identifier>DOI 10.1162/coli_a_00454</dc:identifier>
+        <prism:volume>48</prism:volume>
+        <dc:title>Computational Linguistics</dc:title>
+        <dc:identifier>ISSN 0891-2017</dc:identifier>
+        <prism:number>4</prism:number>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_469">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Amigó et al. - 2022 - Information Theory–based Compositional Distributional Semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://direct.mit.edu/coli/article-pdf/48/4/907/2061987/coli_a_00454.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-09 11:00:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/P13-1149/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Sofia, Bulgaria</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lazaridou</foaf:surname>
+                        <foaf:givenName>Angeliki</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Marelli</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zamparelli</foaf:surname>
+                        <foaf:givenName>Roberto</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schuetze</foaf:surname>
+                        <foaf:givenName>Hinrich</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fung</foaf:surname>
+                        <foaf:givenName>Pascale</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Poesio</foaf:surname>
+                        <foaf:givenName>Massimo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_497"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Compositional-ly Derived Representations of Morphologically Complex Words in Distributional Semantics</dc:title>
+        <dc:date>2013-08</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P13-1149/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 10:03:42</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>1517–1526</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>ACL 2013</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_497">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Lazaridou et al. - 2013 - Compositional-ly Derived Representations of Morphologically Complex Words in Distributional Semantic.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P13-1149.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 10:03:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://aclanthology.org/2014.lilt-9.5/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>9</prism:volume>
+                <dc:title>Linguistic Issues in Language Technology</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>CSLI Publications</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Baroni</foaf:surname>
+                        <foaf:givenName>Marco</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bernardi</foaf:surname>
+                        <foaf:givenName>Raffaella</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zamparelli</foaf:surname>
+                        <foaf:givenName>Roberto</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_634"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Frege in Space: A Program for Composition Distributional Semantics</dc:title>
+        <dcterms:abstract>The lexicon of any natural language encodes a huge number of distinct word meanings. Just to understand this article, you will need to know what thousands of words mean. The space of possible sentential meanings is infinite: In this article alone, you will encounter many sentences that express ideas you have never heard before, we hope. Statistical semantics has addressed the issue of the vastness of word meaning by proposing methods to harvest meaning automatically from large collections of text (corpora). Formal semantics in the Fregean tradition has developed methods to account for the infinity of sentential meaning based on the crucial insight of compositionality, the idea that meaning of sentences is built incrementally by combining the meanings of their constituents. This article sketches a new approach to semantics that brings together ideas from statistical and formal semantics to account, in parallel, for the richness of lexical meaning and the combinatorial power of sentential semantics. We adopt, in particular, the idea that word meaning can be approximated by the patterns of co-occurrence of words in corpora from statistical semantics, and the idea that compositionality can be captured in terms of a syntax-driven calculus of function application from formal semantics.</dcterms:abstract>
+        <dc:date>2014</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/2014.lilt-9.5/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 07:09:42</dcterms:dateSubmitted>
+        <z:shortTitle>Frege in Space</z:shortTitle>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_634">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Baroni et al. - 2014 - Frege in Space A Program for Composition Distributional Semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/2014.lilt-9.5.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 07:10:19</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://aclanthology.org/J16-4002/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1162/COLI_a_00261</dc:identifier>
+                <prism:volume>42</prism:volume>
+                <dc:title>Computational Linguistics</dc:title>
+                <prism:number>4</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>MIT Press</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Cambridge, MA</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Boleda</foaf:surname>
+                        <foaf:givenName>Gemma</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Herbelot</foaf:surname>
+                        <foaf:givenName>Aurélie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_470"/>
+        <dc:title>Formal Distributional Semantics: Introduction to the Special Issue</dc:title>
+        <dc:date>2016-12</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/J16-4002/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-09 10:22:20</dcterms:dateSubmitted>
+        <z:shortTitle>Formal Distributional Semantics</z:shortTitle>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>619–635</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_470">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Boleda and Herbelot - 2016 - Formal Distributional Semantics Introduction to the Special Issue.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/J16-4002.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-09 10:22:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://onlinelibrary.wiley.com/doi/10.1207/s15516709cog2502_1">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0364-0213,%201551-6709"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kintsch</foaf:surname>
+                        <foaf:givenName>Walter</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_471"/>
+        <dc:title>Predication</dc:title>
+        <dcterms:abstract>Abstract
+            In Latent Semantic Analysis (LSA) the meaning of a word is represented as a vector in a high‐dimensional semantic space. Different meanings of a word or different senses of a word are not distinguished. Instead, word senses are appropriately modified as the word is used in different contexts. In N‐VP sentences, the precise meaning of the verb phrase depends on the noun it is combined with. An algorithm is described to adjust the meaning of a predicate as it is applied to different arguments. In forming a sentence meaning, not all features of a predicate are combined with the features of the argument, but only those that are appropriate to the argument. Hence, a different “sense” of a predicate emerges every time it is used in a different context. This predication algorithm is explored in the context of four different semantic problems: metaphor interpretation, causal inferences, similarity judgments, and homonym disambiguation.</dcterms:abstract>
+        <dc:date>2001</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/10.1207/s15516709cog2502_1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:51:41</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>173-202</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0364-0213,%201551-6709">
+        <dc:identifier>DOI 10.1207/s15516709cog2502_1</dc:identifier>
+        <prism:volume>25</prism:volume>
+        <dc:title>Cognitive Science</dc:title>
+        <dc:identifier>ISSN 0364-0213, 1551-6709</dc:identifier>
+        <prism:number>2</prism:number>
+        <dcterms:alternative>Cognitive Science</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_471">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Kintsch - 2001 - Predication.pdf"/>
+        <dc:title>Full Text</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://onlinelibrary.wiley.com/doi/pdfdirect/10.1207/s15516709cog2502_1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:51:46</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/P10-1093.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 48th Annual Meeting of the Association for Computational Linguistics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rudolph</foaf:surname>
+                        <foaf:givenName>Sebastian</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Giesbrecht</foaf:surname>
+                        <foaf:givenName>Eugenie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_472"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Compositional matrix-space models of language</dc:title>
+        <dc:date>2010</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P10-1093.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:44:18</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>907–916</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_472">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Rudolph and Giesbrecht - 2010 - Compositional matrix-space models of language.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P10-1093.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:44:19</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://www.researchgate.net/profile/Bob-Coecke/publication/228358393_A_compositional_distributional_model_of_meaning/links/02bfe510a49a9a50d2000000/A-compositional-distributional-model-of-meaning.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the second quantum interaction symposium (qi-2008)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Oxford.</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Clark</foaf:surname>
+                        <foaf:givenName>Stephen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Coecke</foaf:surname>
+                        <foaf:givenName>Bob</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sadrzadeh</foaf:surname>
+                        <foaf:givenName>Mehrnoosh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_474"/>
+        <dc:title>A compositional distributional model of meaning</dc:title>
+        <dc:date>2008</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Bob-Coecke/publication/228358393_A_compositional_distributional_model_of_meaning/links/02bfe510a49a9a50d2000000/A-compositional-distributional-model-of-meaning.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:13:32</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>133–140</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_474">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Clark et al. - 2008 - A compositional distributional model of meaning.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Bob-Coecke/publication/228358393_A_compositional_distributional_model_of_meaning/links/02bfe510a49a9a50d2000000/A-compositional-distributional-model-of-meaning.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-08 13:13:33</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:BookSection rdf:about="https://www.sciencedirect.com/science/article/pii/B9780444817143500114">
+        <z:itemType>bookSection</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Book>
+               <dc:title>Handbook of logic and language</dc:title>
+            </bib:Book>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Elsevier</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Janssen</foaf:surname>
+                        <foaf:givenName>Theo MV</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Partee</foaf:surname>
+                        <foaf:givenName>Barbara H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_508"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Compositionality</dc:title>
+        <dc:date>1997</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/B9780444817143500114</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 08:37:55</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>417–473</bib:pages>
+    </bib:BookSection>
+    <z:Attachment rdf:about="#item_508">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Janssen and Partee - 1997 - Compositionality.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://eprints.illc.uva.nl/id/eprint/1239/2/LP-1996-03.text.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 08:37:58</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://books.google.com/books?hl=en&amp;lr=&amp;id=MXwMJKOvrcsC&amp;oi=fnd&amp;pg=PA90&amp;dq=Universal+Grammar&amp;ots=xEEJu_1tqc&amp;sig=ZaditlHVu0Ji81AJnH76pMNwgTM">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>222</prism:volume><dc:title>1974</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Montague</foaf:surname>
+                        <foaf:givenName>Richard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_506"/>
+        <link:link rdf:resource="#item_505"/>
+        <link:link rdf:resource="#item_504"/>
+        <link:link rdf:resource="#item_503"/>
+        <link:link rdf:resource="#item_502"/>
+        <link:link rdf:resource="#item_501"/>
+        <link:link rdf:resource="#item_500"/>
+        <link:link rdf:resource="#item_499"/>
+        <link:link rdf:resource="#item_498"/>
+        <dc:title>Universal grammar</dc:title>
+        <dc:date>1970</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?hl=en&amp;lr=&amp;id=MXwMJKOvrcsC&amp;oi=fnd&amp;pg=PA90&amp;dq=Universal+Grammar&amp;ots=xEEJu_1tqc&amp;sig=ZaditlHVu0Ji81AJnH76pMNwgTM</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-07 09:57:34</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>246</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_506">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175445.png"/>
+        <dc:title>Image</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_505">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175510.png"/>
+        <dc:title>屏幕截图 2026-08-07 175510</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_504">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175519.png"/>
+        <dc:title>屏幕截图 2026-08-07 175519</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_503">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175542.png"/>
+        <dc:title>屏幕截图 2026-08-07 175542</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_502">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175552.png"/>
+        <dc:title>屏幕截图 2026-08-07 175552</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_501">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175603.png"/>
+        <dc:title>屏幕截图 2026-08-07 175603</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_500">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175612.png"/>
+        <dc:title>屏幕截图 2026-08-07 175612</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_499">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175624.png"/>
+        <dc:title>屏幕截图 2026-08-07 175624</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_498">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-07 175635.png"/>
+        <dc:title>屏幕截图 2026-08-07 175635</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/P08-1028.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>proceedings of ACL-08: HLT</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mitchell</foaf:surname>
+                        <foaf:givenName>Jeff</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lapata</foaf:surname>
+                        <foaf:givenName>Mirella</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_788"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Vector-based models of semantic composition</dc:title>
+        <dc:date>2008</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P08-1028.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 14:10:46</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>236–244</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_788">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Mitchell和Lapata - 2008 - Vector-based models of semantic composition.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/P08-1028.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 14:10:49</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_136">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1007/bf00763644</dc:identifier>
+                <prism:volume>13</prism:volume>
+                <dc:title>Topoi</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Springer Verlag</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pelletier</foaf:surname>
+                        <foaf:givenName>Francis Jeffry</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_509"/>
+        <link:link rdf:resource="#item_659"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>The Principle of Semantic Compositionality</dc:title>
+        <dc:date>1994</dc:date>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>PhilPapers</z:libraryCatalog>
+        <bib:pages>11–24</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_509">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="BF00763644.pdf"/>
+        <dc:title>BF00763644</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_659">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Pelletier - 1994 - The Principle of Semantic Compositionality.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/D13-1170.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 2013 conference on empirical methods in natural language processing</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Socher</foaf:surname>
+                        <foaf:givenName>Richard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Perelygin</foaf:surname>
+                        <foaf:givenName>Alex</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wu</foaf:surname>
+                        <foaf:givenName>Jean</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chuang</foaf:surname>
+                        <foaf:givenName>Jason</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Manning</foaf:surname>
+                        <foaf:givenName>Christopher D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ng</foaf:surname>
+                        <foaf:givenName>Andrew Y.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Potts</foaf:surname>
+                        <foaf:givenName>Christopher</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_515"/>
+        <dc:title>Recursive deep models for semantic compositionality over a sentiment treebank</dc:title>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D13-1170.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-06 06:40:02</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>1631–1642</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_515">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Socher et al. - 2013 - Recursive deep models for semantic compositionality over a sentiment treebank.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D13-1170.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-06 06:40:06</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://books.google.com/books?hl=en&amp;lr=&amp;id=Iz_IAgAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=Linguistic+Meaning&amp;ots=MyokDkefGJ&amp;sig=NpN_ody3fgOckIYCOJP-gYFl0MU">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Routledge</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Allan</foaf:surname>
+                        <foaf:givenName>Keith</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_516"/>
+        <dc:title>Linguistic meaning</dc:title>
+        <dc:date>2014</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?hl=en&amp;lr=&amp;id=Iz_IAgAAQBAJ&amp;oi=fnd&amp;pg=PP1&amp;dq=Linguistic+Meaning&amp;ots=MyokDkefGJ&amp;sig=NpN_ody3fgOckIYCOJP-gYFl0MU</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-06 06:21:41</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_516">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="屏幕截图 2026-08-06 143315.png"/>
+        <dc:title>Image</dc:title>
+        <link:type>image/png</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.hanspub.org/journal/paperinformation?paperid=102859">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2169-2599,%202169-2602"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>安军</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_853"/>
+        <dc:title>语境与语义合成性</dc:title>
+        <dcterms:abstract>As a fundamental principle in semantics, semantic compositionality embodies a profound idea of compositional meaning functions. The contextuality principle not only logically entails the compositionality principle but also serves as a confirmation of it. In the construction, interpretation, and application of an adequate semantic theory, the compositionality principle and the context principle are indispensable and ultimately complementary.</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.hanspub.org/journal/paperinformation?paperid=102859</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:26:58</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:description>语义合成性</dc:description>
+        <bib:pages>3286-3291</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2169-2599,%202169-2602">
+        <dc:identifier>DOI 10.12677/acpp.2024.1312484</dc:identifier>
+        <prism:volume>13</prism:volume>
+        <dc:title>Advances in Philosophy</dc:title>
+        <dc:identifier>ISSN 2169-2599, 2169-2602</dc:identifier>
+        <prism:number>12</prism:number>
+        <dcterms:alternative>ACPP</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_853">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="安军 - 2024 - 语境与语义合成性.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://pdf.hanspub.org/acpp20241312_152382617.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:26:51</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.hanspub.org/journal/paperinformation?paperid=68030#abstract">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.12677/ML.2023.116344</dc:identifier>
+                <prism:volume>11</prism:volume>
+                <dc:title>Modern Linguistics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>中文学术期刊,汉斯出版社,Hans Publishers</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>申朝文</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_820"/>
+        <dc:title>近二十年国内语义透明度研究综述——基于CSSCI核心期刊论文的分析</dc:title>
+        <dcterms:abstract>本文基于CNKI中国知网数据库的检索结果，对来源类别为CSSCI的语义透明度核心期刊论文进行文献内容分析，总结和梳理了近二十年我国语义透明度研究现状、发展趋势和热点领域。研究发现，我国语义透明度研究在动态中呈现持续上升发展趋势；研究类型多以实证研究为主；研究热点主题为：语义透明度对词汇识别、加工和通达的影响、语义透明度对语言习得的影响、语义透明度的应用。基于以上的内容分析，本文进一步总结该领域研究存在的不足之处，以期为后续研究提供参考。 Based on the data from CNKI, this essay makes a content analysis of the journal articles on semantic transparency from CSSCI, summarizing the status quo, development trend, and hotspot domains of researches on semantic transparency in China over the past two decades. Findings from the analysis are shown as follows: research on semantic transparency in China shows a continuous upward trend in dynamics; the previous researches are mostly empirical studies; effects of semantic transparency on lexical recognition, processing and access, effects of semantic transparency on language acquisition, and the application of semantic transparency are three hotspots in this filed. Based on the content analysis above, this essay further summarizes the weaknesses of the current research, intending to provide reference for further studies in the future.</dcterms:abstract>
+        <dc:date>2023/06/30</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.hanspub.org/journal/paperinformation?paperid=68030#abstract</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-02 14:34:45</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.hanspub.org</z:libraryCatalog>
+        <dc:description>语义透明度</dc:description>
+        <bib:pages>2552</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_820">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="申 - 2023 - .pdf"/>
+        <dc:title>近二十年国内语义透明度研究综述  ——基于CSSCI核心期刊论文的分析</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S0306452222001191">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0306-4522"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tsang</foaf:surname>
+                        <foaf:givenName>Yiu-Kei</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zou</foaf:surname>
+                        <foaf:givenName>Yun</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tse</foaf:surname>
+                        <foaf:givenName>Chun-Yu</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_852"/>
+        <dc:title>Semantic Transparency in Chinese Compound Word Processing: Evidence from Mismatch Negativity</dc:title>
+        <dcterms:abstract>This study examined how semantic transparency modulated the processing of spoken Chinese compound words with event-related potential (ERP) recording. A reverse-block passive oddball paradigm was adopted to elicit mismatch negativity (MMN), which responds to holistic and combinatorial processing in opposite directions. Specifically, linguistic inputs that are processed as holistic lexical representations will elicit stronger MMNs (lexical enhancement) than those that do not have such representations. In contrast, when they are processed by combining the constituents, smaller MMNs will be elicited (combinatorial reduction) as compared to non-combinable inputs. We compared the strengths of MMNs among transparent words, opaque words, and pseudocompounds (that did not have lexical representations and were non-combinable). It was shown that transparent words triggered smaller MMNs than pseudocompounds, which supported combinatorial processing. Opaque words did not differ from pseudocompounds, which was interpreted as parallel employment of the holistic and combinatorial processing routes. Overall, the results are consistent with the idea that native Chinese speakers routinely attempt to process Chinese compound words by retrieving and combining morphemes. However, because the meanings of opaque words are irrelevant to their constituent morphemes, Chinese speakers must construct and retrieve their holistic representations to ensure accurate processing.</dcterms:abstract>
+        <dc:date>2022-05-10</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S0306452222001191</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:32:43</dcterms:dateSubmitted>
+        <z:shortTitle>Semantic Transparency in Chinese Compound Word Processing</z:shortTitle>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:description>语义透明度</dc:description>
+        <bib:pages>216-223</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0306-4522">
+        <dc:identifier>DOI 10.1016/j.neuroscience.2022.03.007</dc:identifier>
+        <prism:volume>490</prism:volume>
+        <dc:title>Neuroscience</dc:title>
+        <dc:identifier>ISSN 0306-4522</dc:identifier>
+        <dcterms:alternative>Neuroscience</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_852">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Tsang 等 - 2022 - .pdf"/>
+        <dc:title>Semantic Transparency in Chinese Compound Word Processing: Evidence from Mismatch Negativity</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.1080/05568641.2021.2014351">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0556-8641"/>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Routledge</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bogucki</foaf:surname>
+                        <foaf:givenName>Krystian</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_655"/>
+        <dc:title>An Essay on Compositionality of Thoughts in Frege’s Philosophy</dc:title>
+        <dcterms:abstract>In the paper, I propose a novel approach to Frege’s view on the principle of compositionality, its relation to the propositional holism and the formation of concepts. The main idea is to distinguish three stages of constructing a logically perfect language. At the first stage, only a sentence as a whole expresses a Thought. It is impossible to assign meaning to less complex units. This is the stage of an ordinary language. The second phase concerns the proper level of construction of a logically perfect language. We are forced to discriminate syntactic and semantic parts of sentences to account for the inference relations. We can distinguish senses and references of parts of sentences. Furthermore, it is possible here to choose between different ways of analysing the given Thought. Finally, at the third stage, every expression of the language has an unambiguous sense and this sense determines a unique reference. The logically perfect language is ready. We may view Thoughts as composed from primitive elements. Moreover, the senses of parts of a sentence correspond to the parts of a Thought, so that the structure of the sentence serves as the image of the structure of the Thought. The principle of compositionality is met and we can discern how understanding of the infinite numbers of Thoughts is possible and how languages are learnable. The main advantage of the presented view is that it allows accommodating some aspects of Frege’s philosophy that are often seen as mutually incompatible. Furthermore, I submit extensive textual data in favour of the discussed views and conceptions.</dcterms:abstract>
+        <dc:date>2022-01-02</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doi.org/10.1080/05568641.2021.2014351</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:25:28</dcterms:dateSubmitted>
+        <z:libraryCatalog>Taylor and Francis+NEJM</z:libraryCatalog>
+        <dc:description>弗雷格</dc:description>
+        <bib:pages>1-43</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0556-8641">
+        <dc:identifier>DOI 10.1080/05568641.2021.2014351</dc:identifier>
+        <prism:volume>51</prism:volume>
+        <dc:title>Philosophical Papers</dc:title>
+        <dc:identifier>ISSN 0556-8641</dc:identifier>
+        <prism:number>1</prism:number>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_655">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Bogucki - 2022 - An Essay on Compositionality of Thoughts in Frege’s Philosophy.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://arxiv.org/abs/1401.5327">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2213-7793,%202213-7793"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kartsaklis</foaf:surname>
+                        <foaf:givenName>Dimitri</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_652"/>
+        <dc:title>Compositional Operators in Distributional Semantics</dc:title>
+        <dcterms:abstract>This survey presents in some detail the main advances that have been recently taking place in Computational Linguistics towards the unification of the two prominent semantic paradigms: the compositional formal semantics view and the distributional models of meaning based on vector spaces. After an introduction to these two approaches, I review the most important models that aim to provide compositionality in distributional semantics. Then I proceed and present in more detail a particular framework by Coecke, Sadrzadeh and Clark (2010) based on the abstract mathematical setting of category theory, as a more complete example capable to demonstrate the diversity of techniques and scientific disciplines that this kind of research can draw from. This paper concludes with a discussion about important open issues that need to be addressed by the researchers in the future.</dcterms:abstract>
+        <dc:date>2014</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/abs/1401.5327</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:40:29</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>arXiv.org</z:libraryCatalog>
+        <bib:pages>161-177</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2213-7793,%202213-7793">
+        <dc:identifier>DOI 10.1007/s40362-014-0017-z</dc:identifier>
+        <prism:volume>2</prism:volume>
+        <dc:title>Springer Science Reviews</dc:title>
+        <dc:identifier>ISSN 2213-7793, 2213-7793</dc:identifier>
+        <prism:number>1-2</prism:number>
+        <dcterms:alternative>Springer Science Reviews</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_652">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Kartsaklis - 2014 - Compositional Operators in Distributional Semantics.pdf"/>
+        <dc:title>Preprint PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://arxiv.org/pdf/1401.5327v1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:40:31</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S2590260120300175">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2590-2601"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Auch</foaf:surname>
+                        <foaf:givenName>Leah</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gagné</foaf:surname>
+                        <foaf:givenName>Christina L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Spalding</foaf:surname>
+                        <foaf:givenName>Thomas L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_848"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Conceptualizing semantic transparency: A systematic analysis of semantic transparency measures in English compound words</dc:title>
+        <dcterms:abstract>Semantic transparency refers to the extent to which the meaning of a multimorphemic word can be determined from the meaning of its constituents. In terms of compounds, semantic transparency has been operationally defined in multiple ways, and research has sometimes produced conflicting results concerning its effect on processing. This study explored a potential source of these experimental conflicts by examining the methodology and measures used to operationalize semantic transparency. First, we used factor analysis to investigate whether common measures of semantic transparency truly inform the same underlying construct and found that there were at least four factors represented by eleven common semantic transparency variables. After extracting predicted values from these factors, we found that different aspects of semantic transparency are not equally predictive of behavioural data from lexical decision and naming tasks. Moreover, the various aspects represented by the different measures appear to interact and influence each other when predicting this behavioural data. We conclude that different measures of semantic transparency reflect different constructs, and that this should be considered when investigating the effect of semantic transparency.</dcterms:abstract>
+        <dc:date>2020-12-01</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S2590260120300175</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:37:47</dcterms:dateSubmitted>
+        <z:shortTitle>Conceptualizing semantic transparency</z:shortTitle>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:description>语义透明度</dc:description>
+        <bib:pages>100030</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2590-2601">
+        <dc:identifier>DOI 10.1016/j.metip.2020.100030</dc:identifier>
+        <prism:volume>3</prism:volume>
+        <dc:title>Methods in Psychology</dc:title>
+        <dc:identifier>ISSN 2590-2601</dc:identifier>
+        <dcterms:alternative>Methods in Psychology</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_848">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Auch 等 - 2020 - .pdf"/>
+        <dc:title>Conceptualizing semantic transparency: A systematic analysis of semantic transparency measures in English compound words</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:BookSection rdf:about="urn:isbn:978-3-030-00724-9%20978-3-030-00725-6">
+        <z:itemType>bookSection</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Book>
+                <dc:identifier>DOI 10.1007/978-3-030-00725-6_9</dc:identifier>
+                <dc:identifier>ISBN 978-3-030-00724-9 978-3-030-00725-6</dc:identifier>
+                <dc:title>The Systemic Turn in Human and Natural Sciences</dc:title>
+            </bib:Book>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Springer International Publishing</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Cham</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Urbani Ulivi</foaf:surname>
+                        <foaf:givenName>Lucia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Frigerio</foaf:surname>
+                        <foaf:givenName>Aldo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_644"/>
+        <link:link rdf:resource="#item_657"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Sentences as Systems: The Principle of Compositionality and Its Limits</dc:title>
+        <dc:date>2019</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://link.springer.com/10.1007/978-3-030-00725-6_9</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:17:25</dcterms:dateSubmitted>
+        <z:shortTitle>Sentences as Systems</z:shortTitle>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:description>局限of合成性原则</dc:description>
+        <bib:pages>171-184</bib:pages>
+    </bib:BookSection>
+    <z:Attachment rdf:about="#item_644">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Aldo Frigerio - Sentences as systems - Published paper.pdf"/>
+        <dc:title>Aldo Frigerio - Sentences as systems - Published paper</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_657">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Frigerio - 2019 - Sentences as Systems The Principle of Compositionality and Its Limits.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Vittorio-Ingegnoli/publication/329686419_Is_Present_Ecology_a_Systemic_Discipline_New_Scientific_Paradigms_Lead_to_Bionomics_A_Rock_in_The_Pond/links/5c6fab1592851c695036921b/Is-Present-Ecology-a-Systemic-Discipline-New-Scientific-Paradigms-Lead-to-Bionomics-A-Rock-in-The-Pond.pdf#page=187</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:17:27</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFDLAST2016&amp;filename=MESS201603001">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>30</prism:volume>
+                <dc:title>中文信息学报</dc:title>
+                <prism:number>3</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>王超超</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>熊德意</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_855"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>计算语义合成性综述</dc:title>
+        <dcterms:abstract>随着自然语言处理技术的飞速发展,单纯在语法层上的研究已经不能解决目前的问题,语义层的研究逐渐成为热点。计算语义合成性作为语义学的关键部分,受到了诸多研究人员的关注。计算语义合成性的研究方法可以分为两大类:语言学方法和分布式方法。该文详细介绍了它们各自具有代表性的工作,着重阐述了近年来使用广泛的深度学习方法在计算语义合成性研究中的应用,并对这两种方法进行了比较;然后对计算语义合成性在情感分析以及机器翻译中的应用做了细致分析;最后,展望了计算语义合成性未来的研究趋势。</dcterms:abstract>
+        <dc:date>2016</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFDLAST2016&amp;filename=MESS201603001</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 02:37:48</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>1-8</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_855">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="王超超和熊德意 - 2016 - 计算语义合成性综述.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6KdoAOCGXZdBUsz%2FwwABAitswcF6DUow9YuRfUdbRfj1TZSj3V3cq%2BnJ3bsPwjuAVTrd7b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIkwHMWaKJeLuJCSCX2NVdn6dlgv7q8C%2BP7FPVW3hwYPcqveGzrp%2B41EH7caBaJ8FVkg%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 02:37:49</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/W11-0115/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the Ninth International Conference on Computational Semantics (IWCS 2011)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Guevara</foaf:surname>
+                        <foaf:givenName>Emiliano Raul</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bos</foaf:surname>
+                        <foaf:givenName>Johan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pulman</foaf:surname>
+                        <foaf:givenName>Stephen</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_654"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Computing Semantic Compositionality in Distributional Semantics</dc:title>
+        <dc:date>2011</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/W11-0115/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:29:41</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>IWCS 2011</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_654">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Guevara - 2011 - Computing Semantic Compositionality in Distributional Semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/W11-0115.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:29:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://eprints.illc.uva.nl/id/eprint/1842/">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>University of Amsterdam</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Janssen</foaf:surname>
+                        <foaf:givenName>Theo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_631"/>
+        <dc:title>Foundations and applications of Montague grammar</dc:title>
+        <dcterms:abstract>Foundations and applications of Montague grammar
+Theo M.V. Janssen
+
+The two tracts you are reading are based on my dissertation ‘Foundations and applications of Montague grammar‘. Volume 1 consists of the chapters 1,2,3 and 10 of that dissertation, and volume 2 of the chapters 4-9. Only minor corrections are made in the text. I would like to thank here again everyone who I acknowledged in my dissertation, in particular my promotor P. van EmdeBoas, co-promotor R. Bartsch, and coreferent J. van Benthem. For attending me on several (printing-)errors in my dissertation I thank Martin van de Berg, Cor Baayen, Biep Durieux, Joe Goguen, Fred Landman and Michael Moortgat, but in particular Herman Hendriks, who suggested hundreds of corrections. The illustrations are made by Tobias Baanders.
+The two volumes present an interdisciplinary study between mathematics, philosophy, computer science, logic and linguistics. No knowledge of specific results in these fields is presupposed, although occasionally terminology or results from them are mentioned. Throughout the text it is assumed that the reader is acquainted with fundamental principles of logic, in particular of model theory, and that he is used to a mathematical kind of argumentation. The contents of the volumes have a lineair structure: first the approach is motivated, next the theory is developed, and finally it is applied. Volume I contains an application to programming languages, whereas volume 2 is devoted completely to the consequences of the approach for natural languages.
+The volumes deal with many facets of syntax and semantics, discussing rather different kinds of subjects from this interdisciplinary field. They range from abstract universal algebra to linguistic observations, from the history of philosophy to formal language theory, and from idealized computers to human psychology. Hence not all readers might be interested to read everything. Readers only interested in applications to computer science might restrict them selves to volume 1, but then they will miss many arguments in volume 2 which are taken from computer science. Readers only interested in applications to natural language might read chapters 1-3 of volume 1, and all of volume 2, but they will miss several remarks about the connection between the study of the semantics of programming languages and of the semantics of natural languages. Readers familiar with Montague grammar, and mainly interested in practical consequences of the approach, might read chapters 1 and 2 in volume I and chapters 6-10 in volume 2, but they will miss new arguments and results concerning many aspects of Montague grammar.
+Each chapter starts with an abstract. Units like theorems etc. are numbered (eg 2.3 Theorem). Such a unit ends where the next numbered unit starts, or where the end of the unit is announced (2.3 end). References to collected works are made by naming the first editor. Page numbers given in the text refer to the reprint last mentionedin the list of references, except in case of some of Frege's publications  (when the reprint gives the original numbering).</dcterms:abstract>
+        <dc:date>2014-10-09</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://eprints.illc.uva.nl/id/eprint/1842/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-28 09:05:33</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>eprints.illc.uva.nl</z:libraryCatalog>
+        <z:type>doctoral</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_631">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Janssen - 2014 - Foundations and applications of Montague grammar.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:BookSection rdf:about="urn:isbn:978-90-277-0233-3%20978-94-010-2506-5">
+        <z:itemType>bookSection</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Book>
+                <dc:identifier>DOI 10.1007/978-94-010-2506-5_10</dc:identifier>
+                <dc:identifier>ISBN 978-90-277-0233-3 978-94-010-2506-5</dc:identifier>
+                <dc:title>Approaches to Natural Language</dc:title>
+            </bib:Book>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Springer Netherlands</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Dordrecht</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hintikka</foaf:surname>
+                        <foaf:givenName>K. J. J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Moravcsik</foaf:surname>
+                        <foaf:givenName>J. M. E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Suppes</foaf:surname>
+                        <foaf:givenName>P.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Montague</foaf:surname>
+                        <foaf:givenName>Richard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_647"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>The Proper Treatment of Quantification in Ordinary English</dc:title>
+        <dc:date>1973</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://link.springer.com/10.1007/978-94-010-2506-5_10</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 12:40:20</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:description>蒙太格语法</dc:description>
+        <bib:pages>221-242</bib:pages>
+    </bib:BookSection>
+    <z:Attachment rdf:about="#item_647">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Montague - 1973 - The Proper Treatment of Quantification in Ordinary English.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.cs.rhul.ac.uk/~zhaohui/montague73.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 12:40:26</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://books.google.com/books?hl=en&amp;lr=&amp;id=gxoNAQAAIAAJ&amp;oi=fnd&amp;pg=PA25&amp;dq=+Gottlob+Frege:+%C3%9Cber+Sinn+und+Bedeutung&amp;ots=GoL4P0ubSb&amp;sig=ZzzsQbfGPxmALTbXkD5awDgyj0w">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>100</prism:volume>
+                <dc:title>Zeitschrift für Philosophie und philosophische Kritik</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Deutschland</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Frege</foaf:surname>
+                        <foaf:givenName>Gottlob</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_790"/>
+        <link:link rdf:resource="#item_789"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Über sinn und bedeutung</dc:title>
+        <dc:date>1892</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?hl=en&amp;lr=&amp;id=gxoNAQAAIAAJ&amp;oi=fnd&amp;pg=PA25&amp;dq=+Gottlob+Frege:+%C3%9Cber+Sinn+und+Bedeutung&amp;ots=GoL4P0ubSb&amp;sig=ZzzsQbfGPxmALTbXkD5awDgyj0w</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 08:51:06</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>合成性原理</dc:description>
+        <bib:pages>25–50</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_790">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Frege_Ueber_Sinn_und_Bedeutung.pdf"/>
+        <dc:title>Frege_Ueber_Sinn_und_Bedeutung</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_789">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Zeitschrift_für_Philosophie_und_spekula.pdf"/>
+        <dc:title>在P25-50</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.tandfonline.com/doi/full/10.1080/00029890.1958.11989160">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0002-9890,%201930-0972"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lambek</foaf:surname>
+                        <foaf:givenName>Joachim</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_792"/>
+        <dc:title>The Mathematics of Sentence Structure</dc:title>
+        <dc:date>1958</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.tandfonline.com/doi/full/10.1080/00029890.1958.11989160</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 08:33:19</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:description>2.5k引用</dc:description>
+        <bib:pages>154-170</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0002-9890,%201930-0972">
+        <dc:identifier>DOI 10.1080/00029890.1958.11989160</dc:identifier>
+        <prism:volume>65</prism:volume>
+        <dc:title>The American Mathematical Monthly</dc:title>
+        <dc:identifier>ISSN 0002-9890, 1930-0972</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>The American Mathematical Monthly</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_792">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Lambek - 1958 - The Mathematics of Sentence Structure.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.cs.cmu.edu/~fp/courses/15816-f16/misc/Lambek58.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 08:33:37</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://toyama.repo.nii.ac.jp/record/2854/files/jlas270003.pdf">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>University of Toyama</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>松倉茂</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_637"/>
+        <dc:title>透明性について</dc:title>
+        <dc:date>2002</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://toyama.repo.nii.ac.jp/record/2854/files/jlas270003.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 10:05:30</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <z:type>PhD Thesis</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_637">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="松倉茂 - 2002 - 透明性について.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_181">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.4216/jpssj.57.2_57</dc:identifier>
+                <prism:volume>57</prism:volume>
+                <dc:title>Kagaku tetsugaku</dc:title>
+                <prism:number>2</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Takaya</foaf:surname>
+                        <foaf:givenName>Ryouhei</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_640"/>
+        <dc:title>Compositionality and Meaning in Natural Language</dc:title>
+        <dcterms:abstract>There has been extensive debate about the principle of compositionality among philosophers of language and formal semanticists, according to which the meaning of a complex expression is determined by the meanings of its parts and the way these parts are combined. Questions about this principle can be broadly divided into three categories: why we want compositionality, what the proper definition of compositionality should be, and how various semantic phenomena can be analyzed compositionally. In this paper, I will focus on the first question. After briefly surveying well-known arguments for compositionality, I will present two methodological arguments and examine their validity.</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <z:libraryCatalog>J-Stage</z:libraryCatalog>
+        <bib:pages>57-76</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_640">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Takaya - 2024 - Compositionality and Meaning in Natural Language.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstage.jst.go.jp/article/jpssj/57/2/57_57/_pdf/-char/en</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 08:40:09</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://aclanthology.org/J12-1002/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1162/COLI_a_00084</dc:identifier>
+                <prism:volume>38</prism:volume>
+                <dc:title>Computational Linguistics</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>MIT Press</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Cambridge, MA</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Clarke</foaf:surname>
+                        <foaf:givenName>Daoud</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_661"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>A Context-Theoretic Framework for Compositionality in Distributional Semantics</dc:title>
+        <dc:date>2012-03</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/J12-1002/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 08:04:10</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>41–71</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_661">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Clarke - 2012 - A Context-Theoretic Framework for Compositionality in Distributional Semantics.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/J12-1002.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 08:04:13</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/C14-1137/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of COLING 2014, the 25th International Conference on Computational Linguistics: Technical Papers</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Dublin City University and Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Dublin, Ireland</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Grave</foaf:surname>
+                        <foaf:givenName>Édouard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Obozinski</foaf:surname>
+                        <foaf:givenName>Guillaume</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bach</foaf:surname>
+                        <foaf:givenName>Francis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tsujii</foaf:surname>
+                        <foaf:givenName>Junichi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hajic</foaf:surname>
+                        <foaf:givenName>Jan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_649"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>A Markovian approach to distributional semantics with application to semantic compositionality</dc:title>
+        <dc:date>2014-08</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/C14-1137/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:49:52</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>1447–1456</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>COLING 2014</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_649">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Grave 等 - 2014 - A Markovian approach to distributional semantics with application to semantic compositionality.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/C14-1137.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-20 09:49:56</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_190">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1023/a:1026542332224</dc:identifier>
+                <prism:volume>10</prism:volume>
+                <dc:title>Journal of Logic, Language and Information</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Springer Netherlands</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Janssen</foaf:surname>
+                        <foaf:givenName>Theo M. V.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_656"/>
+        <dc:title>Frege, Contextuality and Compositionality</dc:title>
+        <dc:date>2001</dc:date>
+        <z:libraryCatalog>PhilPapers</z:libraryCatalog>
+        <bib:pages>115–136</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_656">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Janssen - 2001 - Frege, Contextuality and Compositionality.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://www.jstage.jst.go.jp/article/cogpsy/2019/0/2019_108/_article/-char/ja/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>日本認知心理学会発表論文集 日本認知心理学会第 17 回大会</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>日本認知心理学会</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>水野りか</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>松井孝雄</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_771"/>
+        <dc:title>日本語複合語処理への意味的透明性と漢字の処理順序の影響 (1)</dc:title>
+        <dc:date>2019</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstage.jst.go.jp/article/cogpsy/2019/0/2019_108/_article/-char/ja/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-26 02:17:15</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>108</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_771">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="水野りか和松井孝雄 - 2019 - 日本語複合語処理への意味的透明性と漢字の処理順序の影響 (1).pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/D12-1110/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Proceedings of the 2012 Joint Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Learning</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Jeju Island, Korea</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Socher</foaf:surname>
+                        <foaf:givenName>Richard</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Huval</foaf:surname>
+                        <foaf:givenName>Brody</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Manning</foaf:surname>
+                        <foaf:givenName>Christopher D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ng</foaf:surname>
+                        <foaf:givenName>Andrew Y.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tsujii</foaf:surname>
+                        <foaf:givenName>Jun'ichi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Henderson</foaf:surname>
+                        <foaf:givenName>James</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Paşca</foaf:surname>
+                        <foaf:givenName>Marius</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_780"/>
+        <dc:title>Semantic Compositionality through Recursive Matrix-Vector Spaces</dc:title>
+        <dc:date>2012-07</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D12-1110/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-12 03:22:10</dcterms:dateSubmitted>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>1201–1211</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>EMNLP 2012</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_780">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Socher 等 - 2012 - Semantic Compositionality through Recursive Matrix-Vector Spaces.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/D12-1110.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-12 03:22:11</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_219">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>広島大学留学生教育</dc:title><prism:number>25</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>広島大学森戸国際高等教育学院</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>柳本大地</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_783"/>
+        <dc:title>日本語学習者の学習語彙における意味的透明性の調査: 2 字漢字単語と各構成漢字の意味の結びつきの強さの評定</dc:title>
+        <dc:date>2021</dc:date>
+        <z:shortTitle>日本語学習者の学習語彙における意味的透明性の調査</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>16–24</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_783">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="日本語学習者の学習語彙における意味的透明性の調査.pdf"/>
+        <dc:title>日本語学習者の学習語彙における意味的透明性の調査</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFD2008&amp;filename=WYXY200803002">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>外国语（上海外国语大学学报）</dc:title><prism:number>3</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>赵彦春</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_854"/>
+        <dc:title>语义合成原则的有效性——对Taylor(2002)证伪的证伪</dc:title>
+        <dcterms:abstract>本文基于Taylor对语义合成原则的证伪进行辩正,以维护合成原则的有效性。分析显示了Taylor论证中的误区:以同一律观之,混淆或误置了外延与内涵、词义与理据、思维的离散性与现象的模糊性以及词义与词义的理解——前者与后者并存,不构成否定关系;以语言系统观之,忽略了语言级阶的异质同构、动词次语类以及语言自然发生或应用所涉及的概念-词汇化过程——线性组合与层级机制共存,两者不构成否定关系。Taylor的否定是皮相的,其实其依据整合观的分析与合成原则是不相关的,因为整合不仅仅作用于语言的合成单位,也作用于孤立的词,因此整合观不构成对合成原则的挑战。整合观的意义在于识解,而不在于抽象的语义系统。</dcterms:abstract>
+        <dc:date>2008</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=CJFD2008&amp;filename=WYXY200803002</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 02:37:48</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>20-30</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_854">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="赵彦春 - 2008 - 语义合成原则的有效性——对Taylor(2002)证伪的证伪.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvlcQvDz77SyeTQeohvnZd6DXcAnP8r1CXQr3sOk9lHqSDI3YCuNS9kGiAhwQAAzO2vGKYzIVc6k%2BlmR7ZV41DT0Yz7hIz%2Bm4gioz%2Fd0uFLWAKNpqZ87Xp6tkLK6WMt2WIyBnBa%2BGi6z13JPvtSv3a9ygQ3rcCWK8v00%2FaZoGrk3nVLQWvUARnR3rAymwNCjKzeJn5Hf2wnoRUcAHl%2FBnZJAwfYdxjGOeoWVZl7YToWNbdygFAZVSLIHG9BPLv2JAig%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 02:37:51</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://plato.stanford.edu/entries/compositionality/?utm_source=chatgpt.com">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pickel</foaf:surname>
+                        <foaf:givenName>Bryan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Szabó</foaf:surname>
+                        <foaf:givenName>Zoltán Gendler</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1783"/>
+        <dc:title>Compositionality</dc:title>
+        <dc:date>2004</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://plato.stanford.edu/entries/compositionality/?utm_source=chatgpt.com</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 06:49:22</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>plato.stanford.edu</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_1783">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="compositionality.html"/>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://plato.stanford.edu/entries/compositionality/?utm_source=chatgpt.com</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 06:49:35</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.degruyterbrill.com/document/doi/10.1515/krt-2024-0036/html?lang=en">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2750-977X"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>De Gruyter</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Petersen</foaf:surname>
+                        <foaf:givenName>Thorben</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1785"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>compositionality</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>degrees of composition</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>figurative language</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>idioms</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>meta-semantic pluralism</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>meta-semantics</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Degrees of Compositionality (In the Realm of Idioms)</dc:title>
+        <dcterms:abstract>This paper outlines and motivates a degrees view of compositionality. The degrees view says that the meanings of complex natural language expressions are determined by the meanings and syntactic structure of their parts to varying degrees. The initial motivation for proposing such a view is that it solves a serious problem with the compositionality principle, which arises if the meanings of complex expressions are taken to be fully determined by the meanings and combinatorial structure of their parts. This seems to be the standard understanding of compositionality, but natural languages are ripe with expressions, whose meanings are compositionally underdetermined. This striking feature of natural languages is captured by the degrees view, which attributes an undiminished role to compositionality and proposes that complex expressions are generally compositional, albeit with varying intensity. In order to provide further motivation for the degree-theoretic perspective, this paper also examines the meta-semantics of idiomatic phrases, which are widely held to defy compositionality by definition. As predicted by the degrees view, the analysis reveals that there are different types of idiomatic phrases, some of which are more compositional than others.</dcterms:abstract>
+        <dc:date>2026-06-01</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.degruyterbrill.com/document/doi/10.1515/krt-2024-0036/html?lang=en</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 06:52:38</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.degruyterbrill.com</z:libraryCatalog>
+        <dc:rights>De Gruyter expressly reserves the right to use all content for commercial text and data mining within the meaning of Section 44b of the German Copyright Act.</dc:rights>
+        <bib:pages>37-75</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2750-977X">
+        <dc:identifier>DOI 10.1515/krt-2024-0036</dc:identifier>
+        <prism:volume>40</prism:volume>
+        <dc:title>KRITERION – Journal of Philosophy</dc:title>
+        <dc:identifier>ISSN 2750-977X</dc:identifier>
+        <prism:number>1-2</prism:number>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_1785">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Petersen - 2026 - Degrees of Compositionality (In the Realm of Idioms).pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.degruyterbrill.com/document/doi/10.1515/krt-2024-0036/pdf?licenseType=open-access</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 06:52:40</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1747-9991.2009.00228.x">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1747-9991,%201747-9991"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pagin</foaf:surname>
+                        <foaf:givenName>Peter</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Westerståhl</foaf:surname>
+                        <foaf:givenName>Dag</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1789"/>
+        <dc:title>Compositionality I: Definitions and Variants</dc:title>
+        <dcterms:abstract>Abstract
+            This is the first part of a two‐part article on semantic compositionality, that is, the principle that the meaning of a complex expression is determined by the meanings of its parts and the way they are put together. Here we provide a brief historical background, a formal framework for syntax and semantics, precise definitions, and a survey of variants of compositionality. Stronger and weaker forms are distinguished, as well as generalized forms that cover extra‐linguistic context dependence as well as linguistic context dependence. In the second article, we survey arguments for and arguments against the claim that natural languages are compositional, and consider some problem cases. It will be referred to as Part II.</dcterms:abstract>
+        <dc:date>2010</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1747-9991.2009.00228.x</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:00:09</dcterms:dateSubmitted>
+        <z:shortTitle>Compositionality I</z:shortTitle>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>250-264</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1747-9991,%201747-9991">
+        <dc:identifier>DOI 10.1111/j.1747-9991.2009.00228.x</dc:identifier>
+        <prism:volume>5</prism:volume>
+        <dc:title>Philosophy Compass</dc:title>
+        <dc:identifier>ISSN 1747-9991, 1747-9991</dc:identifier>
+        <prism:number>3</prism:number>
+        <dcterms:alternative>Philosophy Compass</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_1789">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Pagin和Westerståhl - 2010 - Compositionality I Definitions and Variants.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.academia.edu/download/87543742/2010Compass1.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:00:14</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1747-9991.2009.00229.x">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1111/j.1747-9991.2009.00229.x</dc:identifier>
+                <prism:volume>5</prism:volume>
+                <dc:title>Philosophy Compass</dc:title>
+                <dc:identifier>ISSN 1747-9991, 1747-9991</dc:identifier>
+                <prism:number>3</prism:number>
+                <dcterms:alternative>Philosophy Compass</dcterms:alternative>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pagin</foaf:surname>
+                        <foaf:givenName>Peter</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Westerståhl</foaf:surname>
+                        <foaf:givenName>Dag</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1790"/>
+        <dc:title>Compositionality II: Arguments and Problems</dc:title>
+        <dcterms:abstract>Abstract
+            This is the second part of a two‐part article on compositionality, i.e. the principle that the meaning of a complex expression is determined by the meanings of its parts and the way they are put together. In the first, Pagin and Westerståhl (2010), we provide a general historical background, a formal framework, definitions, and a survey of variants of compositionality. It will be referred to as Part I. Here we discuss arguments for and against the claim that natural languages have a compositional semantics. We also discuss some problem cases, including belief reports, quotation, idioms, and ambiguity.</dcterms:abstract>
+        <dc:date>2010</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1747-9991.2009.00229.x</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:00:10</dcterms:dateSubmitted>
+        <z:shortTitle>Compositionality II</z:shortTitle>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>265-282</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_1790">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Pagin和Westerståhl - 2010 - Compositionality II Arguments and Problems.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.academia.edu/download/31118719/2010Compass2.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:00:15</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://academic.oup.com/edited-volume/41264/chapter/350861452">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Szabó</foaf:surname>
+                        <foaf:givenName>Zoltán Gendler</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1791"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>The case for compositionality</dc:title>
+        <dc:date>2012</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://academic.oup.com/edited-volume/41264/chapter/350861452</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:00:12</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_1791">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Szabó - 2012 - The case for compositionality.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.fil.lu.se/media/utbildning/dokument/kurser/FTEA21/20172/Szabos_text_L_s_denna_vs.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:00:19</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://books.google.com/books?hl=zh-CN&amp;lr=&amp;id=qatYCG5T4x4C&amp;oi=fnd&amp;pg=PA311&amp;dq=Partee,+Barbara+H.+(1984).+%E2%80%9CCompositionality.%E2%80%9D&amp;ots=W7P3Ry-I6D&amp;sig=5sOv6detglwrTqgpsD6cFZH_7dU">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>1</prism:volume>
+                <dc:title>An invitation to cognitive science: Language</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>MIT press, Cambridge, MA:</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Partee</foaf:surname>
+                        <foaf:givenName>Barbara</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1794"/>
+        <dc:title>Lexical semantics and compositionality</dc:title>
+        <dc:date>1995</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?hl=zh-CN&amp;lr=&amp;id=qatYCG5T4x4C&amp;oi=fnd&amp;pg=PA311&amp;dq=Partee,+Barbara+H.+(1984).+%E2%80%9CCompositionality.%E2%80%9D&amp;ots=W7P3Ry-I6D&amp;sig=5sOv6detglwrTqgpsD6cFZH_7dU</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:06:52</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>311–360</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_1794">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Partee - 1995 - Lexical semantics and compositionality.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://pages.cs.brandeis.edu/~jamesp/classes/cs216-2009/readings2009/ParteeSemanticsAndCompositionality.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:07:00</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://people.umass.edu/~partee/docs/Tarragona_05_Lec1.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Partee</foaf:surname>
+                        <foaf:givenName>Barbara</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1795"/>
+        <dc:title>Introduction to Formal Semantics and Compositionality</dc:title>
+        <dc:date>2006</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://people.umass.edu/~partee/docs/Tarragona_05_Lec1.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:06:53</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_1795">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Partee - 2006 - Introduction to Formal Semantics and Compositionality.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://people.umass.edu/~partee/docs/Tarragona_05_Lec1.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:07:03</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.academia.edu/119527791/Compositionality_in_Formal_Semantics_Selected_Papers">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Partee</foaf:surname>
+                        <foaf:givenName>Barbara</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1807"/>
+        <dc:title>Compositionality in Formal Semantics: Selected Papers</dc:title>
+        <dcterms:abstract>This exciting series features important new research by leading scholars in the field of semantics. Each volume focuses on a topic or topics central to the field, including dynamic semantics, aspect, focus, anaphora, and type-shifting, and offers a</dcterms:abstract>
+        <dc:date>2004</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.academia.edu/119527791/Compositionality_in_Formal_Semantics_Selected_Papers</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:16:03</dcterms:dateSubmitted>
+        <z:shortTitle>Compositionality in Formal Semantics</z:shortTitle>
+        <z:libraryCatalog>www.academia.edu</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_1807">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Partee - 2004 - Compositionality in Formal Semantics Selected Papers.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:BookSection rdf:about="#item_1798">
+        <z:itemType>bookSection</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Book>
+                <dc:title>Varieties of Formal Semantics: Proceedings of the Fourth Amsterdam Colloquium</dc:title>
+            </bib:Book>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>Foris</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Barbara H. Partee</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Fred Landman</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Frank Veltman</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_1802"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>Compositionality</dc:title>
+        <dc:date>1984</dc:date>
+        <z:libraryCatalog>PhilPapers</z:libraryCatalog>
+    </bib:BookSection>
+    <z:Attachment rdf:about="#item_1802">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Barbara H. Partee - 1984 - Compositionality.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://books.google.com/books?hl=en&amp;lr=&amp;id=mXZv5-6vCO0C&amp;oi=fnd&amp;pg=PR5&amp;dq=Compositionality+in+Formal+Semantics&amp;ots=RlPb7dYy0G&amp;sig=B1cnuXm4tQ2BhnX-23cRpvDu1S4">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>John Wiley &amp; Sons</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Partee</foaf:surname>
+                        <foaf:givenName>Barbara H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Compositionality in formal semantics: Selected papers</dc:title>
+        <dc:date>2008</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://books.google.com/books?hl=en&amp;lr=&amp;id=mXZv5-6vCO0C&amp;oi=fnd&amp;pg=PR5&amp;dq=Compositionality+in+Formal+Semantics&amp;ots=RlPb7dYy0G&amp;sig=B1cnuXm4tQ2BhnX-23cRpvDu1S4</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:35:50</dcterms:dateSubmitted>
+        <z:shortTitle>Compositionality in formal semantics</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>无原书</dc:description>
+    </bib:Book>
+    <bib:BookSection rdf:about="https://library.oapen.org/bitstream/handle/20.500.12657/27838/1/1002167.pdf#page=40">
+        <z:itemType>bookSection</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Book>
+                <dc:title>Compositionality and concepts in linguistics and psychology</dc:title>
+            </bib:Book>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Springer International Publishing, Cham</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pelletier</foaf:surname>
+                        <foaf:givenName>Francis Jeffry</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1805"/>
+        <dc:title>Compositionality and concepts—A perspective from formal semantics and philosophy of language</dc:title>
+        <dc:date>2017</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://library.oapen.org/bitstream/handle/20.500.12657/27838/1/1002167.pdf#page=40</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:36:30</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>31–94</bib:pages>
+    </bib:BookSection>
+    <z:Attachment rdf:about="#item_1805">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Pelletier - 2017 - Compositionality and concepts—A perspective from formal semantics and philosophy of language.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://library.oapen.org/bitstream/handle/20.500.12657/27838/1/1002167.pdf#page=40</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 07:36:35</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://library.oapen.org/handle/20.500.12657/61714">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Language science press</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kroeger</foaf:surname>
+                        <foaf:givenName>Paul R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1813"/>
+        <dc:title>Analyzing meaning: An introduction to semantics and pragmatics.</dc:title>
+        <dc:date>2022</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://library.oapen.org/handle/20.500.12657/61714</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 13:34:41</dcterms:dateSubmitted>
+        <z:shortTitle>Analyzing meaning</z:shortTitle>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_1813">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Kroeger - 2022 - Analyzing meaning An introduction to semantics and pragmatics..pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://library.oapen.org/bitstream/handle/20.500.12657/61714/external_content.pdf?sequence=1</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-07 13:34:45</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://link.springer.com/10.1007/s11525-016-9286-3">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1871-5621,%201871-5656"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bell</foaf:surname>
+                        <foaf:givenName>Melanie J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schäfer</foaf:surname>
+                        <foaf:givenName>Martin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1836"/>
+        <dc:title>Modelling semantic transparency</dc:title>
+        <dc:date>2016</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://link.springer.com/10.1007/s11525-016-9286-3</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-08 02:35:29</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>157-199</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1871-5621,%201871-5656">
+        <dc:identifier>DOI 10.1007/s11525-016-9286-3</dc:identifier>
+        <prism:volume>26</prism:volume>
+        <dc:title>Morphology</dc:title>
+        <dc:identifier>ISSN 1871-5621, 1871-5656</dc:identifier>
+        <prism:number>2</prism:number>
+        <dcterms:alternative>Morphology</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_1836">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Bell和Schäfer - 2016 - Modelling semantic transparency.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.springer.com/content/pdf/10.1007/s11525-016-9286-3.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-08 02:35:37</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://linkinghub.elsevier.com/retrieve/pii/S0093934X02005205">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0093934X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Libben</foaf:surname>
+                        <foaf:givenName>Gary</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gibson</foaf:surname>
+                        <foaf:givenName>Martha</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yoon</foaf:surname>
+                        <foaf:givenName>Yeo Bom</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sandra</foaf:surname>
+                        <foaf:givenName>Dominiek</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Compound fracture: The role of semantic transparency and morphological headedness</dc:title>
+        <dc:date>2003</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://linkinghub.elsevier.com/retrieve/pii/S0093934X02005205</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-08 02:52:17</dcterms:dateSubmitted>
+        <z:shortTitle>Compound fracture</z:shortTitle>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:rights>https://www.elsevier.com/tdm/userlicense/1.0/</dc:rights>
+        <bib:pages>50-64</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0093934X">
+        <dcterms:isPartOf>
+            <bib:Series>
+               <dc:title>Brain and Language Special Issue</dc:title>
+            </bib:Series>
+        </dcterms:isPartOf>
+        <dc:identifier>DOI 10.1016/S0093-934X(02)00520-5</dc:identifier>
+        <prism:volume>84</prism:volume>
+        <dc:title>Brain and Language</dc:title>
+        <dc:identifier>ISSN 0093934X</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>Brain and Language</dcterms:alternative>
+    </bib:Journal>
+    <bib:Article rdf:about="https://linkinghub.elsevier.com/retrieve/pii/S0093934X97918769">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1006/brln.1997.1876</dc:identifier>
+                <prism:volume>61</prism:volume>
+                <dc:title>Brain and Language</dc:title>
+                <dc:identifier>ISSN 0093934X</dc:identifier>
+                <prism:number>1</prism:number>
+                <dcterms:alternative>Brain and Language</dcterms:alternative>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Libben</foaf:surname>
+                        <foaf:givenName>Gary</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Semantic Transparency in the Processing of Compounds: Consequences for Representation, Processing, and Impairment</dc:title>
+        <dc:date>1998</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://linkinghub.elsevier.com/retrieve/pii/S0093934X97918769</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-08 02:53:41</dcterms:dateSubmitted>
+        <z:shortTitle>Semantic Transparency in the Processing of Compounds</z:shortTitle>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:rights>https://www.elsevier.com/tdm/userlicense/1.0/</dc:rights>
+        <bib:pages>30-44</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="#item_1846">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.4216/jpssj.57.2_57</dc:identifier>
+                <prism:volume>57</prism:volume>
+                <dc:title>科学哲学</dc:title>
+                <prism:number>2</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>高谷遼平</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_1847"/>
+        <link:link rdf:resource="#item_1848"/>
+        <dc:title>自然言語意味論における合成性の役割について</dc:title>
+        <dcterms:abstract>There has been extensive debate about the principle of compositionality among philosophers of language and formal semanticists, according to which the meaning of a complex expression is determined by the meanings of its parts and the way these parts are combined. Questions about this principle can be broadly divided into three categories: why we want compositionality, what the proper definition of compositionality should be, and how various semantic phenomena can be analyzed compositionally. In this paper, I will focus on the first question. After briefly surveying well-known arguments for compositionality, I will present two methodological arguments and examine their validity.</dcterms:abstract>
+        <dc:date>2024</dc:date>
+        <z:libraryCatalog>J-Stage</z:libraryCatalog>
+        <bib:pages>57-76</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_1847">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="高谷遼平 - 2024 - 自然言語意味論における合成性の役割について.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstage.jst.go.jp/article/jpssj/57/2/57_57/_pdf/-char/ja</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-08 02:59:25</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_1848">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="ja.html"/>
+        <dc:title>J-Stage - Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstage.jst.go.jp/article/jpssj/57/2/57_57/_article/-char/ja</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-08 02:59:31</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+</rdf:RDF>

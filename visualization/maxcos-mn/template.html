@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>複合動詞の最適係数比と最大余弦</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #263445;
+      --muted: #687683;
+      --grid: #e8ecef;
+      --series-pre: #f28c28;
+      --series-post: #5ec962;
+      --series-composition: #8ac6f2;
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans CJK JP", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fff; color: var(--ink); }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    button:focus-visible, select:focus-visible, svg:focus-visible, circle:focus-visible { outline: 2px solid #466f91; outline-offset: 3px; }
+    button:disabled { opacity: .4; cursor: default; }
+    main { max-width: 1530px; margin: auto; padding: 34px 36px 24px; }
+    .page-header { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 32px; }
+    h1 { font-size: 25px; font-weight: 500; margin: 0; letter-spacing: .025em; }
+    .source { font-size: 12px; color: var(--muted); text-align: right; line-height: 1.7; }
+    .panels { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr); gap: 44px; }
+    .panel { min-width: 0; }
+    .panel-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; min-height: 34px; }
+    h2 { margin: 0; font-size: 17px; font-weight: 500; }
+    .zoom-controls { display: flex; align-items: center; gap: 6px; }
+    .zoom-controls button, .close-overlap { background: #fff; border: 1px solid #dce2e7; border-radius: 6px; padding: 5px 9px; min-height: 30px; }
+    .zoom-controls button:hover, .close-overlap:hover { background: #f1f4f6; }
+    .zoom-controls .zoom-button { width: 31px; padding: 0; font-size: 18px; }
+    .zoom-controls .reset-button { font-size: 12px; }
+    .panel-meta { min-height: 52px; display: flex; align-items: center; flex-wrap: wrap; gap: 7px; padding: 9px 0; }
+    .hint { color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .selection-count { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+    .selection-chip { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #dce2e7; border-radius: 6px; background: #f6f8fa; padding: 5px 9px; font-size: 12px; }
+    .selection-chip:hover { background: #eaf0f5; }
+    .selection-chip .remove { color: #6d7b88; font-size: 16px; line-height: 1; }
+    svg { display: block; width: 100%; font-family: inherit; overflow: visible; }
+    #scatterPlot { cursor: grab; touch-action: none; user-select: none; }
+    #scatterPlot.is-dragging { cursor: grabbing; }
+    .grid-line { stroke: var(--grid); stroke-width: 1; }
+    .axis-line { stroke: #6b7784; stroke-width: 1.1; }
+    .tick-label { fill: #6a7785; font-size: 11px; font-variant-numeric: tabular-nums; }
+    .axis-label { fill: var(--ink); font-size: 12px; }
+    .axis-zero { stroke: #8b96a0; stroke-width: 1.25; }
+    .scatter-meta { align-content: center; gap: 2px; }
+    .scatter-meta .hint { display: block; width: 100%; }
+    .parameter-details { margin: 8px 10px 0 59px; overflow-x: auto; }
+    .parameter-details[hidden] { display: none; }
+    .parameter-details table { width: 100%; border-collapse: collapse; font-size: 12px; line-height: 1.65; }
+    .parameter-details th, .parameter-details td { padding: 6px 6px; border-bottom: 1px solid var(--grid); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .parameter-details th { font-weight: 500; }
+    .parameter-details th:first-child { text-align: left; white-space: nowrap; padding-left: 0; }
+    .parameter-details thead th { color: var(--muted); font-size: 11px; }
+    .parameter-details td:last-child { font-weight: 500; }
+    .fit-swatch { display: inline-block; width: 10px; height: 7px; margin-right: 5px; border-radius: 2px; background: var(--series-composition); }
+    .reference-note { margin: 10px 17px 0 62px; font-size: 11px; }
+    .model-note { text-align: center; margin: 10px 0 0; }
+    .overlap-options { max-height: 190px; overflow-y: auto; }
+    @media (max-width: 440px) {
+      .parameter-details { margin-left: 44px; margin-right: 0; }
+      .parameter-details th, .parameter-details td { padding-left: 3px; padding-right: 3px; font-size: 11px; }
+    }
+    .diagonal { stroke: #8b96a0; stroke-width: 1.1; stroke-dasharray: 5 4; }
+    .point { cursor: pointer; }
+    .point:focus-visible { stroke: #263445; stroke-width: 2.5; }
+    .point-label { fill: var(--ink); font-size: 12px; font-weight: 500; pointer-events: none; }
+    .bar-value { fill: var(--ink); font-size: 12px; font-variant-numeric: tabular-nums; }
+    .word-label { fill: var(--ink); font-size: 13px; font-weight: 500; }
+    .chart-empty { fill: #798592; font-size: 13px; }
+    .legend { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 19px; color: #4b5c6d; font-size: 12px; min-height: 34px; }
+    .legend-item { display: inline-flex; align-items: center; gap: 7px; }
+    .swatch { width: 14px; height: 10px; border-radius: 2px; }
+    .similarity-filter { margin: 8px 17px 0 62px; color: #596a7a; font-size: 12px; }
+    .category-filter { margin: 10px 17px 0 62px; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #596a7a; font-size: 12px; }
+    .category-filter select { min-width: 170px; max-width: 70%; border: 1px solid #dce2e7; border-radius: 5px; padding: 6px 8px; background: #fff; color: var(--ink); font: inherit; }
+    .filter-heading, .filter-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+    .filter-values { color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .similarity-slider { --range-thumb: 20px; position: relative; height: 38px; margin: 2px calc(var(--range-thumb) / -2); touch-action: none; }
+    .similarity-track { position: absolute; top: calc(50% - 4px); left: calc(var(--range-thumb) / 2); right: calc(var(--range-thumb) / 2); height: 8px; overflow: hidden; border-radius: 4px; background: linear-gradient(90deg, #440154, #3b528b, #21918c, #5ec962, #fde725); pointer-events: none; }
+    .range-mask { position: absolute; top: 0; bottom: 0; width: 0; background: #e8ecef; }
+    .range-mask-start { left: 0; }
+    .range-mask-end { right: 0; }
+    .similarity-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; appearance: none; -webkit-appearance: none; background: transparent; pointer-events: none; }
+    .similarity-range::-webkit-slider-runnable-track { height: 8px; background: transparent; }
+    .similarity-range::-moz-range-track { height: 8px; background: transparent; }
+    .similarity-range::-webkit-slider-thumb { box-sizing: border-box; appearance: none; -webkit-appearance: none; width: var(--range-thumb); height: var(--range-thumb); margin-top: calc((8px - var(--range-thumb)) / 2); border: 2px solid #21918c; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px #26344525; cursor: ew-resize; pointer-events: auto; }
+    .similarity-range::-moz-range-thumb { box-sizing: border-box; width: var(--range-thumb); height: var(--range-thumb); border: 2px solid #21918c; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px #26344525; cursor: ew-resize; pointer-events: auto; }
+    .similarity-range:focus-visible::-webkit-slider-thumb { outline: 3px solid #21918c40; outline-offset: 3px; }
+    .similarity-range:focus-visible::-moz-range-thumb { outline: 3px solid #21918c40; outline-offset: 3px; }
+    .filter-count { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+    .filter-reset { border: 1px solid #dce2e7; border-radius: 5px; padding: 4px 8px; background: #fff; font-size: 11px; }
+    .filter-reset:hover:enabled { background: #f1f4f6; }
+    .overlap-options { margin-top: 8px; padding: 10px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 7px; border-top: 1px solid var(--grid); }
+    .overlap-options[hidden] { display: none; }
+    .overlap-options button { font-size: 12px; background: #f6f8fa; border: 1px solid #dce2e7; border-radius: 5px; padding: 5px 9px; }
+    .overlap-options .close-overlap { margin-left: auto; background: #fff; }
+    footer { margin-top: 26px; border-top: 1px solid var(--grid); padding-top: 12px; color: var(--muted); font-size: 11px; line-height: 1.8; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    @media (max-width: 1000px) {
+      main { padding: 26px 22px; }
+      .panels { gap: 22px; }
+      .panel-heading { min-height: 65px; align-content: start; }
+      .panel-meta { min-height: 65px; }
+    }
+    @media (max-width: 800px) {
+      main { max-width: 690px; padding: 22px 18px; }
+      .page-header { margin-bottom: 24px; flex-wrap: wrap; gap: 8px; }
+      .source { text-align: left; }
+      h1 { font-size: 22px; }
+      .panels { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+      .panel-heading { min-height: 34px; }
+      .panel-meta { min-height: 50px; }
+    }
+    @media (pointer: coarse) {
+      .zoom-controls button { min-height: 42px; }
+      .zoom-controls .zoom-button { width: 42px; }
+      .selection-chip, .overlap-options button { min-height: 42px; }
+      .similarity-slider { --range-thumb: 28px; height: 44px; }
+      .filter-reset { min-height: 42px; }
+    }
+    @media (max-width: 440px) {
+      .similarity-filter, .category-filter { margin-left: 51px; }
+    }
+    .vec { font: italic 700 1.1em "Times New Roman", "Hiragino Sans GB", "PingFang SC", "Noto Sans CJK SC", serif; color: #000; fill: #000; white-space: nowrap; }
+    .vec sub { font-size: .76em; line-height: 0; }
+  </style>
+</head>
+<body>
+<main id="compoundExplorer">
+  <header class="page-header">
+    <h1>複合動詞の最適係数比と最大余弦</h1>
+    <div class="source"><span id="wordCount"></span><br><span id="dataSource"></span></div>
+  </header>
+  <div class="panels">
+    <section class="panel" aria-labelledby="scatterHeading">
+      <div class="panel-heading">
+        <h2 id="scatterHeading">係数方向角と最大余弦</h2>
+        <div class="zoom-controls" aria-label="散布図の表示範囲">
+          <button id="zoomOut" class="zoom-button" type="button" aria-label="縮小" title="縮小">−</button>
+          <button id="zoomIn" class="zoom-button" type="button" aria-label="拡大" title="拡大">＋</button>
+          <button id="focusCenter" class="reset-button" type="button" title="選択中の収録条件の範囲を表示">初期範囲</button>
+          <button id="resetView" class="reset-button" type="button">全体に戻す</button>
+        </div>
+      </div>
+      <div class="panel-meta scatter-meta"><span class="hint">スクロールで拡大・縮小、ドラッグで移動。点を選ぶと右側に係数を表示します。</span><span id="viewStatus" class="hint"></span></div>
+      <svg id="scatterPlot" role="group" aria-labelledby="scatterHeading" aria-describedby="referenceNote"></svg>
+      <div class="category-filter"><label for="axisMode">表示軸</label><select id="axisMode"><option value="angle">係数方向角 θ × maxcos</option><option value="weights">前項係数 m × 後項係数 n</option></select></div>
+      <div class="category-filter"><label for="categoryFilter">語構造</label><select id="categoryFilter" aria-label="語構造で点を絞り込む"><option value="">全類型</option></select></div>
+      <div class="category-filter"><label for="coverageFilter">語彙表収録</label><select id="coverageFilter" aria-label="三語の語彙表収録状況で点を絞り込む"><option value="known">三語とも収録</option><option value="derived">一語以上未収録</option><option value="all">全語</option></select></div>
+      <div class="similarity-filter" role="group" aria-labelledby="similarityFilterLabel" aria-describedby="similarityFilterHelp">
+        <div class="filter-heading">
+          <span id="similarityFilterLabel">最大余弦類似度 maxcos</span>
+          <span class="filter-values"><span id="similarityMinValue">0.00</span> – <span id="similarityMaxValue">1.00</span></span>
+        </div>
+        <div id="similaritySlider" class="similarity-slider">
+          <div id="similarityTrack" class="similarity-track" aria-hidden="true"><span id="rangeMaskStart" class="range-mask range-mask-start"></span><span id="rangeMaskEnd" class="range-mask range-mask-end"></span></div>
+          <input id="similarityMin" class="similarity-range" type="range" min="0" max="1" step="0.01" value="0" aria-label="最大余弦類似度 maxcosの下限">
+          <input id="similarityMax" class="similarity-range" type="range" min="0" max="1" step="0.01" value="1" aria-label="最大余弦類似度 maxcosの上限">
+        </div>
+        <div class="filter-footer">
+          <span id="similarityFilterCount" class="filter-count"></span>
+          <button id="resetSimilarity" class="filter-reset" type="button" disabled>全範囲</button>
+        </div>
+        <span id="similarityFilterHelp" class="sr-only">左右のつまみで余弦類似度の範囲を絞り込みます。範囲外の選択語は比較から解除されます。</span>
+      </div>
+      <p id="referenceNote" class="hint reference-note"></p>
+      <div id="overlapOptions" class="overlap-options" role="group" aria-label="重なっている点の選択" hidden></div>
+    </section>
+    <section class="panel" aria-labelledby="barHeading">
+      <div class="panel-heading">
+        <h2 id="barHeading">選択語の最適係数</h2>
+        <span class="selection-count" id="selectionCount">0 / 3 語</span>
+      </div>
+      <div class="panel-meta" id="selectedWords" aria-live="polite"></div>
+      <svg id="barPlot" role="img" aria-label="選択した複合動詞の最適係数 m・n を比較。負の係数はゼロ線の下に表示。"></svg>
+      <div class="legend" aria-label="比較する二つの係数">
+        <span class="legend-item"><span class="swatch" style="background:var(--series-pre)"></span>前項の係数 m</span>
+        <span class="legend-item"><span class="swatch" style="background:var(--series-post)"></span>後項の係数 n</span>
+      </div>
+      <div id="parameterDetails" class="parameter-details" hidden>
+        <table>
+          <caption class="sr-only">選択語の保存済み最適係数と最大余弦</caption>
+          <thead><tr><th scope="col">「複合動詞」</th><th scope="col">m</th><th scope="col">n</th><th scope="col">m∶n</th><th scope="col">θ (°)</th><th scope="col">maxcos</th></tr></thead>
+          <tbody id="parameterRows"></tbody>
+        </table>
+      </div>
+      <p class="hint model-note"><span class="vec">vec<sub>合成</sub></span>(m, n) = m <span class="vec">vec<sub>前项</sub></span> + n <span class="vec">vec<sub>后项</sub></span></p>
+      <p id="selectionAnnouncement" class="sr-only" aria-live="polite"></p>
+    </section>
+  </div>
+  <footer id="dataNote"></footer>
+</main>
+<script id="compoundData" type="application/json">__COMPOUND_DATA__</script>
+<script>
+(() => {
+  "use strict";
+
+  const app = document.getElementById("compoundExplorer");
+  const wordForm = value => `「${value}」`;
+  const payload = JSON.parse(document.getElementById("compoundData").textContent);
+  const words = payload.words;
+  const axisMode = document.getElementById("axisMode");
+  const categoryInput = document.getElementById("categoryFilter");
+  const coverageInput = document.getElementById("coverageFilter");
+  const coveredCount = words.filter(word => word.allThreeInVocab).length;
+  coverageInput.options[0].textContent = `三語とも収録（${coveredCount}）`;
+  coverageInput.options[1].textContent = `一語以上未収録（${words.length - coveredCount}）`;
+  coverageInput.options[2].textContent = `全語（${words.length}）`;
+  for (const category of [...new Set(words.map(word => word.category))].sort((a, b) => a.localeCompare(b, "ja"))) {
+    const option = document.createElement("option");
+    option.value = category;
+    option.textContent = `${category}（${words.filter(word => word.category === category).length}）`;
+    categoryInput.append(option);
+  }
+  let selectedCategory = "";
+  let selectedCoverage = "known";
+  const byId = new Map(words.map(word => [word.id, word]));
+  const scatter = document.getElementById("scatterPlot");
+  const bars = document.getElementById("barPlot");
+  const chips = document.getElementById("selectedWords");
+  const overlapOptions = document.getElementById("overlapOptions");
+  const announcement = document.getElementById("selectionAnnouncement");
+  const similarityMinInput = document.getElementById("similarityMin");
+  const similarityMaxInput = document.getElementById("similarityMax");
+  const similaritySlider = document.getElementById("similaritySlider");
+  const resetSimilarity = document.getElementById("resetSimilarity");
+  const ns = "http://www.w3.org/2000/svg";
+  const colors = {
+    m: "var(--series-pre)",
+    n: "var(--series-post)",
+    maxcos: "var(--series-composition)"
+  };
+  const series = [
+    { key: "m", label: "前項の係数 m" },
+    { key: "n", label: "後項の係数 n" }
+  ];
+  const selectedIds = [];
+  const similarityDomainMin = words.some(word => word.maxcos < 0) ? -1 : 0;
+  const similarityDomainMax = 1;
+  let similarityMin = similarityDomainMin;
+  let similarityMax = similarityDomainMax;
+  let filterDrag = null;
+  const values = words.flatMap(word => [word.m, word.n]);
+  const minimum = Math.min(0, ...values);
+  const maximum = Math.max(0, ...values);
+  const padding = Math.max(.08, (maximum - minimum) * .05);
+  const lower = Math.floor((minimum - padding) * 10) / 10;
+  const upper = Math.ceil((maximum + padding) * 10) / 10;
+  function fullView() {
+    return axisMode.value === "angle"
+      ? { xMin: -180, xMax: 180, yMin: 0, yMax: 1 }
+      : { xMin: lower, xMax: upper, yMin: lower, yMax: upper };
+  }
+  function centralViewForCoverage(mode) {
+    const subset = words.filter(word => mode === "all" || word.allThreeInVocab === (mode === "known"));
+    if (!subset.length) return fullView();
+    if (axisMode.value === "angle") {
+      const angles = subset.map(word => word.theta);
+      return { xMin: Math.max(-180, 15 * Math.floor((Math.min(...angles) - 1) / 15)),
+        xMax: Math.min(180, 15 * Math.ceil((Math.max(...angles) + 1) / 15)), yMin: 0, yMax: 1 };
+    }
+    const weights = subset.flatMap(word => [word.m, word.n]);
+    const start = Math.max(lower, Math.floor(10 * (Math.min(0, ...weights) - .02)) / 10);
+    const end = Math.min(upper, Math.ceil(10 * (Math.max(0, ...weights) + .02)) / 10);
+    return { xMin: start, xMax: end, yMin: start, yMax: end };
+  }
+  const initialView = centralViewForCoverage("known");
+  let view = { ...initialView };
+  let plot = null;
+  let renderPending = false;
+  let drag = null;
+  let pinch = null;
+  const pointers = new Map();
+
+  function element(tag, attributes = {}, text = null) {
+    const node = document.createElementNS(ns, tag);
+    for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+    if (text !== null) node.textContent = text;
+    return node;
+  }
+
+  function line(parent, x1, y1, x2, y2, className) {
+    parent.append(element("line", { x1, y1, x2, y2, class: className }));
+  }
+
+  function text(parent, x, y, value, className, extra = {}) {
+    parent.append(element("text", { x, y, class: className, ...extra }, value));
+  }
+
+  function ticks(min, max, count = 6) {
+    const raw = (max - min) / count;
+    const power = 10 ** Math.floor(Math.log10(raw));
+    const ratio = raw / power;
+    const step = (ratio >= 5 ? 5 : ratio >= 2 ? 2 : 1) * power;
+    const result = [];
+    for (let value = Math.ceil((min - step * 1e-6) / step) * step; value <= max + step * 1e-6; value += step) {
+      result.push(Math.abs(value) < step * 1e-6 ? 0 : value);
+    }
+    return result;
+  }
+
+  function tickLabel(value, range) {
+    return value.toFixed(Math.max(0, Math.ceil(-Math.log10(range / 8))));
+  }
+
+  function numberLabel(value, digits = 3) {
+    return value !== 0 && Math.abs(value) < 10 ** -digits ? value.toExponential(2) : value.toFixed(digits);
+  }
+
+  function pointColor(value) {
+    const anchors = [[68, 1, 84], [59, 82, 139], [33, 145, 140], [94, 201, 98], [253, 231, 37]];
+    const position = Math.max(0, Math.min(1, value)) * (anchors.length - 1);
+    const left = Math.min(anchors.length - 2, Math.floor(position));
+    const amount = position - left;
+    const rgb = anchors[left].map((start, channel) => Math.round(start + amount * (anchors[left + 1][channel] - start)));
+    return `rgb(${rgb.join(",")})`;
+  }
+
+  function xValue(word) { return axisMode.value === "angle" ? word.theta : word.m; }
+  function yValue(word) { return axisMode.value === "angle" ? word.maxcos : word.n; }
+  function screen(x, y) {
+    return {
+      x: plot.left + (x - view.xMin) / (view.xMax - view.xMin) * plot.size,
+      y: plot.top + (view.yMax - y) / (view.yMax - view.yMin) * plot.size
+    };
+  }
+  function coordinates(word) { return screen(xValue(word), yValue(word)); }
+
+  function matchesSimilarity(word) {
+    return (selectedCoverage === "all" || word.allThreeInVocab === (selectedCoverage === "known")) &&
+      (!selectedCategory || word.category === selectedCategory) && word.maxcos >= similarityMin - 1e-12 &&
+      word.maxcos <= similarityMax + 1e-12;
+  }
+
+  function visible(word) {
+    return matchesSimilarity(word) && xValue(word) >= view.xMin && xValue(word) <= view.xMax &&
+      yValue(word) >= view.yMin && yValue(word) <= view.yMax;
+  }
+
+  function drawScatter() {
+    const width = Math.max(240, scatter.getBoundingClientRect().width);
+    const compact = width < 390;
+    const left = compact ? 51 : 62;
+    plot = { left, top: 21, size: width - left - 17, width };
+    const height = plot.top + plot.size + 66;
+    scatter.setAttribute("viewBox", `0 0 ${width} ${height}`);
+    scatter.setAttribute("height", height);
+    scatter.style.height = `${height}px`;
+    scatter.replaceChildren();
+    scatter.dataset.xMin = String(view.xMin);
+    scatter.dataset.xMax = String(view.xMax);
+    scatter.dataset.yMin = String(view.yMin);
+    scatter.dataset.yMax = String(view.yMax);
+    const inView = words.filter(visible).length;
+    const angular = axisMode.value === "angle";
+    document.getElementById("viewStatus").textContent = `表示 ${inView} / ${words.filter(matchesSimilarity).length} 語`;
+    document.getElementById("scatterHeading").textContent = angular ? "係数方向角と最大余弦" : "最小二乗解の係数分布";
+    document.getElementById("referenceNote").textContent = angular
+      ? "θ = atan2(n, m)。0°は前項のみ、45°は両係数が等しく正、90°は後項のみ。色は maxcos を表します。"
+      : "実線はゼロ、破線は m=n。各点は最小二乗解の係数を表します。";
+
+    const defs = element("defs");
+    const clip = element("clipPath", { id: "scatterClip" });
+    clip.append(element("rect", { x: plot.left, y: plot.top, width: plot.size, height: plot.size }));
+    defs.append(clip);
+    scatter.append(defs);
+    const bottom = plot.top + plot.size;
+    const right = plot.left + plot.size;
+    const range = view.xMax - view.xMin;
+    const yRange = view.yMax - view.yMin;
+    const angleStep = range > 200 || compact ? 45 : 15;
+    const xTicks = angular && range >= 100
+      ? Array.from({length: 360 / angleStep + 1}, (_, i) => i * angleStep - 180)
+          .filter(v => v >= view.xMin && v <= view.xMax)
+      : ticks(view.xMin, view.xMax, compact ? 4 : 6);
+    for (const value of xTicks) {
+      const x = plot.left + (value - view.xMin) / range * plot.size;
+      line(scatter, x, plot.top, x, bottom, "grid-line");
+      const label = angular ? Number(tickLabel(value, range)) + "°" : tickLabel(value, range);
+      text(scatter, x, bottom + 20, label, "tick-label", { "text-anchor": "middle" });
+    }
+    for (const value of ticks(view.yMin, view.yMax, compact ? 4 : 6)) {
+      const y = plot.top + (view.yMax - value) / yRange * plot.size;
+      line(scatter, plot.left, y, right, y, "grid-line");
+      text(scatter, plot.left - 10, y + 4, tickLabel(value, yRange), "tick-label", { "text-anchor": "end" });
+    }
+    const marks = element("g", { "clip-path": "url(#scatterClip)" });
+    const low = Math.max(view.xMin, view.yMin);
+    const high = Math.min(view.xMax, view.yMax);
+    if (angular) {
+      for (const angle of [45, 90]) {
+        const x = screen(angle, 0).x;
+        line(marks, x, plot.top, x, bottom, angle === 45 ? "diagonal" : "axis-zero");
+      }
+    } else if (low < high) {
+      const start = screen(low, low);
+      const end = screen(high, high);
+      line(marks, start.x, start.y, end.x, end.y, "diagonal");
+    }
+    if (view.xMin <= 0 && view.xMax >= 0) {
+      const x = plot.left + (0 - view.xMin) / range * plot.size;
+      line(marks, x, plot.top, x, bottom, "axis-zero");
+    }
+    if (view.yMin <= 0 && view.yMax >= 0) {
+      const y = screen(0, 0).y;
+      line(marks, plot.left, y, right, y, "axis-zero");
+    }
+    for (const word of words) {
+      if (!visible(word)) continue;
+      const position = coordinates(word);
+      const selected = selectedIds.includes(word.id);
+      const circle = element("circle", {
+        cx: position.x, cy: position.y, r: selected ? 6.2 : range < 2 ? 3.8 : 2.8,
+        fill: pointColor(word.maxcos), "fill-opacity": selected ? 1 : .77,
+        stroke: selected ? "#263445" : "none", "stroke-width": selected ? 2 : 0,
+        class: "point", "data-id": word.id, "data-compound": word.compound,
+        "data-m": word.m, "data-n": word.n, "data-theta": word.theta, "data-maxcos": word.maxcos,
+        role: "button", tabindex: "0", "aria-pressed": String(selected),
+        "aria-label": `${wordForm(word.compound)}。前項動詞${wordForm(word.pre)}、後項動詞${wordForm(word.post)}。${selected ? "選択を解除" : "比較に追加"}`
+      });
+      circle.append(element("title", {}, `${wordForm(word.compound)} · θ ${word.theta.toFixed(2)}° · m ${numberLabel(word.m, 6)} · n ${numberLabel(word.n, 6)} · maxcos ${word.maxcos.toFixed(6)}`));
+      circle.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          toggleWord(word.id);
+          scatter.querySelector(`[data-id="${word.id}"]`)?.focus();
+        }
+      });
+      marks.append(circle);
+    }
+    scatter.append(marks);
+    line(scatter, plot.left, plot.top, plot.left, bottom, "axis-line");
+    line(scatter, plot.left, bottom, right, bottom, "axis-line");
+    text(scatter, plot.left + plot.size / 2, bottom + 51, angular ? "係数方向角 θ（度）" : "前項の係数 m", "axis-label", { "text-anchor": "middle" });
+    const labelX = compact ? 13 : 16;
+    const labelY = plot.top + plot.size / 2;
+    text(scatter, labelX, labelY, angular ? "最大余弦 maxcos" : "後項の係数 n", "axis-label", { "text-anchor": "middle", transform: `rotate(-90 ${labelX} ${labelY})` });
+    if (!words.some(visible)) {
+      const centerX = plot.left + plot.size / 2;
+      const centerY = plot.top + plot.size / 2;
+      text(scatter, centerX, centerY - 8, "該当する点がありません", "chart-empty", { "text-anchor": "middle" });
+      text(scatter, centerX, centerY + 16, "範囲を広げてください", "chart-empty", { "text-anchor": "middle" });
+    }
+    drawSelectedLabels();
+  }
+
+  function drawSelectedLabels() {
+    const boxes = [];
+    for (const id of selectedIds) {
+      const word = byId.get(id);
+      if (!visible(word)) continue;
+      const position = coordinates(word);
+      const width = wordForm(word.compound).length * 12 + 14;
+      const height = 24;
+      const choices = [[12, -31], [12, 10], [-width - 12, -31], [-width - 12, 10], [12, -61], [12, 40]];
+      let box;
+      for (const [dx, dy] of choices) {
+        box = {
+          x: Math.max(plot.left + 2, Math.min(plot.left + plot.size - width - 2, position.x + dx)),
+          y: Math.max(plot.top + 2, Math.min(plot.top + plot.size - height - 2, position.y + dy)),
+          width, height
+        };
+        if (!boxes.some(other => box.x < other.x + other.width + 3 && box.x + width + 3 > other.x && box.y < other.y + other.height + 3 && box.y + height + 3 > other.y)) break;
+      }
+      boxes.push(box);
+      const group = element("g", { "pointer-events": "none", "data-word-label": id });
+      line(group, position.x, position.y, box.x + width / 2, box.y + height / 2, "axis-line");
+      group.append(element("rect", { x: box.x, y: box.y, width, height, rx: 4, fill: "#fff", "fill-opacity": .95 }));
+      text(group, box.x + 7, box.y + 17, wordForm(word.compound), "point-label");
+      scatter.append(group);
+    }
+  }
+
+  function drawBars() {
+    const width = Math.max(240, bars.getBoundingClientRect().width);
+    const selected = selectedIds.map(id => byId.get(id));
+    const groupSpace = (width - 69) / Math.max(1, selected.length);
+    const stacked = selected.length > 1 && (width < 420 || selected.some(word =>
+      (word.pre.length + word.post.length + 5) * 11 + 8 > groupSpace ||
+      (word.compound.length + 2) * 13 + 8 > groupSpace));
+    const height = stacked ? selected.length * 254 : app.getBoundingClientRect().width > 764 ? Math.max(320, Number(scatter.getAttribute("height")) - 124) : Math.max(320, Math.min(420, width));
+    bars.setAttribute("viewBox", `0 0 ${width} ${height}`);
+    bars.setAttribute("height", height);
+    bars.style.height = `${height}px`;
+    bars.replaceChildren();
+    const descriptions = selected.map(word => `${wordForm(word.compound)}、係数 m ${numberLabel(word.m, 6)}、係数 n ${numberLabel(word.n, 6)}、最大余弦 ${word.maxcos.toFixed(6)}`);
+    bars.setAttribute("aria-label", descriptions.length ? descriptions.join("。") : "左側の点を選択すると、最大三語の比較を表示します。");
+    const weights = selected.flatMap(word => [word.m, word.n]);
+    const low = weights.length ? Math.min(0, ...weights) : -1;
+    const high = weights.length ? Math.max(0, ...weights) : 1;
+    const margin = Math.max(.06, (high - low) * .14);
+    const bounds = { min: low < 0 ? low - margin : 0, max: high > 0 ? high + margin : 0 };
+    if (bounds.min === bounds.max) bounds.max = 1;
+    if (stacked) {
+      selected.forEach((word, index) => drawBarPanel([word], width, 254, index * 254, bounds));
+    } else {
+      drawBarPanel(selected, width, height, 0, bounds);
+    }
+    if (!selected.length) {
+      text(bars, width / 2 + 15, height / 2 - 12, "左の点から比較する語を選択", "chart-empty", { "text-anchor": "middle" });
+      text(bars, width / 2 + 15, height / 2 + 14, "最大 3 語まで同時に表示", "chart-empty", { "text-anchor": "middle" });
+    }
+  }
+
+  function drawBarPanel(selected, width, height, topOffset, bounds) {
+    const left = width < 390 ? 49 : 59;
+    const right = width - 10;
+    const top = topOffset + 21;
+    const bottom = topOffset + height - 66;
+    const plotHeight = bottom - top;
+    const min = bounds.min;
+    const max = bounds.max;
+    const scaleY = value => top + (max - value) / (max - min) * plotHeight;
+    for (const value of ticks(min, max, height < 300 ? 4 : 6)) {
+      const y = scaleY(value);
+      line(bars, left, y, right, y, value === 0 ? "axis-line" : "grid-line");
+      text(bars, left - 9, y + 4, tickLabel(value, max - min), "tick-label", { "text-anchor": "end" });
+    }
+    line(bars, left, top, left, bottom, "axis-line");
+    bars.dataset.yMin = String(min);
+    bars.dataset.yMax = String(max);
+    const groupWidth = (right - left) / Math.max(1, selected.length);
+    selected.forEach((word, index) => {
+      const center = left + (index + .5) * groupWidth;
+      const clusterWidth = Math.min(130, groupWidth * .82);
+      const gap = 5;
+      const barWidth = (clusterWidth - (series.length - 1) * gap) / series.length;
+      for (let j = 0; j < series.length; j += 1) {
+        const metric = series[j];
+        const value = word[metric.key];
+        const x = center - clusterWidth / 2 + j * (barWidth + gap);
+        const endpoint = scaleY(value);
+        const baseline = scaleY(0);
+        const rectangle = element("rect", {
+          x, y: Math.min(endpoint, baseline), width: barWidth, height: Math.max(.7, Math.abs(endpoint - baseline)),
+          fill: colors[metric.key], "data-word": word.compound, "data-series": metric.key, "data-value": value
+        });
+        rectangle.append(element("title", {}, `${wordForm(word.compound)} · ${metric.label} · ${value.toFixed(6)}`));
+        bars.append(rectangle);
+        text(bars, x + barWidth / 2, value >= 0 ? endpoint - 9 : endpoint + 17, numberLabel(value), "bar-value", { "text-anchor": "middle" });
+      }
+      text(bars, center, bottom + 29, wordForm(word.compound), "word-label", { "text-anchor": "middle" });
+      text(bars, center, bottom + 47, `${wordForm(word.pre)}＋${wordForm(word.post)}`, "tick-label", { "text-anchor": "middle" });
+    });
+    if (height >= 300) {
+      const x = width < 390 ? 12 : 15;
+      const y = top + plotHeight / 2;
+      text(bars, x, y, "最適係数  m・n", "axis-label", { "text-anchor": "middle", transform: `rotate(-90 ${x} ${y})` });
+    }
+  }
+
+  function ratioLabel(m, n) {
+    // 表示のために両係数を同じ正数で割り、係数の符号を保つ。
+    if (n === 0) return `${Math.sign(m)}∶0`;
+    const relative = m / Math.abs(n);
+    const first = relative !== 0 && Math.abs(relative) < .001
+      ? relative.toExponential(2) : numberLabel(relative, 3);
+    return `${first}∶${Math.sign(n)}`;
+  }
+
+  function drawParameterTable() {
+    const details = document.getElementById("parameterDetails");
+    const rows = document.getElementById("parameterRows");
+    rows.replaceChildren();
+    details.hidden = selectedIds.length === 0;
+    for (const id of selectedIds) {
+      const word = byId.get(id);
+      const row = document.createElement("tr");
+      row.dataset.compound = word.compound;
+      const label = document.createElement("th");
+      label.scope = "row";
+      label.textContent = wordForm(word.compound);
+      row.append(label);
+      const fields = { m: word.m, n: word.n, ratio: word.n === 0 ? null : word.m / word.n,
+        theta: word.theta, maxcos: word.maxcos };
+      for (const [key, value] of Object.entries(fields)) {
+        const cell = document.createElement("td");
+        cell.dataset.field = key;
+        cell.dataset.value = value === null ? "" : String(value);
+        cell.textContent = key === "ratio" ? ratioLabel(word.m, word.n)
+          : key === "theta" ? value.toFixed(2) + "°" : numberLabel(value, 6);
+        row.append(cell);
+      }
+      rows.append(row);
+    }
+  }
+
+  function renderSelection(message = "") {
+    chips.replaceChildren();
+    document.getElementById("selectionCount").textContent = `${selectedIds.length} / 3 語`;
+    if (!selectedIds.length) {
+      const hint = document.createElement("span");
+      hint.className = "hint";
+      hint.textContent = "選択した点の語を表示。もう一度クリックすると解除。";
+      chips.append(hint);
+    }
+    for (const id of selectedIds) {
+      const word = byId.get(id);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "selection-chip";
+      button.setAttribute("aria-label", `${wordForm(word.compound)} の選択を解除`);
+      const label = document.createElement("span");
+      label.textContent = wordForm(word.compound);
+      const close = document.createElement("span");
+      close.className = "remove";
+      close.setAttribute("aria-hidden", "true");
+      close.textContent = "×";
+      button.append(label, close);
+      button.addEventListener("click", () => toggleWord(id));
+      chips.append(button);
+    }
+    announcement.textContent = message;
+    drawScatter();
+    drawBars();
+    drawParameterTable();
+  }
+
+  function toggleWord(id) {
+    const current = selectedIds.indexOf(id);
+    let message;
+    if (current >= 0) {
+      selectedIds.splice(current, 1);
+      message = `${wordForm(byId.get(id).compound)} の選択を解除しました。`;
+    } else {
+      const replaced = selectedIds.length === 3 ? selectedIds.shift() : null;
+      selectedIds.push(id);
+      message = `${wordForm(byId.get(id).compound)} を選択しました。${replaced ? `${wordForm(byId.get(replaced).compound)} と入れ替えました。` : ""}`;
+    }
+    overlapOptions.hidden = true;
+    renderSelection(message);
+  }
+
+  function updateSimilarityFilter(changed) {
+    if (changed === "minimum") {
+      similarityMin = Math.min(similarityMinInput.valueAsNumber, similarityMax);
+    } else if (changed === "maximum") {
+      similarityMax = Math.max(similarityMaxInput.valueAsNumber, similarityMin);
+    } else if (changed === "reset") {
+      similarityMin = similarityDomainMin;
+      similarityMax = similarityDomainMax;
+    }
+    similarityMinInput.value = similarityMin;
+    similarityMaxInput.value = similarityMax;
+    similarityMinInput.setAttribute("aria-valuetext", similarityMin.toFixed(2));
+    similarityMaxInput.setAttribute("aria-valuetext", similarityMax.toFixed(2));
+    document.getElementById("similarityMinValue").textContent = similarityMin.toFixed(2);
+    document.getElementById("similarityMaxValue").textContent = similarityMax.toFixed(2);
+    const domainSize = similarityDomainMax - similarityDomainMin;
+    document.getElementById("rangeMaskStart").style.width = `${(similarityMin - similarityDomainMin) / domainSize * 100}%`;
+    document.getElementById("rangeMaskEnd").style.width = `${(similarityDomainMax - similarityMax) / domainSize * 100}%`;
+    const matching = words.filter(matchesSimilarity).length;
+    document.getElementById("wordCount").textContent = `${matching} / ${words.length} 語`;
+    document.getElementById("similarityFilterCount").textContent = `該当 ${matching} / ${words.length} 語`;
+    resetSimilarity.disabled = similarityMin === similarityDomainMin && similarityMax === similarityDomainMax;
+    for (let i = selectedIds.length - 1; i >= 0; i -= 1) {
+      if (!matchesSimilarity(byId.get(selectedIds[i]))) selectedIds.splice(i, 1);
+    }
+    overlapOptions.hidden = true;
+    renderSelection();
+  }
+
+  function announceSimilarityFilter() {
+    announcement.textContent = `余弦類似度 ${similarityMin.toFixed(2)} から ${similarityMax.toFixed(2)}。${document.getElementById("similarityFilterCount").textContent}。`;
+  }
+
+  for (const [input, changed] of [[similarityMinInput, "minimum"], [similarityMaxInput, "maximum"]]) {
+    input.min = similarityDomainMin;
+    input.max = similarityDomainMax;
+    input.addEventListener("input", () => updateSimilarityFilter(changed));
+    input.addEventListener("change", announceSimilarityFilter);
+    const raiseThumb = () => {
+      similarityMinInput.style.zIndex = input === similarityMinInput ? "2" : "1";
+      similarityMaxInput.style.zIndex = input === similarityMaxInput ? "2" : "1";
+    };
+    input.addEventListener("focus", raiseThumb);
+    input.addEventListener("pointerdown", raiseThumb);
+  }
+
+  function moveFilterHandle(event, changed) {
+    const bounds = similaritySlider.getBoundingClientRect();
+    const thumb = Number.parseFloat(getComputedStyle(similaritySlider).getPropertyValue("--range-thumb"));
+    const fraction = Math.max(0, Math.min(1, (event.clientX - bounds.left - thumb / 2) / (bounds.width - thumb)));
+    const value = Math.round((similarityDomainMin + fraction * (similarityDomainMax - similarityDomainMin)) * 100) / 100;
+    const input = changed === "minimum" ? similarityMinInput : similarityMaxInput;
+    input.value = value;
+    updateSimilarityFilter(changed);
+  }
+
+  similaritySlider.addEventListener("pointerdown", event => {
+    if (event.target.tagName === "INPUT" || event.button !== 0 && event.pointerType !== "touch") return;
+    event.preventDefault();
+    const bounds = similaritySlider.getBoundingClientRect();
+    const value = similarityDomainMin + (event.clientX - bounds.left) / bounds.width * (similarityDomainMax - similarityDomainMin);
+    const changed = Math.abs(value - similarityMin) <= Math.abs(value - similarityMax) ? "minimum" : "maximum";
+    filterDrag = { pointerId: event.pointerId, changed };
+    (changed === "minimum" ? similarityMinInput : similarityMaxInput).focus();
+    similaritySlider.setPointerCapture(event.pointerId);
+    moveFilterHandle(event, changed);
+  });
+  similaritySlider.addEventListener("pointermove", event => {
+    if (filterDrag && filterDrag.pointerId === event.pointerId) moveFilterHandle(event, filterDrag.changed);
+  });
+  function endFilterDrag(event) {
+    if (!filterDrag || filterDrag.pointerId !== event.pointerId) return;
+    filterDrag = null;
+    if (similaritySlider.hasPointerCapture(event.pointerId)) similaritySlider.releasePointerCapture(event.pointerId);
+    announceSimilarityFilter();
+  }
+  similaritySlider.addEventListener("pointerup", endFilterDrag);
+  similaritySlider.addEventListener("pointercancel", endFilterDrag);
+  categoryInput.addEventListener("change", () => {
+    selectedCategory = categoryInput.value;
+    updateSimilarityFilter("category");
+    announcement.textContent = `語構造 ${selectedCategory || "全類型"}。${document.getElementById("similarityFilterCount").textContent}。`;
+  });
+  coverageInput.addEventListener("change", () => {
+    selectedCoverage = coverageInput.value;
+    view = centralViewForCoverage(selectedCoverage);
+    updateSimilarityFilter("coverage");
+    announcement.textContent = `語彙表収録 ${coverageInput.selectedOptions[0].textContent}。${document.getElementById("similarityFilterCount").textContent}。`;
+  });
+  axisMode.addEventListener("change", () => {
+    view = centralViewForCoverage(selectedCoverage);
+    overlapOptions.hidden = true;
+    renderSelection();
+  });
+  resetSimilarity.addEventListener("click", () => { updateSimilarityFilter("reset"); announceSimilarityFilter(); });
+  if (similarityDomainMin < 0) {
+    document.getElementById("similarityTrack").style.background = "linear-gradient(90deg, #440154 0%, #440154 50%, #3b528b 62.5%, #21918c 75%, #5ec962 87.5%, #fde725 100%)";
+  }
+
+  function localPosition(event) {
+    const bounds = scatter.getBoundingClientRect();
+    return { x: (event.clientX - bounds.left) * plot.width / bounds.width, y: (event.clientY - bounds.top) * Number(scatter.getAttribute("height")) / bounds.height };
+  }
+
+  function insidePlot(position) {
+    return position.x >= plot.left && position.x <= plot.left + plot.size && position.y >= plot.top && position.y <= plot.top + plot.size;
+  }
+
+  function pickPoint(position, pointerType) {
+    const radius = pointerType === "touch" ? 22 : 11;
+    const candidates = words.filter(visible).map(word => ({ word, position: coordinates(word) }));
+    candidates.forEach(candidate => candidate.distance = Math.hypot(candidate.position.x - position.x, candidate.position.y - position.y));
+    candidates.sort((a, b) => a.distance - b.distance);
+    if (!candidates.length || candidates[0].distance > radius) return;
+    const nearest = candidates[0];
+    const overlapping = candidates.filter(candidate => Math.hypot(candidate.position.x - nearest.position.x, candidate.position.y - nearest.position.y) <= 1.5);
+    if (overlapping.length === 1) {
+      toggleWord(nearest.word.id);
+      return;
+    }
+    overlapOptions.replaceChildren();
+    const label = document.createElement("span");
+    label.className = "hint";
+    label.textContent = `重なる点 ${overlapping.length} 語`;
+    overlapOptions.append(label);
+    for (const { word } of overlapping) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = `${wordForm(word.compound)} · m ${numberLabel(word.m)} / n ${numberLabel(word.n)}`;
+      button.setAttribute("aria-pressed", String(selectedIds.includes(word.id)));
+      button.addEventListener("click", () => toggleWord(word.id));
+      overlapOptions.append(button);
+    }
+    const close = document.createElement("button");
+    close.type = "button";
+    close.className = "close-overlap";
+    close.textContent = "閉じる";
+    close.addEventListener("click", () => overlapOptions.hidden = true);
+    overlapOptions.append(close);
+    overlapOptions.hidden = false;
+  }
+
+  function clampView(candidate) {
+    const limits = fullView();
+    function clampAxis(min, max, low, high) {
+      const size = Math.max((high - low) * .0001, Math.min(high - low, max - min));
+      const start = Math.max(low, Math.min(high - size, (max + min - size) / 2));
+      return [start, start + size];
+    }
+    const [xMin, xMax] = clampAxis(candidate.xMin, candidate.xMax, limits.xMin, limits.xMax);
+    const [yMin, yMax] = clampAxis(candidate.yMin, candidate.yMax, limits.yMin, limits.yMax);
+    return { xMin, xMax, yMin, yMax };
+  }
+
+  function scheduleScatter() {
+    if (renderPending) return;
+    renderPending = true;
+    requestAnimationFrame(() => { renderPending = false; drawScatter(); });
+  }
+
+  function zoomedView(startView, factor, anchor, destination = anchor) {
+    const width = startView.xMax - startView.xMin;
+    const height = startView.yMax - startView.yMin;
+    const x = startView.xMin + (anchor.x - plot.left) / plot.size * width;
+    const y = startView.yMax - (anchor.y - plot.top) / plot.size * height;
+    const xMin = x - (destination.x - plot.left) / plot.size * width * factor;
+    const yMax = y + (destination.y - plot.top) / plot.size * height * factor;
+    return clampView({ xMin, xMax: xMin + width * factor, yMin: yMax - height * factor, yMax });
+  }
+
+  function zoomAt(factor, position) {
+    view = zoomedView(view, factor, position);
+    overlapOptions.hidden = true;
+    scheduleScatter();
+  }
+
+  scatter.addEventListener("wheel", event => {
+    const position = localPosition(event);
+    if (!insidePlot(position)) return;
+    event.preventDefault();
+    const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? plot.size : 1);
+    zoomAt(Math.exp(Math.max(-1, Math.min(1, delta * .0015))), position);
+  }, { passive: false });
+
+  scatter.addEventListener("pointerdown", event => {
+    if (event.button !== 0 && event.pointerType !== "touch") return;
+    const position = localPosition(event);
+    if (!insidePlot(position)) return;
+    event.preventDefault();
+    pointers.set(event.pointerId, position);
+    scatter.setPointerCapture(event.pointerId);
+    if (pointers.size === 1) {
+      drag = { pointerId: event.pointerId, start: position, view: { ...view }, moved: false };
+    } else if (pointers.size === 2) {
+      const [first, second] = [...pointers.values()];
+      pinch = { distance: Math.max(1, Math.hypot(first.x - second.x, first.y - second.y)), center: { x: (first.x + second.x) / 2, y: (first.y + second.y) / 2 }, view: { ...view } };
+      if (drag) drag.moved = true;
+    }
+  });
+
+  scatter.addEventListener("pointermove", event => {
+    const position = localPosition(event);
+    if (!pointers.has(event.pointerId)) {
+      const close = insidePlot(position) && words.some(word => visible(word) && Math.hypot(coordinates(word).x - position.x, coordinates(word).y - position.y) < 10);
+      scatter.style.cursor = close ? "pointer" : "grab";
+      return;
+    }
+    pointers.set(event.pointerId, position);
+    if (pinch && pointers.size >= 2) {
+      const [first, second] = [...pointers.values()];
+      const distance = Math.max(1, Math.hypot(first.x - second.x, first.y - second.y));
+      const currentCenter = { x: (first.x + second.x) / 2, y: (first.y + second.y) / 2 };
+      view = zoomedView(pinch.view, pinch.distance / distance, pinch.center, currentCenter);
+      scheduleScatter();
+    } else if (drag && drag.pointerId === event.pointerId) {
+      const dx = position.x - drag.start.x;
+      const dy = position.y - drag.start.y;
+      if (Math.hypot(dx, dy) <= 4 && !drag.moved) return;
+      drag.moved = true;
+      scatter.classList.add("is-dragging");
+      view = zoomedView(drag.view, 1, drag.start, position);
+      overlapOptions.hidden = true;
+      scheduleScatter();
+    }
+  });
+
+  function endPointer(event) {
+    if (!pointers.has(event.pointerId)) return;
+    const position = localPosition(event);
+    const shouldPick = event.type === "pointerup" && pointers.size === 1 && drag && !drag.moved && !pinch;
+    pointers.delete(event.pointerId);
+    if (scatter.hasPointerCapture(event.pointerId)) scatter.releasePointerCapture(event.pointerId);
+    if (shouldPick) pickPoint(position, event.pointerType);
+    if (pointers.size === 1) {
+      const [pointerId, start] = [...pointers.entries()][0];
+      drag = { pointerId, start, view: { ...view }, moved: true };
+    } else if (!pointers.size) {
+      drag = null;
+    }
+    pinch = null;
+    scatter.classList.remove("is-dragging");
+  }
+
+  scatter.addEventListener("pointerup", endPointer);
+  scatter.addEventListener("pointercancel", endPointer);
+  document.getElementById("zoomIn").addEventListener("click", () => zoomAt(.7, { x: plot.left + plot.size / 2, y: plot.top + plot.size / 2 }));
+  document.getElementById("zoomOut").addEventListener("click", () => zoomAt(1 / .7, { x: plot.left + plot.size / 2, y: plot.top + plot.size / 2 }));
+  document.getElementById("focusCenter").addEventListener("click", () => {
+    view = centralViewForCoverage(selectedCoverage);
+    overlapOptions.hidden = true;
+    scheduleScatter();
+  });
+  document.getElementById("resetView").addEventListener("click", () => { view = fullView(); overlapOptions.hidden = true; scheduleScatter(); });
+
+  document.getElementById("wordCount").textContent = `${words.length} 語`;
+  document.getElementById("dataSource").textContent = `${payload.source} · fastText`;
+  document.getElementById("dataNote").textContent = `${payload.source} · ${payload.rowsRead} 語中、係数方向が定まる ${words.length} 語。m、n は元の単語ベクトルから求めた最小二乗解です。表の m∶n は両項の符号を保ち、n が 0 でないときは |n| を 1 として表示します。方向角は係数比と符号を、maxcos は全体ベクトルへの方向の近さを表します。`;
+  updateSimilarityFilter("reset");
+  new ResizeObserver(() => { drawScatter(); drawBars(); }).observe(app);
+})();
+</script>
+</body>
+</html>

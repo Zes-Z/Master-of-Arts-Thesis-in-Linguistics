@@ -1,0 +1,2030 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#">
+    <bib:Article rdf:about="https://cir.nii.ac.jp/crid/1390588512465492480">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>30</prism:volume><dc:title>国立国語研究所論集</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>国立国語研究所</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>丁若峰</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>複合動詞の非用:『多言語母語の日本語学習者横断コーパス』 に基づいて</dc:title>
+        <dc:date>2026</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1390588512465492480</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-29 02:40:57</dcterms:dateSubmitted>
+        <z:shortTitle>複合動詞の非用</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>1–21</bib:pages>
+    </bib:Article>
+    <bib:Article rdf:about="https://nagoya.repo.nii.ac.jp/record/2014243/files/humfnu_9_209.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>9</prism:volume><dc:title>名古屋大学人文学フォーラム</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>名古屋大学大学院人文学研究科</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>陳釗穎</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_367"/>
+        <dc:title>複合動詞 「引きあげる」 の意味分析</dc:title>
+        <dc:date>2026</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://nagoya.repo.nii.ac.jp/record/2014243/files/humfnu_9_209.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-28 10:24:12</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>209–223</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_367">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="陳釗穎 - 2026 - 複合動詞 「引きあげる」 の意味分析.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_32">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.11435/gengo1939.1998.114_37</dc:identifier>
+                <prism:volume>1998</prism:volume>
+                <dc:title>言語研究</dc:title>
+                <prism:number>114</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>松本曜</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_833"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>日本語の語彙的複合動詞における動詞の組み合わせ</dc:title>
+        <dcterms:abstract>ilit</dcterms:abstract>
+        <dc:date>1998</dc:date>
+        <z:libraryCatalog>J-Stage</z:libraryCatalog>
+        <bib:pages>37-83</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_833">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="松本曜 - 1998 - 日本語の語彙的複合動詞における動詞の組み合わせ.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstage.jst.go.jp/article/gengo1939/1998/114/1998_114_37/_pdf/-char/ja</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 07:32:05</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://repository.ninjal.ac.jp/record/777/files/review050108.pdf">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>ひつじ書房</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>影山太郎</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_666"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合動詞研究の最先端: 謎の解明に向けて</dc:title>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://repository.ninjal.ac.jp/record/777/files/review050108.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-18 03:10:19</dcterms:dateSubmitted>
+        <z:shortTitle>複合動詞研究の最先端</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>书评,非原文</dc:description>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_666">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="影山太郎 - 2013 - 複合動詞研究の最先端 謎の解明に向けて.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://repository.ninjal.ac.jp/record/777/files/review050108.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-18 03:10:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://cir.nii.ac.jp/crid/1971712334787915024/holdings">
+        <z:itemType>book</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Series><dc:title>ひつじ研究叢書</dc:title></bib:Series>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>ひつじ書房</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>陳奕廷</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>松本曜</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_401"/>
+        <dc:title>日本語語彙的複合動詞の意味と体系 : コンストラクション形態論とフレーム意味論</dc:title>
+        <dc:date>2018</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1971712334787915024/holdings</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 11:19:27</dcterms:dateSubmitted>
+        <z:shortTitle>日本語語彙的複合動詞の意味と体系</z:shortTitle>
+        <z:libraryCatalog>CiNii Research</z:libraryCatalog>
+        <dc:description>无原文</dc:description>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_401">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="holdings.html"/>
+        <dc:title>日本語語彙的複合動詞の意味と体系 : コンストラクション形態論とフレーム意味論 Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1971712334787915024/holdings</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 11:19:32</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://hdl.handle.net/20.500.14094/0100499718">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.24546/0100499718</dc:identifier>
+                <dc:title>Proceedings of the 18th International Conference on Role and Reference Grammar (RRG2025)</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Department of Linguistics, Graduate School of Humanities, Kobe University</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>岸本秀樹</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_643"/>
+        <dc:title>On resultative V-V compounds in Japanese</dc:title>
+        <dc:date>2026-01-15</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://hdl.handle.net/20.500.14094/0100499718</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 08:23:03</dcterms:dateSubmitted>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>da.lib.kobe-u.ac.jp</z:libraryCatalog>
+        <bib:pages>45-57</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_643">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="岸本秀樹 - 2026 - On resultative V-V compounds in Japanese.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://da.lib.kobe-u.ac.jp/da/kernel/0100499718/RRG-5.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 08:23:07</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.hanspub.org/journal/paperinformation?paperid=87661#abstract">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.12677/ml.2024.125363</dc:identifier>
+                <prism:volume>12</prism:volume>
+                <dc:title>Modern Linguistics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>中文学术期刊,汉斯出版社,Hans Publishers</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>高晗瑜</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>常云翼</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_695"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:subject>Done</dc:subject>
+        <dc:title>自然语言处理视角下日语复合动词的语义计量方法探索——以“V1-あげる”和“V1-あがる”为例</dc:title>
+        <dcterms:abstract>本文在自然语言处理视角下，利用Doc2vec句向量工具，以“V1-あげる”、“V1-あがる”为例，就日语复合动词的语义计量方法进行了探索。结果表明，语义分类的平均正确率达90%，利用句向量技术对日语复合动词的语义计量研究具有可行性。同时，对于同一复合动词的多个语义，该工具可为大规模自动判断实际语境中的具体语义提供可靠手段。 From the perspective of natural language processing, this paper uses Doc2vec sentence vector tool and takes “V1-あげる” and “V1-あがる” as examples to explore the semantic measurement of Japanese compound verbs. The results show that the average accuracy of semantic classification is 90%, and it is feasible to use sentence vector technology to study the semantic measurement of Japanese compound verbs. At the same time, for multiple meanings of the same compound verb, the tool can provide a reliable means for large-scale automatic judgment of specific meaning in the actual context.</dcterms:abstract>
+        <dc:date>2024/05/29</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.hanspub.org/journal/paperinformation?paperid=87661#abstract</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:28:49</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.hanspub.org</z:libraryCatalog>
+        <bib:pages>310</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_695">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="高 - 2024 - Study on Semantic Measurement of Japanese Compound Verbs from the Perspective of Natural Language Pr.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://doi.org/10.15084/00000762">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>国立国語研究所</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>影山太郎</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_797"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:subject>Done</dc:subject>
+        <dc:title>日本語レキシコンの文法的・意味的・形態的特性 日本語複合動詞の言語類型論的意義</dc:title>
+        <dc:date>六月 2014</dc:date>
+        <dc:identifier>DOI 10.15084/00000762</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.15084/00000762</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-04 02:49:42</dcterms:dateSubmitted>
+        <z:shortTitle>〈共同研究プロジェクト紹介〉基幹型</z:shortTitle>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>DOI.org (CSL JSON)</z:libraryCatalog>
+        <prism:number>1</prism:number>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_797">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="影山和Taro - 2014 - 日本語レキシコンの文法的・意味的・形態的特性 日本語複合動詞の言語類型論的意義.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://ir.library.osaka-u.ac.jp/repo/ouka/all/44687/18290_Abstract.pdf">
+        <z:itemType>thesis</z:itemType>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>由本陽子</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_826"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合動詞・派生動詞の意味と統語: モジュール形態論から見た日英語の動詞形成</dc:title>
+        <dc:date>2004</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ir.library.osaka-u.ac.jp/repo/ouka/all/44687/18290_Abstract.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 10:32:57</dcterms:dateSubmitted>
+        <z:shortTitle>複合動詞・派生動詞の意味と統語</z:shortTitle>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>审查,无原文</dc:description>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_826">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="由本陽子 - 2004 - 複合動詞・派生動詞の意味と統語 モジュール形態論から見た日英語の動詞形成.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ir.library.osaka-u.ac.jp/repo/ouka/all/44687/18290_Abstract.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 10:33:01</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://tohoku.repo.nii.ac.jp/record/76090/files/L2H19240.pdf">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Tohoku University</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>石井正彦</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_832"/>
+        <dc:title>現代日本語の複合語形成論</dc:title>
+        <dc:date>2007</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://tohoku.repo.nii.ac.jp/record/76090/files/L2H19240.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 07:58:07</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <dc:description>审查,无原文</dc:description>
+        <z:type>PhD Thesis</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_832">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="石井正彦 - 2007 - 現代日本語の複合語形成論.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://tohoku.repo.nii.ac.jp/record/76090/files/L2H19240.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 07:58:45</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://ir.library.osaka-u.ac.jp/repo/ouka/all/69882/gbkp_2017_s_099.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>2017</prism:volume>
+                <dc:title>言語文化共同研究プロジェクト</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>大阪大学大学院言語文化研究科</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>由本陽子</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_418"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>日本語の複合動詞研究の回顧と再考</dc:title>
+        <dc:date>2018</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ir.library.osaka-u.ac.jp/repo/ouka/all/69882/gbkp_2017_s_099.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:56:07</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>99–108</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_418">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="由本陽子 - 2018 - 日本語の複合動詞研究の回顧と再考.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ir.library.osaka-u.ac.jp/repo/ouka/all/69882/gbkp_2017_s_099.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:56:14</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://asaokitan.net/papers/Asao07_KULR26_imi_no_kasaneawase.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>26</prism:volume><dc:title>京都大学言語学研究</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>淺尾仁彦</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_412"/>
+        <dc:title>意味の重ね合わせとしての日本語複合動詞</dc:title>
+        <dc:date>2007</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://asaokitan.net/papers/Asao07_KULR26_imi_no_kasaneawase.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:50:48</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>59–75</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_412">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="淺尾仁彦 - 2007 - 意味の重ね合わせとしての日本語複合動詞.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://asaokitan.net/papers/Asao07_KULR26_imi_no_kasaneawase.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:50:49</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://doi.org/10.15084/00002222">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>国立国語研究所</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>山口昌也</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_781"/>
+        <dc:title>『Webデータに基づく複合動詞用例データベース』の構築と評価</dc:title>
+        <dc:date>七月 2019</dc:date>
+        <dc:identifier>DOI 10.15084/00002222</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.15084/00002222</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-11 11:34:34</dcterms:dateSubmitted>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>DOI.org (CSL JSON)</z:libraryCatalog>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_781">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="山口和Masaya - 2019 - 『Webデータに基づく複合動詞用例データベース』の構築と評価.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://irdb.nii.ac.jp/01056/0007449580">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>張栩</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_421"/>
+        <dc:title>「VP＋きる」の意味と語形成 : 「VP＋補助動詞」型複合動詞の分析に向けて</dc:title>
+        <dc:date>2026</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://irdb.nii.ac.jp/01056/0007449580</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:48:09</dcterms:dateSubmitted>
+        <z:shortTitle>「VP＋きる」の意味と語形成</z:shortTitle>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>irdb.nii.ac.jp</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_421">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="張栩 - 2026 - 「VP＋きる」の意味と語形成  「VP＋補助動詞」型複合動詞の分析に向けて.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://link.cnki.net/doi/10.16263/j.cnki.23-1071/h.2002.04.019">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.16263/j.cnki.23-1071/h.2002.04.019</dc:identifier>
+                <dc:title>外语学刊</dc:title>
+                <prism:number>4</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>于桂玲</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>方懋</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_413"/>
+        <dc:title>从句法角度看日语“V+V”型复合动词的意义结构模式附视频</dc:title>
+        <dcterms:abstract>日语的“V +V”型复合动词均由动词与动词复合而成 ,其构成要素之间呈现了复杂多变的意义关系和结构模式。本文认为 ,构词法与句法之间存在着一脉相承、相互印证的内在联系 ,构词法是句法的构成基础。因此从相对动态的句法角度去分析相对静态的构词法 ,将会收到简单易行、事半功倍的效果。根据这一观点 ,本文从句法的角度对日语“V +V”型复合动词的意义关系及结构模式进行了较深入的分析和探讨</dcterms:abstract>
+        <dc:date>2002</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.cnki.net/doi/10.16263/j.cnki.23-1071/h.2002.04.019</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:14:11</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>92-95</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_413">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="于桂玲 and 方懋 - 2002 - 从句法角度看日语“V+V”型复合动词的意义结构模式附视频.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvoWAQ%2BBQJjD3ZuGed97ZmKfXcAnP8r1CXQr3sOk9lHqSh%2BJY8qx%2BC0hyxsgjQzXIR5zcDXIpGCe0JxGAAN9J3P8Yz7hIz%2Bm4gioz%2Fd0uFLWAKNpqZ87Xp6tkLK6WMt2WIyBnBa%2BGi6z13JPvtSv3a9ygQ3rcCWK8v00%2FaZoGrk3nbeXEth0mGCD%2FH9KcCz9I1K5orZY8aVl94nedIZt%2FS8QwfYdxjGOeoWVZl7YToWNbdygFAZVSLIHG9BPLv2JAig%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:14:14</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=&amp;filename=">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:title>解放军外国语学院学报</dc:title><prism:number>3</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>刘艳萍</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_414"/>
+        <dc:title>再论日语复合动词的形成附视频</dc:title>
+        <dcterms:abstract>日语中构成复合动词的前、后项动词是按照一定的语法规则和语义关系复合在一起的,使用时违反构词规则难免出现错误。掌握好日语复合动词的内部关系及构成条件等规律,在学习过程中会起到事倍功半的作用。此外,母语的习惯往往会影响外语学习,避免母语干扰也是至关重要的。</dcterms:abstract>
+        <dc:date>2003</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&amp;dbname=&amp;filename=</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:14:11</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>25-28</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_414">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="刘艳萍 - 2003 - 再论日语复合动词的形成附视频.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvj2x3jtq9Hd9wA4qe7iG%2BInXcAnP8r1CXQr3sOk9lHqSG0FmVCaW2bnlE31nR31KMkzDNVPVjsud6rmLrTRk%2B5kYz7hIz%2Bm4gioz%2Fd0uFLWAKNpqZ87Xp6tkLK6WMt2WIyBnBa%2BGi6z13JPvtSv3a9ygQ3rcCWK8v00%2FaZoGrk3nbeXEth0mGCD%2FH9KcCz9I1DcRBXYxk8gf4VkBqRgGqpUwfYdxjGOeoWVZl7YToWNbdygFAZVSLIHG9BPLv2JAig%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:14:13</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://dspace.jaist.ac.jp/dspace/bitstream/10119/10491/5/paper.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>張帆</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_415"/>
+        <dc:title>日本語複合動詞の語形成における 「意味づけ」 プロセス に関する研究</dc:title>
+        <dc:date>2012</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://dspace.jaist.ac.jp/dspace/bitstream/10119/10491/5/paper.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:06:52</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_415">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="張帆 - 2012 - 日本語複合動詞の語形成における 「意味づけ」 プロセス に関する研究.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://dspace.jaist.ac.jp/dspace/bitstream/10119/10491/5/paper.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:06:55</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://repository.ninjal.ac.jp/record/496/files/papers0301.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>3</prism:volume><dc:title>国立国語研究所論集</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>神崎享子</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_416"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合動詞データベース構築のための付与情報</dc:title>
+        <dc:date>2012</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://repository.ninjal.ac.jp/record/496/files/papers0301.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:04:22</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>1–18</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_416">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="神崎享子 - 2012 - 複合動詞データベース構築のための付与情報.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://repository.ninjal.ac.jp/record/496/files/papers0301.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 13:04:24</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://cir.nii.ac.jp/crid/1970586434791479595">
+        <z:itemType>book</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Series><dc:title>ひつじ研究叢書</dc:title></bib:Series>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>ひつじ書房</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>姫野昌子</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合動詞の構造と意味用法</dc:title>
+        <dc:date>1999/2018</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1970586434791479595</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 07:38:13</dcterms:dateSubmitted>
+        <z:libraryCatalog>CiNii Research</z:libraryCatalog>
+        <dc:description>无原文</dc:description>
+    </bib:Book>
+    <rdf:Description rdf:about="https://researchmap.jp/chenyiting/published_papers/14692318/attachment_file.pdf">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>34</prism:volume>
+                <dc:title>KLS 34: Proceedings of the 38th Annual Meeting of Kansai Linguistic Society</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>陳奕廷</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_419"/>
+        <dc:title>意味フレームに基づく日本語の語彙的複合動詞の項形成</dc:title>
+        <dc:date>2014</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://researchmap.jp/chenyiting/published_papers/14692318/attachment_file.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:56:07</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>181–192</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_419">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="陳奕廷 - 2014 - 意味フレームに基づく日本語の語彙的複合動詞の項形成.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://researchmap.jp/chenyiting/published_papers/14692318/attachment_file.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:56:10</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://irdb.nii.ac.jp/01215/0002551549">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>日高俊夫</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_420"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合動詞「Ｖ-切る」における意味合成</dc:title>
+        <dc:date>2016</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://irdb.nii.ac.jp/01215/0002551549</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-24 12:51:03</dcterms:dateSubmitted>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>irdb.nii.ac.jp</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_420">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="日高俊夫 - 2016 - 複合動詞「Ｖ-切る」における意味合成.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://cir.nii.ac.jp/crid/1010568455729307776">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>４号</prism:volume><dc:title>日語偏誤与日語教学研究</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>由本陽子</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>「動詞＋動詞」型複合語の意味合成メカニズム再考</dc:title>
+        <dc:date>2019</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1010568455729307776</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-06 07:04:59</dcterms:dateSubmitted>
+        <z:libraryCatalog>CiNii Research</z:libraryCatalog>
+        <dc:description>无原文</dc:description>
+        <bib:pages>59-78</bib:pages>
+    </bib:Article>
+    <rdf:Description rdf:about="https://doi.org/10.18999/stul.30.127">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>名古屋大学言語文化研究会</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>杉村泰</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_438"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合動詞の意味記述に関する一考察</dc:title>
+        <dc:date>2016</dc:date>
+        <dc:identifier>DOI 10.18999/stul.30.127</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.18999/stul.30.127</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-12 06:42:34</dcterms:dateSubmitted>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>DOI.org (CSL JSON)</z:libraryCatalog>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_438">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="杉村泰 - 2016 - 複合動詞の意味記述に関する一考察.pdf"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_97">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal><dc:title>第32回年次大会 発表論文集</dc:title></bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>言語処理学会</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>佐久間香那</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>富田朝</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>戸次大介</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_439"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>依存型意味論による日本語複合動詞の意味合成と推論</dc:title>
+        <dc:date>2026</dc:date>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_439">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="佐久間香那 et al. - 2026 - 依存型意味論による日本語複合動詞の意味合成と推論.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/Q6-14.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-19 02:41:11</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.hanspub.org/journal/paperinformation?paperid=88102#abstract">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.12677/ml.2024.125369</dc:identifier>
+                <prism:volume>12</prism:volume>
+                <dc:title>Modern Linguistics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>中文学术期刊,汉斯出版社,Hans Publishers</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>项阳沐</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>刘琛琛</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_692"/>
+        <dc:title>句法学视角下探究V-V型复合动词的非宾格性和非作格性</dc:title>
+        <dcterms:abstract>以往的日语词汇分类法多将动词分成自动词和他动词两类，而随着近年来作格系统的导入，日语动词中的自动词被再划分为表无意志性动作的非宾格自动词(非対格動詞)、表有意志性动作的非作格自动词(非能格動詞)。但纵观各类研究资料，可发现对于日语动词再分类以及其性质的研究，多以单个动词为中心展开。而关于复合动词的相关研究尚在少数。因此，本文以作格相关理论为基础，以V-V型复合动词为分析对象，首先阐述了复合动词以及非对格、非宾格的句法特点所在；其次从动词功能、主体指示物、格关系层面对复合动词的词性来源作出了推测及证明；最后在分析论证的基础上对复合动词进行了归纳分类。 In the past, Japanese vocabulary classification methods often divided verbs into two categories: automatic words and other verbs. However, with the introduction of the ergative system in recent years, automatic words in Japanese verbs have been further divided into non-accusative automatic words expressing non-volitional actions (non-accusative verbs) and non-ergative automatic words expressing volitional actions (non-ergative verbs). However, looking at various research materials, it can be found that research on the reclassification and properties of Japanese verbs mostly focuses on individual verbs. However, there are still a few studies on compound verbs. Therefore, based on the relevant theory of ergative, this article takes the V-V type compound verbs as the analysis object. Firstly, it elaborates on the syntactic characteristics of compound verbs and non-accusative and non-accusative cases; secondly, it infers and proves the part of speech origin of compound verbs from the perspectives of verb function, subject indicator, and case relationship; finally, based on the analysis and argumentation, compound verbs were classified and categorized.</dcterms:abstract>
+        <dc:date>2024/05/31</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.hanspub.org/journal/paperinformation?paperid=88102#abstract</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-12 06:21:49</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.hanspub.org</z:libraryCatalog>
+        <bib:pages>361</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_692">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="项阳沐和刘琛琛 - 2024 - 句法学视角下探究V-V型复合动词的非宾格性和非作格性.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://pdf.hanspub.org/ml2024125_502913221.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-12 06:21:50</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://ndlsearch.ndl.go.jp/books/R000000004-I032068122">
+        <z:itemType>magazineArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Periodical>
+               <dc:title>国立国会図書館サーチ（NDLサーチ）</dc:title>
+            </bib:Periodical>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>翟勇</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_691"/>
+        <dc:title>日本語と中国語のVV型複合動詞についての対照研究 | NDLサーチ | 国立国会図書館</dc:title>
+        <dc:date>2022</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ndlsearch.ndl.go.jp/books/R000000004-I032068122</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-12 06:26:56</dcterms:dateSubmitted>
+        <z:language>ja</z:language>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_691">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="翟勇 - 2022 - 日本語と中国語のVV型複合動詞についての対照研究  NDLサーチ  国立国会図書館.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://doi.org/10.15084/00003142">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>国立国語研究所</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>大志 近</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>一帆 神原</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Taishi</foaf:surname>
+                        <foaf:givenName>Chika</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kazuho</foaf:surname>
+                        <foaf:givenName>Kambara</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_796"/>
+        <dc:title>日本語複合名詞へのコーパス基盤アプローチ</dc:title>
+        <dc:date>2020</dc:date>
+        <dc:identifier>DOI 10.15084/00003142</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.15084/00003142</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-04 02:51:04</dcterms:dateSubmitted>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>DOI.org (CSL JSON)</z:libraryCatalog>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_796">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="近 等 - 2020 - 日本語複合名詞へのコーパス基盤アプローチ.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CCJD&amp;dbname=CCJDLAST2&amp;filename=WYUY201901006">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>6</prism:volume>
+                <dc:title>中国外语研究</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>修德健</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>徐洁</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_711"/>
+        <dc:title>日语V+V型复合名词サ变用法考察——以存在相应复合动词形式的词为对象附视频</dc:title>
+        <dcterms:abstract>本文就日语中一部分V+V型复合名词サ变用法与相应复合动词并存的现象,借助分类词汇表及语料库检索工具抽取对象词,考察这部分复合名词的语义分布,并对并存的两种形式从共时角度进行了考察。复合名词サ变用法从出现频次、语义范围、语体等方面均区别于相应复合动词,由此获得其存在价值;两者并存的现象也印证了词汇阻遏的部分阻遏性质,以及语言是动态的系统的认识。</dcterms:abstract>
+        <dc:date>2019</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CCJD&amp;dbname=CCJDLAST2&amp;filename=WYUY201901006</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-06 07:22:20</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>43-51</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_711">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="修德健和徐洁 - 2019 - 日语V+V型复合名词サ变用法考察——以存在相应复合动词形式的词为对象附视频.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsnRTWg93%2FbWFyyGfw%2Bu26s5cNG7GpZM9rcxUrJVFJDuzMTOYLDtvKP3VH6ttEY%2BjBJcO67ZJ%2BWcfrXb4wktrc6yDTjll3huHfQW%2FSufz6U4cgpsk8hfHw%2BjJP6l2WkazFw43y6%2BGOCV0kn%2FpJh5EM5zUVI8ryHL0%2F0vT2%2FjgIF3jA5aB8icuvaquzwHjzvLA1GckAMHqVkxVOZQ6H5lGcrzaeHgAoiGTZcnfKsq69cjHW0mmSr8kkUR5Q6g3dnHYw%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-06 07:22:23</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_105">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>由本陽子</foaf:surname>
+                        <foaf:givenName>大阪大学</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_842"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>複合語の形成メカニズムと意味解釈</dc:title>
+        <dc:date>2016</dc:date>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_842">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="由本陽子 - 2016 - 複合語の形成メカニズムと意味解釈.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://doi.org/10.18910/57354">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>大阪大学大学院言語文化研究科</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>由本陽子</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_811"/>
+        <dc:title>日本語複合名詞の意味解釈メカニズム</dc:title>
+        <dc:date>五月 31, 2016</dc:date>
+        <dc:identifier>DOI 10.18910/57354</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.18910/57354</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-04 02:31:12</dcterms:dateSubmitted>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>DOI.org (CSL JSON)</z:libraryCatalog>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_811">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="由本陽子 - 2016 - 日本語複合名詞の意味解釈メカニズム.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://hdl.handle.net/20.500.14094/D1006363">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>神戸大学</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>陳奕廷</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_446"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>日本語の語彙的複合動詞の形成メカニズム－中国語との比較対照と合わせて－</dc:title>
+        <dc:date>2015-03-25</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://hdl.handle.net/20.500.14094/D1006363</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-08-12 10:09:49</dcterms:dateSubmitted>
+        <z:language>jpn</z:language>
+        <z:libraryCatalog>da.lib.kobe-u.ac.jp</z:libraryCatalog>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_446">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="陳奕廷 - 2015 - 日本語の語彙的複合動詞の形成メカニズム－中国語との比較対照と合わせて－.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://doi.org/10.15084/00002283">
+        <z:itemType>preprint</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>大日本図書</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>国立国語研究所</foaf:surname>
+                        <foaf:givenName>The National Institute for Japanese Language</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_798"/>
+        <dc:title>分類語彙表 : 増補改訂版</dc:title>
+        <dc:date>一月 30, 2004</dc:date>
+        <dc:identifier>DOI 10.15084/00002283</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.15084/00002283</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-04 02:48:53</dcterms:dateSubmitted>
+        <z:shortTitle>分類語彙表</z:shortTitle>
+        <z:language>ja</z:language>
+        <z:libraryCatalog>DOI.org (CSL JSON)</z:libraryCatalog>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_798">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="和 - 2004 - 分類語彙表  増補改訂版.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://doshisha.repo.nii.ac.jp/record/12309/files/016000370006.pdf">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Doshisha University</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>林翠芳</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_830"/>
+        <dc:subject>In prog</dc:subject>
+        <dc:title>日本語複合動詞研究の現在</dc:title>
+        <dc:date>1993</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doshisha.repo.nii.ac.jp/record/12309/files/016000370006.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:03:44</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <z:type>PhD Thesis</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_830">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="林翠芳和リンスイホウ - 1993 - 日本語複合動詞研究の現在.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doshisha.repo.nii.ac.jp/record/12309/files/016000370006.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:03:45</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://hdl.handle.net/20.500.14094/0100502628">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.24546/0100502628</dc:identifier>
+                <prism:volume>15</prism:volume>
+                <dc:title>神戸言語学論叢</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>神戸大学人文学研究科言語学研究室</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kishimoto</foaf:surname>
+                        <foaf:givenName>Hideki</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_642"/>
+        <dc:title>Lexical Aspect, (Anti-)Maximalization, and V-V Compounds in Japanese</dc:title>
+        <dc:date>2026-03-28</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://hdl.handle.net/20.500.14094/0100502628</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 08:24:51</dcterms:dateSubmitted>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>da.lib.kobe-u.ac.jp</z:libraryCatalog>
+        <bib:pages>1-21</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_642">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Kishimoto - 2026 - Lexical Aspect, (Anti-)Maximalization, and V-V Compounds in Japanese.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://da.lib.kobe-u.ac.jp/da/kernel/0100502628/0100502628.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-22 08:24:55</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://repolab.lib.niigata-u.ac.jp/records/record-7321/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal><dc:title>AIが解説! 新潟大学の研究</dc:title></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>朱茜</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_690"/>
+        <dc:title>日中語の「動詞＋動詞」型複合動詞の対照研究 : 語彙的複合動詞と統語的複合動詞の違い</dc:title>
+        <dcterms:abstract>This paper examines verb-verb compounds in Ja...</dcterms:abstract>
+        <dc:date>2017</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://repolab.lib.niigata-u.ac.jp/records/record-7321/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-07-12 06:33:38</dcterms:dateSubmitted>
+        <z:shortTitle>日中語の「動詞＋動詞」型複合動詞の対照研究</z:shortTitle>
+        <z:language>ja</z:language>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_690">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="朱茜 - 2017 - 日中語の「動詞＋動詞」型複合動詞の対照研究  語彙的複合動詞と統語的複合動詞の違い.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://link.cnki.net/doi/10.26962/d.cnki.gbjwu.2021.000025">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>北京外国语大学</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>刘珊</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:contributors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>施建军</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:contributors>
+        <link:link rdf:resource="#item_772"/>
+        <dc:title>日语V+V型复合动词的定量研究</dc:title>
+        <dcterms:abstract>现代日语中存在很多像「押し開ける、思い込む、数え直す」这样的由两个动词结合而成的V+V型复合动词。本研究正是对现代日语中的此类V+V型复合动词进行了定量研究。以此类复合动词为对象的研究不在少数,但是这样的研究中确实存在如下一些问题。1.以往的V+V型复合动词研究并未过多涉及V+V型复合动词在动词中的定位问题,V+V型复合动词的种类与使用率问题,以及V+V型复合动词中的各类复合动词的种类与使用率等方面的问题。2.以往的针对V+V型复合动词的研究主要关注前后项动词之间的语义关系与语法关系,却很少专注V+V型复合动词在日语中的使用规则。3.针对V+V型复合动词的能产性的研究只有一些粗略的的定性描述。比如:词汇性复合动词的能产性较低,语法性复合动词的能产性较高。很少见到针对V+V型复合动词能产性的定量研究。本研究由6个章节组成,分别是:序章,文献综述,正文部分(第3章～第5章),结论。正文部分的主要内容如下所示。1.V+V型复合动词在动词中的定位与V+V型复合动词的外延(第3章)从词汇构成的角度,先定性后定量地考察V+V型复合动词在动词中的定位。再从词汇构成的角度,先定性后定量地考察V+V型复合...</dcterms:abstract>
+        <dc:date>2021-08-16</dc:date>
+        <dc:identifier>DOI 10.26962/d.cnki.gbjwu.2021.000025</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.cnki.net/doi/10.26962/d.cnki.gbjwu.2021.000025</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-24 13:27:35</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <dc:description>Major: 日语语言文学</dc:description>
+        <z:type>博士学位论文</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_772">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="刘珊 - 2021 - 日语V+V型复合动词的定量研究.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDhxX4g1l54SIOvNwzzBG%2FlIibsK9k%2Bx9MvpwCxDSKTo0h9%2F3QSIipCFMD5QN56ZcKwUd6NQWii4cNZ%2F%2Bi%2FzccRy0cFQSGzEa9F7E5Cof1zvmrGCFU%2FaSVtvunRXinwr%2BxsluG%2F%2Bfm8sD8gciM6IZM3R89PNh%2FcbmL9iJQkRoIuabjNOomgDGyNdXYJtnMBzKSbnzusz66aab3NywhAgQscMooLRZzEbT1odqFVe7i0wnqD3kv8IMQvx%2BTK46immOfw%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-24 13:27:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CDFD&amp;dbname=CDFD0911&amp;filename=2009184641.nh">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>上海外国语大学</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>杨晓敏</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:contributors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>沈宇澄</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:contributors>
+        <link:link rdf:resource="#item_785"/>
+        <dc:title>日语复合动词的多义性研究</dc:title>
+        <dcterms:abstract>日语中存在大量以“动词1+动词2”形态出现的复合动词,且复合动词通常具有多义性,成为日语学习和研究的难点之一。本论文的出发点和目的在于从形态、语义和功能等方面明确复合动词的整体特征,进而对复合动词前项及后项要素的多义性作深入考察,分析其语义扩展的规律。
+
+
+
+	本论文一共分为六章。
+
+
+
+	第一章(序章)主要介绍以往有关日语复合动词的先行研究,并指出先行研究留下的问题点,指出本论文的着眼点在于观察复合动词的前项、后项要素的各个语义用法如何得以实现及如何相互关联,本论文主要探讨日语复合动词构成要素的多义性。
+
+
+
+	第二章明确本论文所指“复合动词”的定义和范畴。以前项要素“打ち-”为例证明“语基”和“接辞”之间是连续的,在此基础上将本论文的研究对象限于“动词1的连用形+动词2”。笔者以《日中辞典》和《語彙分類表》为基础,对这一范畴的复合动词进行了收集,共得到2523个词,这2523个词则为本论文的主要研究对象。
+
+
+
+	第三章主要从统语论、语义论和语用论的角度明确复合动词前后项构成要素的基本特征。
+
+
+
+	首先,以收集到的2523个复合动词为考察对象,从格形式、动词的语义特征及动词的所属领...</dcterms:abstract>
+        <dc:date>2009</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CDFD&amp;dbname=CDFD0911&amp;filename=2009184641.nh</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-08 08:43:20</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <z:type>博士学位论文</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_785">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="杨晓敏 - 2009 - 日语复合动词的多义性研究.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDhxX4g1l54SIOvNwzzBG%2FlKumrFpi6BYGGRyGltJ1TT5hEgBz2UqJbSPjTAewG3n%2BrVq9Zv1CmcnP9lVk%2FuErYv108bZxJjxE8eLyrWccWztyHlCgvNdZ3R%2BoHOx0eGDd01GOtvuhabc8H%2BYsVzSAKEUoRZK8ajwE5MtpquVRMyBgcYKzdxdLJ8Zh%2FQa10Mge1nDgEHwbpu%2F%2B%2Bff657qghfxi4nQO1vmMETMpXamuCfhnyp7n7zJA9opys2Gfzns%2Bw%3D%3D</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-08 08:43:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/P5-5.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal><dc:title>言語処理学会第 19 回年次大会予稿集</dc:title></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>山口昌也</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_787"/>
+        <dc:title>複合動詞・構成動詞間の意味的な共通性を計る指標の評価</dc:title>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/P5-5.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 14:32:18</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>757–760</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_787">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="山口昌也 - 2013 - 複合動詞・構成動詞間の意味的な共通性を計る指標の評価.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.anlp.jp/proceedings/annual_meeting/2013/pdf_dir/P5-5.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-05-07 14:32:23</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://da.lib.kobe-u.ac.jp/da/kernel/D1006801/D1006801.pdf">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>神戸大学</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>木戸康人</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_827"/>
+        <dc:title>日本語複合動詞の獲得-CHILDES を使用した実証研究</dc:title>
+        <dc:date>2017</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://da.lib.kobe-u.ac.jp/da/kernel/D1006801/D1006801.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:09:33</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <z:type>PhD Thesis</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_827">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="木戸康人 - 2017 - 日本語複合動詞の獲得-CHILDES を使用した実証研究.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://da.lib.kobe-u.ac.jp/da/kernel/D1006801/D1006801.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:09:43</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www2.ninjal.ac.jp/past-projects/lexicon/%E9%9D%92%E6%9C%A8%E5%8D%9A%E5%8F%B2(2012-09-24).pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal><dc:title>複合動詞研究の最先端-謎の解明にむけて</dc:title></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>青木博史</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_828"/>
+        <dc:title>複合動詞の歴史的変化</dc:title>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www2.ninjal.ac.jp/past-projects/lexicon/%E9%9D%92%E6%9C%A8%E5%8D%9A%E5%8F%B2(2012-09-24).pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:08:32</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>215–241</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_828">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="青木博史 - 2013 - 複合動詞の歴史的変化.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www2.ninjal.ac.jp/past-projects/lexicon/%E9%9D%92%E6%9C%A8%E5%8D%9A%E5%8F%B2(2012-09-24).pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:08:38</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://ir.library.osaka-u.ac.jp/repo/ouka/all/71148/sjlc28_064.pdf">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <prism:volume>28</prism:volume><dc:title>日本語・日本文化研究</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>高娟</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_829"/>
+        <dc:title>作文コーパスにおける中国人学習者の日本語複合動詞</dc:title>
+        <dc:date>2018</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ir.library.osaka-u.ac.jp/repo/ouka/all/71148/sjlc28_064.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:07:56</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <bib:pages>64–71</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_829">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="高娟 - 2018 - 作文コーパスにおける中国人学習者の日本語複合動詞.pdf"/>
+        <dc:title>Available Version (via Google Scholar)</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ir.library.osaka-u.ac.jp/repo/ouka/all/71148/sjlc28_064.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 08:08:05</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Thesis rdf:about="https://waseda.repo.nii.ac.jp/record/26425/files/30079_a.pdf">
+        <z:itemType>thesis</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Waseda University</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>森田良行</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_831"/>
+        <dc:title>日本語の複合動詞について</dc:title>
+        <dc:date>1978</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://waseda.repo.nii.ac.jp/record/26425/files/30079_a.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 07:58:07</dcterms:dateSubmitted>
+        <z:libraryCatalog>Google Scholar</z:libraryCatalog>
+        <z:type>PhD Thesis</z:type>
+    </bib:Thesis>
+    <z:Attachment rdf:about="#item_831">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="森田良行 - 1978 - 日本語の複合動詞について.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="#item_253">
+        <z:itemType>book</z:itemType>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Matsumoto</foaf:surname>
+                        <foaf:givenName>Yo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_834"/>
+        <dc:title>Complex Predicates in Japanese: A Syntactic and Semantic Study of the Notion 'Word'</dc:title>
+        <dcterms:abstract>In this thoroughly revised version of 1992 Stanford dissertation, the author presents an extensive discussion of Japanese complex predicates. A broad range of constructions and predicates are discussed, which include predicative complement constructions, light verbs, causative predicates, desiderative predicates, syntactic and lexical compound verbs, and complex motion predicates. A number of new interesting facts are uncovered, and a detailed syntactic and semantic analyses are presented. On the basis of the analyses, the author argues that the notion 'word' must be relativized to at least three different senses: morphological, grammatical (functional), and semantic; and that this observation can be insightfully captured in the theory of Lexical-Functional Grammar. Previous proposals for each type of predicate that involve such mechanisms as argument transfer, incorporation, restructuring, etc. are thoroughly reviewed. Concrete proposals on the constraints on semantic wordhood are also made (an issue rarely discussed in the literature), drawing insights from cognitive linguistics.</dcterms:abstract>
+        <dc:date>1996-01-01</dc:date>
+        <z:shortTitle>Complex Predicates in Japanese</z:shortTitle>
+        <z:libraryCatalog>ResearchGate</z:libraryCatalog>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_834">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Matsumoto - 1996 - Complex Predicates in Japanese A Syntactic and Semantic Study of the Notion &#x27;Word&#x27;.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Yo-Matsumoto-2/publication/37705071_Complex_Predicates_in_Japanese_A_Syntactic_and_Semantic_Study_of_the_Notion_'Word'/links/5fc75251a6fdcc697bd35517/Complex-Predicates-in-Japanese-A-Syntactic-and-Semantic-Study-of-the-Notion-Word.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InB1YmxpY2F0aW9uIiwicGFnZSI6InB1YmxpY2F0aW9uIn19</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 07:27:49</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="urn:isbn:978-0-521-25678-0%20978-0-521-27643-6">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Cambridge [Cambridgeshire] ; New York : Cambridge University Press</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cruse</foaf:surname>
+                        <foaf:givenName>D. A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:contributors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Internet Archive</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:contributors>
+        <link:link rdf:resource="#item_835"/>
+        <dc:title>Lexical semantics</dc:title>
+        <dcterms:abstract>xiv, 310 pages ; 24 cm; Includes bibliographical references (pages 295-301); Includes indexes</dcterms:abstract>
+        <dc:date>1986</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://archive.org/details/lexicalsemantics0000crus</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 03:17:01</dcterms:dateSubmitted>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>Internet Archive</z:libraryCatalog>
+        <dc:identifier>ISBN 978-0-521-25678-0 978-0-521-27643-6</dc:identifier>
+        <z:numPages>330</z:numPages>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_835">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Lexical Semantics (D. A. Cruse).pdf"/>
+        <dc:title>Lexical Semantics (D. A. Cruse)</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.jstor.org/stable/4176151">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0022-2267"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Cambridge University Press</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cruse</foaf:surname>
+                        <foaf:givenName>D. A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Taylor</foaf:surname>
+                        <foaf:givenName>John R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_836"/>
+        <dc:title>Cognitive Linguistics and Word Meaning: Taylor on Linguistic Categorization</dc:title>
+        <dc:date>1992</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://www.jstor.org/stable/4176151</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 03:13:59</dcterms:dateSubmitted>
+        <z:shortTitle>Cognitive Linguistics and Word Meaning</z:shortTitle>
+        <z:libraryCatalog>JSTOR</z:libraryCatalog>
+        <bib:pages>165-183</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0022-2267">
+        <prism:volume>28</prism:volume>
+        <dc:title>Journal of Linguistics</dc:title>
+        <dc:identifier>ISSN 0022-2267</dc:identifier>
+        <prism:number>1</prism:number>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_836">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Cruse - 1992 - Cognitive Linguistics and Word Meaning Taylor on Linguistic Categorization.pdf"/>
+        <dc:title>JSTOR Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.jstor.org/stable/pdfplus/10.2307/4176151.pdf?acceptTC=true</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-28 03:14:03</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="https://cir.nii.ac.jp/crid/1970304959880494100">
+        <z:itemType>book</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Series><dc:title>日本語研究叢書</dc:title></bib:Series>
+        </dcterms:isPartOf>
+        <dc:publisher>
+           <foaf:Organization><foaf:name>ひつじ書房</foaf:name></foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>影山</foaf:surname>
+                        <foaf:givenName>太郎</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>文法と語形成</dc:title>
+        <dc:date>1993</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1970304959880494100</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 02:38:59</dcterms:dateSubmitted>
+        <z:libraryCatalog>CiNii Research</z:libraryCatalog>
+    </bib:Book>
+    <bib:Article rdf:about="http://journals.linguisticsociety.org/proceedings/index.php/BLS/article/view/3867">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2377-1666,%200363-2946"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Chen Yi-Ting</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_843"/>
+        <dc:title>A Frame-Semantic Approach to Verb-Verb Compound Verbs in Japanese: A Case Study of V-toru</dc:title>
+        <dcterms:abstract>In lieu of an abstract, here is a brief excerpt:This paper claims a semantic constraint on Japanese [V1+V2]V compound verbs1 (henceforth JCVs), such as osi-taosu (push-topple) ‘topple by pushing’, is that V1 and V2 must constitute a coherent semantic frame. In order to support this claim, a corpus-based analysis of JCVs with V2 tor(-u) ‘get/remove’ was conducted in the framework of Frame Semantics (Fillmore 1982, 1985, Fillmore &amp; Baker 2010, Goldberg 2010, inter alia). V2 toru is a polysemous word, which generally carries two meanings, ‘get’ and ‘remove’.</dcterms:abstract>
+        <dc:date>2013-12-16</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://journals.linguisticsociety.org/proceedings/index.php/BLS/article/view/3867</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 02:24:08</dcterms:dateSubmitted>
+        <z:shortTitle>A Frame-Semantic Approach to Verb-Verb Compound Verbs in Japanese</z:shortTitle>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>16</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2377-1666,%200363-2946">
+        <dc:identifier>DOI 10.3765/bls.v39i1.3867</dc:identifier>
+        <prism:volume>39</prism:volume>
+        <dc:title>Annual Meeting of the Berkeley Linguistics Society</dc:title>
+        <dc:identifier>ISSN 2377-1666, 0363-2946</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>BLS</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_843">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Chen Yi-Ting - 2013 - A Frame-Semantic Approach to Verb-Verb Compound Verbs in Japanese A Case Study of V-toru.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://link.cnki.net/doi/10.13508/j.cnki.jsr.2018.05.001">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.13508/j.cnki.jsr.2018.05.001</dc:identifier>
+                <dc:title>日语学习与研究</dc:title>
+                <prism:number>5</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>朱鹏霄</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_838"/>
+        <dc:title>基于语料库的现代日语名动型复合动词的考察</dc:title>
+        <dcterms:abstract>本文基于语料库描写了名动型复合动词的内部语义关系和语法特征,同时择取高频的名动型复合动词「気付く」与类义惯用句「気が付く」进行了对比。考察发现:主格和宾格在名动型复合动词内部语义关系中最为活跃,名动型复合动词极易发生名词类转,均可用在时态句句末表述现实发生的事情。与「気付く」相比,「気が付く」在名词类转、语态使用、对象提示、敬语形式、动词复合及后续语气等方面均比较活跃。</dcterms:abstract>
+        <dc:date>2018</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.cnki.net/doi/10.13508/j.cnki.jsr.2018.05.001</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-27 01:59:50</dcterms:dateSubmitted>
+        <z:language>zh</z:language>
+        <z:libraryCatalog>CNKI</z:libraryCatalog>
+        <bib:pages>1-12</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_838">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="基于语料库的现代日语名动型复合动词的考察_朱鹏霄.pdf"/>
+        <dc:title>基于语料库的现代日语名动型复合动词的考察_朱鹏霄</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_268">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="bunken_v3.pdf"/>
+        <dc:title>国立国語研究所 動詞＋動詞型複合動詞の研究文献一覧.pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www2.ninjal.ac.jp/past-projects/lexicon/files/bunken_v3.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-04-21 03:22:09</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://cir.nii.ac.jp/crid/1520009407717994368">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0491-3337"/>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>東京 : 日本語学会</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>奥津敬一郎</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_277"/>
+        <dc:title>複合名詞の生成文法</dc:title>
+        <dc:date>1975-06</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://cir.nii.ac.jp/crid/1520009407717994368</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-10-19 08:06:56</dcterms:dateSubmitted>
+        <z:libraryCatalog>CiNii Research</z:libraryCatalog>
+        <bib:pages>p48-33</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0491-3337">
+        <dc:title>国語学 = Studies in the Japanese language</dc:title>
+        <dc:identifier>ISSN 0491-3337</dc:identifier>
+        <prism:number>101</prism:number>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_277">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="複合名詞の生成文法 奥津敬一郎.pdf"/>
+        <dc:title>複合名詞の生成文法 奥津敬一郎</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_1699">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>望月圭子</foaf:surname></foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                   <foaf:Person><foaf:surname>申亜敏</foaf:surname></foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_198"/>
+        <dc:title>「日本語と中国語の複合動詞の語形成」2011</dc:title>
+        <dc:date>2011</dc:date>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_198">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="望月圭子 and 申亜敏 - 2011 - 「日本語と中国語の複合動詞の語形成」2011.pdf"/>
+        <dc:title>PDF</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://aclanthology.org/2023.eacl-main.163/">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.18653/v1/2023.eacl-main.163</dc:identifier>
+                <dc:title>Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics</dc:title>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computational Linguistics</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Dubrovnik, Croatia</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Buijtelaar</foaf:surname>
+                        <foaf:givenName>Lars</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pezzelle</foaf:surname>
+                        <foaf:givenName>Sandro</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vlachos</foaf:surname>
+                        <foaf:givenName>Andreas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Augenstein</foaf:surname>
+                        <foaf:givenName>Isabelle</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <link:link rdf:resource="#item_1860"/>
+        <dc:title>A Psycholinguistic Analysis of BERT's Representations of Compounds</dc:title>
+        <dcterms:abstract>This work studies the semantic representations learned by BERT for compounds, that is, expressions such as sunlight or bodyguard. We build on recent studies that explore semantic information in Transformers at the word level and test whether BERT aligns with human semantic intuitions when dealing with expressions (e.g., sunlight) whose overall meaning depends—to a various extent—on the semantics of the constituent words (sun, light). We leverage a dataset that includes human judgments on two psycholinguistic measures of compound semantic analysis: lexeme meaning dominance (LMD; quantifying the weight of each constituent toward the compound meaning) and semantic transparency (ST; evaluating the extent to which the compound meaning is recoverable from the constituents' semantics). We show that BERT-based measures moderately align with human intuitions, especially when using contextualized representations, and that LMD is overall more predictable than ST. Contrary to the results reported for `standard' words, higher, more contextualized layers are the best at representing compound meaning. These findings shed new light on the abilities of BERT in dealing with fine-grained semantic phenomena. Moreover, they can provide insights into how speakers represent compounds.</dcterms:abstract>
+        <dc:date>2023-05</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://aclanthology.org/2023.eacl-main.163/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-12 02:54:27</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>ACLWeb</z:libraryCatalog>
+        <bib:pages>2230–2241</bib:pages>
+        <bib:presentedAt>
+           <bib:Conference><dc:title>EACL 2023</dc:title></bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_1860">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="Buijtelaar and Pezzelle - 2023 - A Psycholinguistic Analysis of BERT&#x27;s Representations of Compounds.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://aclanthology.org/2023.eacl-main.163.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-12 02:54:33</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+</rdf:RDF>

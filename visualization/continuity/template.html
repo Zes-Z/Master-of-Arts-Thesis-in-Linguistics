@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>意味合成度の度数分布 ｜ VV型複合動詞</title>
+<style>
+:root{color-scheme:light;--ink:#20374a;--muted:#52677a;--hair:#d6e1e7;--soft:#f3f9f4;--accent:#36854b;--normal:#185838;--wash:#e5f6e6;
+font-family:"Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans CJK JP",system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+*{box-sizing:border-box}
+body,h1,h2,p,dl,dd{margin:0}body{background:white;line-height:1.55}
+main{max-width:1480px;margin:auto;padding:27px clamp(16px,3.3vw,54px) 35px}
+h1{font-size:clamp(23px,2.2vw,30px);letter-spacing:.035em;font-weight:600}
+h2{font-size:17px;letter-spacing:.03em;font-weight:600}
+button,input{font:inherit;color:inherit}button,label{cursor:pointer}button{border:1px solid var(--hair);background:#fff;border-radius:6px;padding:6px 12px;line-height:1.45}
+button:hover{background:var(--soft)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #257741;outline-offset:2px}
+header,.line,.toolbar,.modes,.actions,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.line,.toolbar{justify-content:space-between}
+header{padding-bottom:19px}
+.actions{font-size:12px;gap:7px}
+.actions button{min-height:33px}
+button svg{vertical-align:-3px;margin-right:6px}
+.subtitle,.muted,.note{color:var(--muted);font-size:12px}
+.subtitle{margin-top:4px;letter-spacing:.025em}
+.toolbar{border-block:1px solid var(--hair);padding:9px 0;justify-content:flex-start;gap:14px}
+.toolbar>span{font-size:12px;color:var(--muted)}
+#categories{display:flex;gap:5px;flex-wrap:wrap}
+#categories button{display:flex;align-items:center;padding:6px 11px;gap:7px;font-size:13px;border-color:transparent}
+#categories button:before{content:"";width:9px;height:9px;background:var(--cat);border-radius:50%}
+#categories small{font-size:12px;color:var(--muted)}
+#categories [aria-pressed=true]{border-color:var(--cat);background:color-mix(in srgb,var(--cat) 9%,white);font-weight:600}
+.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(385px,1fr);gap:clamp(21px,3.1vw,48px);padding-top:22px}
+section,.chart{min-width:0}
+.line{min-height:34px}
+.modes{display:inline-flex;border:1px solid var(--hair);border-radius:6px;padding:2px;gap:1px}
+.modes button{font-size:12px;padding:4px 11px;border:0;border-radius:4px}
+.modes [aria-pressed=true]{background:#205a3b;color:white}
+.legend{font-size:12px;color:var(--muted);margin-top:11px;gap:14px}
+.legend b{font-weight:500;color:var(--ink)}
+.normal{display:flex;align-items:center;gap:6px;margin-left:auto}
+.normal input{accent-color:var(--normal);width:15px;height:15px;margin:0}
+.normal:after{content:"";width:23px;border-top:2px dashed var(--normal)}
+#chart{width:100%;display:block;margin:8px 0 2px;overflow:visible;font-family:inherit}
+#chart [data-bin]{cursor:pointer;-webkit-tap-highlight-color:transparent}
+#chart [data-bin]:focus{outline:none}
+#chart [data-bin]:focus-visible .bar{filter:brightness(.85)}
+.stats{display:flex;border-top:1px solid var(--hair);justify-content:space-between;gap:8px;padding:12px 1px 7px}
+.stats dt{font-size:11px;color:var(--muted)}
+.stats dd{font-size:clamp(16px,1.45vw,21px);font-weight:500;padding-top:2px;letter-spacing:.015em}
+.note{line-height:1.7;margin-top:6px}
+details{font-size:12px;color:var(--muted);margin-top:10px}
+summary{cursor:pointer;color:#235c3a}
+details p{margin:6px 0}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}
+th,td{text-align:right;padding:6px 9px;border-bottom:1px solid #e4ebef;font-weight:400}
+thead th{font-size:12px;color:var(--muted);background:var(--soft);font-weight:500}
+#frequencies{margin-top:10px}
+#frequencies th:first-child,#frequencies td:first-child{text-align:left}
+#frequencies tbody tr{cursor:pointer}
+#frequencies tbody tr:hover,#frequencies tr.linked{background:var(--soft)}
+#frequencies tr.chosen{background:var(--wash);box-shadow:inset 3px 0 var(--accent)}
+#frequencies tr.chosen :is(button,.qty){font-weight:600}
+#frequencies button{font-size:inherit;padding:0;border:0;display:block;background:none;text-align:left;width:100%}
+.index{font-size:10.5px;color:var(--muted);display:inline-block;width:24px}
+tfoot th,tfoot td{font-weight:600;background:var(--soft)}
+#distribution{font-size:12px;color:var(--muted)}
+#focus{display:flex;align-items:baseline;gap:13px;flex-wrap:wrap}
+#band{padding:16px 0;border-block:1px solid var(--hair);margin-top:22px}
+#focus h2{font-size:16px}#range,#proximity{font-size:13px;color:var(--muted)}
+#proximity strong{font-weight:600;color:var(--ink)}
+#band[hidden],#items[hidden]{display:none}
+#toggleList{font-size:12px}
+.scroll{overflow:auto;max-height:345px;margin-top:12px}
+#items table{font-size:13px}
+#items thead th{position:sticky;top:0;background:var(--soft);box-shadow:0 1px var(--hair)}
+#items tr>:nth-child(-n+4){text-align:left}
+#items tbody tr:hover{background:var(--soft)}
+#items tr td:last-child{font-weight:600}
+#items em{font-style:normal;color:#23613c;font-weight:600}
+#comparison{padding:22px 0 15px;border-bottom:1px solid var(--hair)}
+#comparison .note{margin:6px 0 14px}
+#comparison img{display:block;width:100%;max-width:960px;height:auto;margin:auto}
+.jump,#panelOut{color:#205a3b;font-size:12px;text-underline-offset:3px}
+.jump{margin-left:auto}
+#panelOut{border:1px solid var(--hair);padding:6px 12px;border-radius:6px;text-decoration:none}
+#panelOut:hover{background:var(--soft)}
+@media print{#comparison{break-before:page}.jump,#panelOut{display:none}}
+footer{font-size:11px;color:var(--muted);padding:15px 0;display:flex;flex-wrap:wrap;gap:5px 15px;justify-content:space-between}
+@media(max-width:980px){.layout{grid-template-columns:1fr}main{max-width:850px}.stats{justify-content:space-around}#categories button{padding:5px 8px}#frequencies th,#frequencies td{padding-block:7px}.toolbar{gap:6px}.tablepanel{border-top:1px solid var(--hair);padding-top:14px}}
+@media(max-width:540px){main{padding:18px 13px}header{gap:13px;padding-bottom:12px}.legend{gap:8px;font-size:11px}.normal{margin-left:0}#categories{gap:3px}#categories button{font-size:12px;padding:6px;gap:5px}#categories small{font-size:11px}.toolbar>span{display:none}.layout{padding-top:15px;gap:15px}#frequencies th,#frequencies td{font-size:11px;padding:7px 3px}#frequencies th:first-child,#frequencies td:first-child{padding-left:7px}.index{width:18px;font-size:10px}.stats{gap:6px}.stats dd{font-size:14px}.stats dt{font-size:10px}#focus{gap:6px}h2{font-size:15px}.modes button{padding:5px 7px}#band{margin-top:15px}}
+@media print{.actions,.modes,#toggleList,.note.interact,details{display:none}main{padding:0}.layout{grid-template-columns:1.5fr 1fr;gap:18px}#frequencies th,#frequencies td{font-size:10px;padding:4px}#categories button:not([aria-pressed=true]){display:none}body{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>意味合成度の度数分布</h1><p class="subtitle">VV型複合動詞　／　複合動詞・前項・後項の三語とも収録</p></div>
+  <div class="actions">
+   <button id="svgOut">グラフを保存（SVG）</button>
+   <button id="csvOut">度数表を保存（CSV）</button>
+  </div>
+</header>
+<div class="toolbar"><span>語構造</span><div id="categories" role="group" aria-label="語構造"></div><a class="jump" href="#comparison">四類型を比較 ↓</a></div>
+<div class="layout">
+ <section class="chart">
+  <div class="line">
+   <h2>意味合成度 <span class="muted">（maxcos）</span></h2>
+   <div class="modes" role="group" aria-label="縦軸"><button data-mode="n" aria-pressed="true">度数</button><button data-mode="pct" aria-pressed="false">相対度数</button></div>
+  </div>
+  <div class="legend"><span id="size"></span><span id="width"></span><label class="normal"><input type="checkbox" id="curve" checked>正規曲線（参考）</label></div>
+  <svg id="chart" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="意味合成度のヒストグラム"></svg>
+  <dl class="stats" id="stats" aria-live="polite"></dl>
+  <details>
+   <summary>階級の決め方と正規性の検定</summary>
+   <p id="method"></p>
+   <p>破線は、表示中の標本の平均値と標準偏差を用いた正規分布の密度に、階級幅と語数（相対度数では100）を掛けた参考曲線である。分布の形を比較するために表示している。</p>
+   <p id="test"></p>
+   <p>検定には各語の元の値を用いた。語構造別の p 値は多重比較の補正をしていない。構成動詞を共有する語の間には関連があり得るため、検定結果は探索的な目安とする。正規性が棄却されなくても、正規分布であるとは限らない。</p>
+  </details>
+ </section>
+ <section class="tablepanel">
+  <div class="line"><h2>度数分布表</h2><span id="distribution"></span></div>
+  <table id="frequencies" aria-label="意味合成度の度数分布表">
+   <thead><tr><th scope="col">階級（maxcos）</th><th scope="col">度数</th><th scope="col">相対度数</th><th scope="col">累積比率</th></tr></thead>
+   <tbody></tbody><tfoot></tfoot>
+  </table>
+  <p class="note">下限を含み、上限を含まない。最終階級のみ上限を含む。<br>階級の境界は表示時のみ小数第4位に丸めた。</p>
+ </section>
+</div>
+<section id="band">
+ <div class="line">
+  <div id="focus" aria-live="polite"><h2 id="binName"></h2><span id="range"></span><span id="proximity"></span></div>
+  <button id="toggleList" aria-controls="items" aria-expanded="false">該当語を表示</button>
+ </div>
+ <p class="note interact">棒または表の行を選ぶと、その階級で全体義が前項・後項のどちらに近いかを確認できる。</p>
+ <div id="items" hidden>
+  <div class="scroll" tabindex="0">
+   <table aria-label="選択した階級の語例"><thead><tr><th scope="col">複合動詞</th><th scope="col">前項動詞</th><th scope="col">後項動詞</th><th scope="col">語構造</th><th scope="col">前項との cos</th><th scope="col">後項との cos</th><th scope="col">maxcos</th></tr></thead><tbody></tbody></table>
+  </div>
+  <p class="note">複合動詞全体との余弦類似度が高い方を太字で示す。表示値が同じ場合も、比較には丸める前の値を用いる。</p>
+ </div>
+</section>
+<section id="comparison" aria-labelledby="panelTitle">
+ <div class="line">
+  <h2 id="panelTitle">語構造別にみた意味合成度の度数分布</h2>
+  <a id="panelOut" download="maxcos-sturges-by-category.svg">四類型の図を保存（SVG）</a>
+ </div>
+ <p class="note" id="panelNote"></p>
+ <img id="panelImage" src="data:image/svg+xml;base64,__CATEGORY_SVG__" alt="VV、Vs、pV、V（一語化）の度数分布。濃い緑は最頻階級、破線は平均値、実線は中央値を示す。">
+</section>
+<footer><span>国立国語研究所『複合動詞レキシコン』 ／ fastText 日本語版・100次元</span><span>三語収録語　／　スタージェスの公式</span></footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const {groups, rows, edges} = JSON.parse($('#data').textContent);
+const bars = __BARS__;
+const colors = {all:bars.active, VV:'#357f9e', Vs:'#d88344', pV:'#38a589', V:'#9879ad', other:'#637485'};
+const curveColor = getComputedStyle(document.documentElement).getPropertyValue('--normal').trim();
+const k = edges.length - 1, width = (edges[k]-edges[0])/k;
+const fmt = n => n.toLocaleString('ja-JP');
+const pct = x => (100*x).toFixed(1)+'%';
+const interval = (i, precision=4) => '['+edges[i].toFixed(precision)+', '+edges[i+1].toFixed(precision)+(i===k-1?']':')');
+function pvalue(x){
+  if(x>=0.0001)return x.toFixed(4);
+  const [m,e]=x.toExponential(2).split('e-');
+  return m+' × 10⁻'+[...e].map(d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d]).join('');
+}
+const peak = g => g.counts.indexOf(Math.max(...g.counts));
+const chart = $('#chart');
+let group=groups[0], selected=peak(group), pinned=false, percent=false;
+function cell(tr,text,tag='td'){
+  const td=document.createElement(tag); td.textContent=text;tr.append(td);return td;
+}
+function table(){
+  const body=$('#frequencies tbody');
+  body.replaceChildren();
+  let cumulative=0;
+  group.counts.forEach((n,i)=>{
+    cumulative+=n;
+    const tr=body.insertRow();tr.dataset.bin=i;
+    const button=document.createElement('button');
+    const index=document.createElement('span');
+    index.className='index';index.textContent=String(i+1).padStart(2,'0');
+    button.append(index,interval(i));
+    button.title=interval(i,8);
+    button.setAttribute('aria-label','第'+(i+1)+'階級 '+interval(i)+'、'+n+'語');
+    cell(tr,'').append(button);
+    cell(tr,fmt(n)).className='qty';
+    cell(tr,pct(n/group.n));cell(tr,pct(cumulative/group.n));
+    tr.onclick=()=>choose(i);
+    tr.onpointerenter=()=>highlight(i);
+    tr.onpointerleave=()=>highlight(-1);
+  });
+  const foot=$('#frequencies tfoot');foot.replaceChildren();
+  const tr=foot.insertRow();cell(tr,'合計','th');cell(tr,fmt(group.n));cell(tr,'100.0%');cell(tr,'100.0%');
+}
+function svg(tag,attrs,parent=chart,text){
+  const el=document.createElementNS(chart.namespaceURI,tag);
+  for(const [key,v] of Object.entries(attrs)) el.setAttribute(key,v);
+  if(text!==undefined) el.textContent=text;
+  parent.append(el);return el;
+}
+function draw(){
+  const W=Math.max(300,Math.round(chart.getBoundingClientRect().width)), small=W<540;
+  const H=Math.max(272,Math.min(374,W*0.52)), L=percent?44:36, R=22, T=30, B=H-54;
+  const bw=(W-L-R)/k, ink='#233c50', grey='#506679';
+  const x=i=>L+bw*i, unit=percent?100/group.n:1;
+  const heights=group.counts.map(n=>n*unit);
+  const density=(v,g)=>Math.exp(-0.5*((v-g.mean)/g.sd)**2)/(g.sd*Math.sqrt(2*Math.PI));
+  const norm=(v,g)=>width*(percent?100:g.n)*density(v,g);
+  // 相対度数ではすべての語構造で縦軸の範囲を固定する。
+  const useCurve=$('#curve').checked;
+  let high=0;
+  for(const g of percent?groups:[group]){
+    high=Math.max(high,Math.max(...g.counts)*(percent?100/g.n:1),useCurve?norm(g.mean,g):0);
+  }
+  const step=[1,2,3,4,5,10,15,20,25,30,40,50,60,75,100,150,200,250,500,1000].find(n=>n>=high/6)||Math.ceil(high/6);
+  const cap=step*Math.ceil(high/step);
+  const y=v=>B-(B-T)*v/cap;
+  chart.replaceChildren();
+  chart.setAttribute('viewBox','0 0 '+W+' '+H);
+  const label=(xx,yy,text,attrs={})=>svg('text',{x:xx,y:yy,'font-size':small?10.5:11.5,fill:grey,'text-anchor':'middle',...attrs},chart,text);
+  svg('title',{},chart,group.name+'　意味合成度の度数分布（n = '+fmt(group.n)+'）');
+  svg('rect',{width:W,height:H,fill:'white'});
+  label(1,12,percent?'相対度数（%）':'度数（語）',{'text-anchor':'start'});
+  for(let v=0;v<=cap;v+=step){
+    svg('line',{x1:L,x2:x(k),y1:y(v),y2:y(v),stroke:v===0?'#8fa3b2':'#dfe7ed'});
+    label(L-7,y(v)+4,String(v)+(percent?'%':''),{'text-anchor':'end'});
+  }
+  const tickStep=bw>=43?1:bw>=22?2:3;
+  edges.forEach((v,i)=>{
+    svg('line',{x1:x(i),x2:x(i),y1:B,y2:B+5,stroke:'#8fa3b2'});
+    if(i%tickStep===0||i===k) label(x(i),B+20,v.toFixed(3));
+  });
+  label((L+x(k))/2,H-7,'意味合成度（maxcos）',{fill:ink,'font-size':12});
+  heights.forEach((v,i)=>{
+    const g=svg('g',{'data-bin':i,role:'button',tabindex:0,'aria-label':interval(i)+' '+group.counts[i]+'語'});
+    svg('title',{},g,interval(i,6)+'　'+group.counts[i]+'語（'+pct(v/unit/group.n)+'）');
+    svg('rect',{class:'bar',x:x(i)+0.6,y:y(v),width:bw-1.2,height:B-y(v),fill:bars.base},g);
+    svg('rect',{class:'hit',x:x(i),y:T-8,width:bw,height:B-T+8,fill:'transparent'},g);
+    g.onclick=()=>choose(i);
+    g.onpointerenter=()=>highlight(i);
+    g.onpointerleave=()=>highlight(-1);
+    g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(i);}};
+  });
+  if(useCurve){
+    const path=Array.from({length:241},(_,j)=>{
+      const t=j/240;return (j?'L':'M')+x(k*t).toFixed(2)+' '+y(norm(edges[0]+k*width*t,group)).toFixed(2);
+    }).join(' ');
+    svg('path',{d:path,fill:'none',stroke:'#fff','stroke-width':3.6,'pointer-events':'none',opacity:0.88});
+    svg('path',{d:path,fill:'none',stroke:curveColor,'stroke-width':2.2,'stroke-dasharray':'6 3.5','pointer-events':'none'});
+  }
+  heights.forEach((v,i)=>{
+    const val=percent?v.toFixed(1):v.toFixed(0);
+    label(x(i+0.5),y(v)-7,val,{'font-size':bw<27?9:small?10:12,'font-weight':550,fill:ink,'paint-order':'stroke',stroke:'white','stroke-width':3,'pointer-events':'none'});
+  });
+  highlight(-1);
+}
+function highlight(hover){
+  chart.querySelectorAll('[data-bin]').forEach(el=>{
+    const i=Number(el.dataset.bin);
+    el.querySelector('.bar').setAttribute('fill',i===selected ? bars.active : i===hover ? bars.hover : bars.base);
+    el.setAttribute('aria-pressed',String(i===selected));
+  });
+  document.querySelectorAll('#frequencies tbody tr').forEach((tr,i)=>{
+    tr.classList.toggle('chosen',i===selected);
+    tr.classList.toggle('linked',i===hover);
+    tr.querySelector('button').setAttribute('aria-pressed',String(i===selected));
+  });
+}
+function choose(i){
+  selected=i;pinned=true;highlight(-1);details();
+}
+function details(){
+  const matches=rows.filter(r=>(group.key==='all'||r[3]===group.key)&&r[6]===selected);
+  const n=matches.length;
+  const first=matches.filter(r=>r[7]>r[8]).length;
+  const second=matches.filter(r=>r[7]<r[8]).length;
+  $('#binName').textContent='第'+(selected+1)+'階級　'+fmt(n)+'語';
+  $('#range').textContent=interval(selected,6);
+  $('#proximity').textContent=n?'前項に近い '+first+'語　／　後項に近い '+second+'語'+(first+second<n?'　／　同値 '+(n-first-second)+'語':''):'該当語なし';
+  const toggle=$('#toggleList');
+  toggle.disabled=!n;
+  if(!n)toggle.setAttribute('aria-expanded','false');
+  const opened=toggle.getAttribute('aria-expanded')==='true'&&n>0;
+  toggle.textContent=opened?'一覧を閉じる':'該当語を表示';
+  $('#items').hidden=!opened;
+  const body=$('#items tbody');
+  body.replaceChildren();
+  if(!opened)return;
+  for(const [word,pre,post,key,category,score,,c1,c2] of matches){
+    const tr=body.insertRow();
+    for(const value of [word,pre,post,key==='V'?'V（一語化）':category])cell(tr,value);
+    for(const c of [c1,c2]){
+      const td=cell(tr,c.toFixed(5));
+      if(c1!==c2&&c===Math.max(c1,c2)){
+        const mark=document.createElement('em');mark.textContent=td.textContent;td.replaceChildren(mark);
+      }
+    }
+    cell(tr,score.toFixed(6));
+  }
+  $('.scroll').scrollTop=0;
+}
+function update(){
+  document.querySelectorAll('#categories button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.key===group.key)));
+  if(!pinned) selected=peak(group);
+  $('#size').textContent='n = '+fmt(group.n);
+  $('#width').textContent=k+'階級　幅 '+width.toFixed(5);
+  $('#distribution').textContent=group.name+'　'+fmt(group.n)+' 語';
+  const stats=$('#stats');stats.replaceChildren();
+  for(const [name,value] of [['平均値',group.mean],['中央値',group.median],['標準偏差',group.sd],['歪度',group.skew],['検定統計量 W',group.w]]){
+    const div=document.createElement('div');stats.append(div);
+    cell(div,name,'dt');cell(div,value.toFixed(4).replace('-','−'),'dd');
+  }
+  $('#test').textContent='Shapiro–Wilk 検定（'+group.name+'）　W = '+group.w.toFixed(5)+'、p = '+pvalue(group.p)+'。'+
+    (group.p<.05?'5%水準で正規性は棄却された。':'5%水準で正規性は棄却されなかった。');
+  table();draw();details();
+}
+for(const g of groups){
+  const button=document.createElement('button');
+  button.style.setProperty('--cat',colors[g.key]);button.dataset.key=g.key;button.textContent=g.name;
+  cell(button,fmt(g.n),'small');
+  button.onclick=()=>{group=g;update();};
+  $('#categories').append(button);
+}
+$('#method').textContent='三語とも直接収録された全'+fmt(groups[0].n)+'語について、スタージェスの公式 k = ⌈1 + log₂ n⌉ から '+k+' 階級を設定した。最小値 '+edges[0].toFixed(6)+' から最大値 '+edges[k].toFixed(6)+' までを等分し、語構造を切り替えても境界は固定する。相対度数の分母は表示中の語数である。';
+for(const button of document.querySelectorAll('[data-mode]')){
+  button.onclick=()=>{
+    percent=button.dataset.mode==='pct';
+    document.querySelectorAll('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',String(button===el)));
+    draw();
+  };
+}
+$('#curve').onchange=draw;
+$('#toggleList').onclick=()=>{
+  const expand=$('#toggleList').getAttribute('aria-expanded')!=='true';
+  $('#toggleList').setAttribute('aria-expanded',String(expand));details();
+  if(expand)$('#band').scrollIntoView({block:'nearest'});
+};
+function download(data,type,ext){
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([data],{type}));
+  link.download='maxcos-sturges-'+group.key+'.'+ext;
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+}
+$('#csvOut').onclick=()=>{
+  const records=[['語構造','総語数','階級','下限','上限','上限を含む','度数','相対度数','累積度数','累積相対度数']];
+  let total=0;
+  group.counts.forEach((n,i)=>{
+    total+=n;records.push([group.name,group.n,i+1,edges[i],edges[i+1],i===k-1,n,n/group.n,total,total/group.n]);
+  });
+  download('\uFEFF'+records.map(row=>row.join(',')).join('\r\n'),'text/csv;charset=utf-8','csv');
+};
+$('#svgOut').onclick=()=>{
+  const root=chart.cloneNode(true);
+  const [,,w,h]=root.getAttribute('viewBox').split(' ').map(Number);
+  root.setAttribute('width',w);root.setAttribute('height',h+39);root.setAttribute('viewBox','0 -39 '+w+' '+(h+39));
+  root.setAttribute('font-family','Hiragino Sans, Yu Gothic, Noto Sans CJK JP, sans-serif');
+  const background=root.querySelector('rect');
+  background.setAttribute('y',-39);
+  background.setAttribute('height',h+39);
+  root.querySelectorAll('.bar').forEach((el,i)=>el.setAttribute('fill',i===selected ? bars.active : bars.base));
+  root.querySelectorAll('.hit').forEach(el=>el.remove());
+  svg('text',{x:0,y:-24,'font-size':13,fill:'#233c50'},root,'意味合成度の分布　'+group.name+'（n = '+fmt(group.n)+'）');
+  if($('#curve').checked) svg('text',{x:0,y:-8,'font-size':11,fill:curveColor},root,'破線　正規曲線（参考）');
+  download(new XMLSerializer().serializeToString(root),'image/svg+xml;charset=utf-8','svg');
+};
+$('#panelOut').href=$('#panelImage').src;
+const multiple=groups.find(g=>g.key==='other').n;
+$('#panelNote').textContent='語構造が一つに定まる '+fmt(groups[0].n-multiple)+' 語を対象とし、複数の語構造が併記された '+fmt(multiple)+' 語を除いた。横軸は全体と共通の '+k+' 階級、縦軸の目盛りは類型ごとに異なる。濃い緑は各類型の最頻階級を示す。';
+update();
+if(window.ResizeObserver)new ResizeObserver(draw).observe($('.chart'));
+else window.addEventListener('resize',draw);
+</script>
+</body>
+</html>
+
